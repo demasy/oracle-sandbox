@@ -169,7 +169,7 @@ log_step "Checking if $PDB_NAME exists and is open..."
 PDB_EXISTS_RAW=$(sql -s sys/${DB_PASSWORD}@//${DB_HOST}:${DB_PORT}/${DB_SID} as sysdba << EOF
 SET PAGESIZE 0
 SET FEEDBACK OFF
-SELECT COUNT(*) FROM v\$pdbs WHERE name = '${PDB_NAME}';
+SELECT COUNT(*) FROM v\$pdbs WHERE name = UPPER('${PDB_NAME}');
 EXIT
 EOF
 )
@@ -228,7 +228,7 @@ else
     PDB_STATUS_RAW=$(sql -s sys/${DB_PASSWORD}@//${DB_HOST}:${DB_PORT}/${DB_SID} as sysdba << EOF
 SET PAGESIZE 0
 SET FEEDBACK OFF
-SELECT open_mode FROM v\$pdbs WHERE name = '${PDB_NAME}';
+SELECT open_mode FROM v\$pdbs WHERE name = UPPER('${PDB_NAME}');
 EXIT
 EOF
     )
@@ -249,7 +249,7 @@ EOF
         PDB_STATUS_RECHECK=$(sql -s sys/${DB_PASSWORD}@//${DB_HOST}:${DB_PORT}/${DB_SID} as sysdba << EOF
 SET PAGESIZE 0
 SET FEEDBACK OFF
-SELECT open_mode FROM v\$pdbs WHERE name = '${PDB_NAME}';
+SELECT open_mode FROM v\$pdbs WHERE name = UPPER('${PDB_NAME}');
 EXIT
 EOF
         )

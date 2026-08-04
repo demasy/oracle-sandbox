@@ -150,7 +150,7 @@ log_step "Checking if $PDB_NAME exists..."
 PDB_EXISTS_RAW=$(sql -s sys/${DB_PASSWORD}@//${DB_HOST}:${DB_PORT}/${DB_SID} as sysdba << EOF
 SET PAGESIZE 0
 SET FEEDBACK OFF
-SELECT COUNT(*) FROM v\$pdbs WHERE name = '${PDB_NAME}';
+SELECT COUNT(*) FROM v\$pdbs WHERE name = UPPER('${PDB_NAME}');
 EXIT
 EOF
 )
@@ -161,7 +161,7 @@ if [ "$PDB_EXISTS" != "0" ]; then
     PDB_STATUS_RAW=$(sql -s sys/${DB_PASSWORD}@//${DB_HOST}:${DB_PORT}/${DB_SID} as sysdba << EOF
 SET PAGESIZE 0
 SET FEEDBACK OFF
-SELECT open_mode FROM v\$pdbs WHERE name = '${PDB_NAME}';
+SELECT open_mode FROM v\$pdbs WHERE name = UPPER('${PDB_NAME}');
 EXIT
 EOF
     )
@@ -199,7 +199,7 @@ CREATE PLUGGABLE DATABASE ${PDB_NAME}
   ADMIN USER pdb_admin IDENTIFIED BY ${DB_PASSWORD}
   FILE_NAME_CONVERT = ('/opt/oracle/oradata/FREE/pdbseed/', '/opt/oracle/oradata/FREE/${PDB_DIR}/');
 
-SELECT 'PDB created: ' || name FROM v\$pdbs WHERE name = '${PDB_NAME}';
+SELECT 'PDB created: ' || name FROM v\$pdbs WHERE name = UPPER('${PDB_NAME}');
 EXIT
 EOF
 then
@@ -228,7 +228,7 @@ log_step "Opening $PDB_NAME and saving state for auto-start..."
 PDB_OPEN_OUTPUT=$(sql sys/${DB_PASSWORD}@//${DB_HOST}:${DB_PORT}/${DB_SID} as sysdba << EOF 2>&1
 ALTER PLUGGABLE DATABASE ${PDB_NAME} OPEN;
 ALTER PLUGGABLE DATABASE ${PDB_NAME} SAVE STATE;
-SELECT 'Status: ' || open_mode FROM v\$pdbs WHERE name = '${PDB_NAME}';
+SELECT 'Status: ' || open_mode FROM v\$pdbs WHERE name = UPPER('${PDB_NAME}');
 EXIT
 EOF
 )
