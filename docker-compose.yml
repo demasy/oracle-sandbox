@@ -10,7 +10,7 @@ services:
       com.sandbox.description: "Oracle AI Database 26ai Free"
       com.sandbox.version: "26ai"
     ports:
-      - "127.0.0.1:${ENV_DB_PORT_LISTENER}:1521"
+      - "0.0.0.0:${ENV_DB_PORT_LISTENER}:1521"
       # Note: Enterprise Manager (5500) not available in Database Free Edition
       # APEX is accessed via ORDS on port 8080 from the app server
     environment:
@@ -91,8 +91,10 @@ services:
       - NODE_ENV=${ENV_NODE_ENV:-demasylabs-sandbox}
       - HOST=0.0.0.0
       - SANDBOX_DB_CLIENT=${ENV_DB_CLIENT}
-      - SANDBOX_DB_CONNECT_STRING=${ENV_IP_DB_SERVER}:${ENV_DB_PORT_LISTENER}/${ENV_DB_SERVICE}
-      - SANDBOX_DB_HOST=${ENV_IP_DB_SERVER}
+      # Resolve the database by Compose service DNS rather than its static IP, so
+      # the app keeps working if the bridge subnet changes.
+      - SANDBOX_DB_CONNECT_STRING=sandbox-oracle-database:${ENV_DB_PORT_LISTENER}/${ENV_DB_SERVICE}
+      - SANDBOX_DB_HOST=sandbox-oracle-database
       - SANDBOX_DB_PORT=${ENV_DB_PORT_LISTENER}
       - SANDBOX_DB_SERVICE=${ENV_DB_SERVICE}
       - SANDBOX_DB_SID=${ENV_DB_SID}
