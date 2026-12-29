@@ -1,0 +1,3862 @@
+{
+  "version": "1.0.0",
+  "createdAt": "2026-12-23T06:40:45.926Z",
+  "lastUpdated": "2026-12-29T09:48:58.888Z",
+  "workspaceRoot": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox",
+  "files": [
+    [
+      ".autoclaude/enhanced-config.json",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.autoclaude/enhanced-config.json",
+        "relativePath": ".autoclaude/enhanced-config.json",
+        "size": 3037,
+        "lastModified": "2026-12-23T06:40:45.766Z",
+        "hash": "74ecc31331e2b270a44e3cf608a8ed7b",
+        "language": "json"
+      }
+    ],
+    [
+      ".claude/settings.local.json",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.claude/settings.local.json",
+        "relativePath": ".claude/settings.local.json",
+        "size": 158,
+        "lastModified": "2026-06-18T10:31:36.887Z",
+        "hash": "3328a8a34c97bfb52a396c1cf2400839",
+        "language": "json"
+      }
+    ],
+    [
+      ".codacy/cli-config.yaml",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.codacy/cli-config.yaml",
+        "relativePath": ".codacy/cli-config.yaml",
+        "size": 11,
+        "lastModified": "2026-07-13T10:00:06.294Z",
+        "hash": "203ff582a9910dce987a7cf705ef71f9",
+        "language": "yaml"
+      }
+    ],
+    [
+      ".codacy/cli.sh",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.codacy/cli.sh",
+        "relativePath": ".codacy/cli.sh",
+        "size": 3818,
+        "lastModified": "2026-01-22T07:52:11.970Z",
+        "hash": "2f4fa02488b6fc250d942915bebb11f3",
+        "language": "shellscript"
+      }
+    ],
+    [
+      ".codacy/codacy.yaml",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.codacy/codacy.yaml",
+        "relativePath": ".codacy/codacy.yaml",
+        "size": 80,
+        "lastModified": "2026-07-14T13:19:02.717Z",
+        "hash": "bbc2a95fdfccbdbeadb6fe1237854511",
+        "language": "yaml"
+      }
+    ],
+    [
+      ".codacy/tools-configs/analysis_options.yaml",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.codacy/tools-configs/analysis_options.yaml",
+        "relativePath": ".codacy/tools-configs/analysis_options.yaml",
+        "size": 9281,
+        "lastModified": "2026-06-28T10:35:05.946Z",
+        "hash": "36910684fda7b41b4891198f6301f08b",
+        "language": "yaml"
+      }
+    ],
+    [
+      ".codacy/tools-configs/eslint.config.mjs",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.codacy/tools-configs/eslint.config.mjs",
+        "relativePath": ".codacy/tools-configs/eslint.config.mjs",
+        "size": 3258,
+        "lastModified": "2026-06-28T10:35:03.792Z",
+        "hash": "1e3e5aa83771088009661f4391294e4c"
+      }
+    ],
+    [
+      ".codacy/tools-configs/languages-config.yaml",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.codacy/tools-configs/languages-config.yaml",
+        "relativePath": ".codacy/tools-configs/languages-config.yaml",
+        "size": 2794,
+        "lastModified": "2026-07-13T18:33:40.697Z",
+        "hash": "c02ac27bb97cf2a0444e78cdc4acb63c",
+        "language": "yaml"
+      }
+    ],
+    [
+      ".codacy/tools-configs/lizard.yaml",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.codacy/tools-configs/lizard.yaml",
+        "relativePath": ".codacy/tools-configs/lizard.yaml",
+        "size": 2357,
+        "lastModified": "2026-06-28T10:35:02.465Z",
+        "hash": "b72b693268f5a8ad276d9943f203da40",
+        "language": "yaml"
+      }
+    ],
+    [
+      ".codacy/tools-configs/pylint.rc",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.codacy/tools-configs/pylint.rc",
+        "relativePath": ".codacy/tools-configs/pylint.rc",
+        "size": 653,
+        "lastModified": "2026-06-28T10:35:09.082Z",
+        "hash": "c5a8160988c1c80f0426120c455367ab"
+      }
+    ],
+    [
+      ".codacy/tools-configs/revive.toml",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.codacy/tools-configs/revive.toml",
+        "relativePath": ".codacy/tools-configs/revive.toml",
+        "size": 1063,
+        "lastModified": "2026-06-28T10:35:02.803Z",
+        "hash": "2e8d53cff0462b55362e664765abd0fa"
+      }
+    ],
+    [
+      ".codacy/tools-configs/ruleset.xml",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.codacy/tools-configs/ruleset.xml",
+        "relativePath": ".codacy/tools-configs/ruleset.xml",
+        "size": 10106,
+        "lastModified": "2026-06-28T10:35:04.510Z",
+        "hash": "7319e765200f73acc9dec292697a575b",
+        "language": "xml"
+      }
+    ],
+    [
+      ".codacy/tools-configs/semgrep.yaml",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.codacy/tools-configs/semgrep.yaml",
+        "relativePath": ".codacy/tools-configs/semgrep.yaml",
+        "size": 1447060,
+        "lastModified": "2026-07-13T18:33:42.919Z",
+        "hash": "a32b472788ffa75f498053e2b66931e2",
+        "language": "yaml"
+      }
+    ],
+    [
+      ".codacy/tools-configs/trivy.yaml",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.codacy/tools-configs/trivy.yaml",
+        "relativePath": ".codacy/tools-configs/trivy.yaml",
+        "size": 94,
+        "lastModified": "2026-06-28T10:35:04.782Z",
+        "hash": "874980c67e727321ebe7e1806daf29e8",
+        "language": "yaml"
+      }
+    ],
+    [
+      ".dockerignore",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.dockerignore",
+        "relativePath": ".dockerignore",
+        "size": 23,
+        "lastModified": "2025-12-03T18:18:32.572Z",
+        "hash": "62643b0f9c834cf1d450cd07b5a26fa5"
+      }
+    ],
+    [
+      ".env",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.env",
+        "relativePath": ".env",
+        "size": 9412,
+        "lastModified": "2026-07-14T13:27:35.656Z",
+        "hash": "1f52419427cc77f0f3541d5d0de4b3ac"
+      }
+    ],
+    [
+      ".env.example",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.env.example",
+        "relativePath": ".env.example",
+        "size": 6905,
+        "lastModified": "2026-12-29T09:01:31.714Z",
+        "hash": "0887a87e22c448a4265a9657aa5240b4"
+      }
+    ],
+    [
+      ".mcp.json",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.mcp.json",
+        "relativePath": ".mcp.json",
+        "size": 216,
+        "lastModified": "2026-06-18T08:36:59.574Z",
+        "hash": "23bfce50df1e1069bcd93118436c9a45",
+        "language": "json"
+      }
+    ],
+    [
+      "Dockerfile",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/Dockerfile",
+        "relativePath": "Dockerfile",
+        "size": 6193,
+        "lastModified": "2026-12-29T09:01:31.714Z",
+        "hash": "4f903cee49012cc1dd23fc5e8c00e60b"
+      }
+    ],
+    [
+      "Dockerfile.base",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/Dockerfile.base",
+        "relativePath": "Dockerfile.base",
+        "size": 5793,
+        "lastModified": "2026-06-26T19:01:34.546Z",
+        "hash": "9d6ebcbd86e783dd0072f954f81f74f8"
+      }
+    ],
+    [
+      "LICENSE",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/LICENSE",
+        "relativePath": "LICENSE",
+        "size": 1072,
+        "lastModified": "2025-12-01T06:46:10.674Z",
+        "hash": "e18d80e7f9fb14167259a1de6e2d6df4"
+      }
+    ],
+    [
+      "README.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/README.md",
+        "relativePath": "README.md",
+        "size": 32070,
+        "lastModified": "2026-07-13T15:55:53.563Z",
+        "hash": "874b278fdd34ec2399be145e15ef6b70",
+        "language": "markdown"
+      }
+    ],
+    [
+      "app.js",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/app.js",
+        "relativePath": "app.js",
+        "size": 3697,
+        "lastModified": "2026-06-28T10:59:39.433Z",
+        "hash": "93a7a089d53dda6cc8c67fd4c7d6db44",
+        "language": "javascript",
+        "symbols": [
+          {
+            "name": "http",
+            "kind": 12,
+            "range": [
+              {
+                "line": 0,
+                "character": 6
+              },
+              {
+                "line": 0,
+                "character": 33
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "oracledb",
+            "kind": 12,
+            "range": [
+              {
+                "line": 1,
+                "character": 4
+              },
+              {
+                "line": 1,
+                "character": 12
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "err",
+            "kind": 12,
+            "range": [
+              {
+                "line": 2,
+                "character": 47
+              },
+              {
+                "line": 2,
+                "character": 50
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "PORT",
+            "kind": 12,
+            "range": [
+              {
+                "line": 4,
+                "character": 6
+              },
+              {
+                "line": 4,
+                "character": 76
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "HOST",
+            "kind": 12,
+            "range": [
+              {
+                "line": 5,
+                "character": 6
+              },
+              {
+                "line": 5,
+                "character": 44
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "requiredHealthEnv",
+            "kind": 12,
+            "range": [
+              {
+                "line": 7,
+                "character": 6
+              },
+              {
+                "line": 13,
+                "character": 1
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "DB_PROBE_TTL_MS",
+            "kind": 12,
+            "range": [
+              {
+                "line": 16,
+                "character": 6
+              },
+              {
+                "line": 16,
+                "character": 30
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "dbProbeCache",
+            "kind": 12,
+            "range": [
+              {
+                "line": 17,
+                "character": 4
+              },
+              {
+                "line": 17,
+                "character": 67
+              }
+            ],
+            "children": [
+              {
+                "name": "checkedAt",
+                "kind": 6,
+                "range": [
+                  {
+                    "line": 17,
+                    "character": 40
+                  },
+                  {
+                    "line": 17,
+                    "character": 52
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "error",
+                "kind": 6,
+                "range": [
+                  {
+                    "line": 17,
+                    "character": 54
+                  },
+                  {
+                    "line": 17,
+                    "character": 65
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "status",
+                "kind": 6,
+                "range": [
+                  {
+                    "line": 17,
+                    "character": 21
+                  },
+                  {
+                    "line": 17,
+                    "character": 38
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "probeDatabase",
+            "kind": 11,
+            "range": [
+              {
+                "line": 19,
+                "character": 0
+              },
+              {
+                "line": 49,
+                "character": 1
+              }
+            ],
+            "children": [
+              {
+                "name": "checkedAt",
+                "kind": 6,
+                "range": [
+                  {
+                    "line": 24,
+                    "character": 44
+                  },
+                  {
+                    "line": 24,
+                    "character": 58
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "checkedAt",
+                "kind": 6,
+                "range": [
+                  {
+                    "line": 30,
+                    "character": 45
+                  },
+                  {
+                    "line": 30,
+                    "character": 59
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "checkedAt",
+                "kind": 6,
+                "range": [
+                  {
+                    "line": 42,
+                    "character": 37
+                  },
+                  {
+                    "line": 42,
+                    "character": 51
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "checkedAt",
+                "kind": 6,
+                "range": [
+                  {
+                    "line": 44,
+                    "character": 37
+                  },
+                  {
+                    "line": 44,
+                    "character": 51
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "closeErr",
+                "kind": 12,
+                "range": [
+                  {
+                    "line": 46,
+                    "character": 49
+                  },
+                  {
+                    "line": 46,
+                    "character": 57
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "conn",
+                "kind": 12,
+                "range": [
+                  {
+                    "line": 34,
+                    "character": 6
+                  },
+                  {
+                    "line": 34,
+                    "character": 10
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "connectString",
+                "kind": 6,
+                "range": [
+                  {
+                    "line": 39,
+                    "character": 6
+                  },
+                  {
+                    "line": 39,
+                    "character": 118
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "err",
+                "kind": 12,
+                "range": [
+                  {
+                    "line": 43,
+                    "character": 11
+                  },
+                  {
+                    "line": 43,
+                    "character": 14
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "error",
+                "kind": 6,
+                "range": [
+                  {
+                    "line": 24,
+                    "character": 60
+                  },
+                  {
+                    "line": 24,
+                    "character": 95
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "error",
+                "kind": 6,
+                "range": [
+                  {
+                    "line": 30,
+                    "character": 61
+                  },
+                  {
+                    "line": 30,
+                    "character": 107
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "error",
+                "kind": 6,
+                "range": [
+                  {
+                    "line": 42,
+                    "character": 53
+                  },
+                  {
+                    "line": 42,
+                    "character": 64
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "error",
+                "kind": 6,
+                "range": [
+                  {
+                    "line": 44,
+                    "character": 53
+                  },
+                  {
+                    "line": 44,
+                    "character": 71
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "missingEnv",
+                "kind": 12,
+                "range": [
+                  {
+                    "line": 28,
+                    "character": 8
+                  },
+                  {
+                    "line": 28,
+                    "character": 69
+                  }
+                ],
+                "children": [
+                  {
+                    "name": "requiredHealthEnv.filter() callback",
+                    "kind": 11,
+                    "range": [
+                      {
+                        "line": 28,
+                        "character": 46
+                      },
+                      {
+                        "line": 28,
+                        "character": 68
+                      }
+                    ],
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "now",
+                "kind": 12,
+                "range": [
+                  {
+                    "line": 20,
+                    "character": 8
+                  },
+                  {
+                    "line": 20,
+                    "character": 24
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "password",
+                "kind": 6,
+                "range": [
+                  {
+                    "line": 38,
+                    "character": 6
+                  },
+                  {
+                    "line": 38,
+                    "character": 43
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "status",
+                "kind": 6,
+                "range": [
+                  {
+                    "line": 24,
+                    "character": 21
+                  },
+                  {
+                    "line": 24,
+                    "character": 42
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "status",
+                "kind": 6,
+                "range": [
+                  {
+                    "line": 30,
+                    "character": 21
+                  },
+                  {
+                    "line": 30,
+                    "character": 43
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "status",
+                "kind": 6,
+                "range": [
+                  {
+                    "line": 42,
+                    "character": 21
+                  },
+                  {
+                    "line": 42,
+                    "character": 35
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "status",
+                "kind": 6,
+                "range": [
+                  {
+                    "line": 44,
+                    "character": 21
+                  },
+                  {
+                    "line": 44,
+                    "character": 35
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "user",
+                "kind": 6,
+                "range": [
+                  {
+                    "line": 37,
+                    "character": 6
+                  },
+                  {
+                    "line": 37,
+                    "character": 39
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "catch() callback",
+            "kind": 11,
+            "range": [
+              {
+                "line": 52,
+                "character": 22
+              },
+              {
+                "line": 52,
+                "character": 30
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "sendJson",
+            "kind": 11,
+            "range": [
+              {
+                "line": 54,
+                "character": 0
+              },
+              {
+                "line": 61,
+                "character": 1
+              }
+            ],
+            "children": [
+              {
+                "name": "body",
+                "kind": 12,
+                "range": [
+                  {
+                    "line": 55,
+                    "character": 8
+                  },
+                  {
+                    "line": 55,
+                    "character": 47
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "'Cache-Control'",
+                "kind": 6,
+                "range": [
+                  {
+                    "line": 58,
+                    "character": 4
+                  },
+                  {
+                    "line": 58,
+                    "character": 31
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "'Content-Type'",
+                "kind": 6,
+                "range": [
+                  {
+                    "line": 57,
+                    "character": 4
+                  },
+                  {
+                    "line": 57,
+                    "character": 53
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "server",
+            "kind": 12,
+            "range": [
+              {
+                "line": 63,
+                "character": 6
+              },
+              {
+                "line": 111,
+                "character": 2
+              }
+            ],
+            "children": [
+              {
+                "name": "http.createServer() callback",
+                "kind": 11,
+                "range": [
+                  {
+                    "line": 63,
+                    "character": 33
+                  },
+                  {
+                    "line": 111,
+                    "character": 1
+                  }
+                ],
+                "children": [
+                  {
+                    "name": "configOk",
+                    "kind": 12,
+                    "range": [
+                      {
+                        "line": 68,
+                        "character": 10
+                      },
+                      {
+                        "line": 68,
+                        "character": 44
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "name": "db",
+                    "kind": 12,
+                    "range": [
+                      {
+                        "line": 70,
+                        "character": 10
+                      },
+                      {
+                        "line": 70,
+                        "character": 36
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "name": "error",
+                    "kind": 6,
+                    "range": [
+                      {
+                        "line": 110,
+                        "character": 23
+                      },
+                      {
+                        "line": 110,
+                        "character": 41
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "name": "health",
+                    "kind": 6,
+                    "range": [
+                      {
+                        "line": 105,
+                        "character": 6
+                      },
+                      {
+                        "line": 105,
+                        "character": 23
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "name": "healthy",
+                    "kind": 12,
+                    "range": [
+                      {
+                        "line": 71,
+                        "character": 10
+                      },
+                      {
+                        "line": 71,
+                        "character": 52
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "name": "missingEnv",
+                    "kind": 12,
+                    "range": [
+                      {
+                        "line": 67,
+                        "character": 10
+                      },
+                      {
+                        "line": 67,
+                        "character": 71
+                      }
+                    ],
+                    "children": [
+                      {
+                        "name": "requiredHealthEnv.filter() callback",
+                        "kind": 11,
+                        "range": [
+                          {
+                            "line": 67,
+                            "character": 48
+                          },
+                          {
+                            "line": 67,
+                            "character": 70
+                          }
+                        ],
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "now",
+                    "kind": 12,
+                    "range": [
+                      {
+                        "line": 73,
+                        "character": 10
+                      },
+                      {
+                        "line": 73,
+                        "character": 26
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "name": "payload",
+                    "kind": 12,
+                    "range": [
+                      {
+                        "line": 82,
+                        "character": 10
+                      },
+                      {
+                        "line": 97,
+                        "character": 5
+                      }
+                    ],
+                    "children": [
+                      {
+                        "name": "checks",
+                        "kind": 6,
+                        "range": [
+                          {
+                            "line": 87,
+                            "character": 6
+                          },
+                          {
+                            "line": 96,
+                            "character": 7
+                          }
+                        ],
+                        "children": [
+                          {
+                            "name": "configuration",
+                            "kind": 6,
+                            "range": [
+                              {
+                                "line": 88,
+                                "character": 8
+                              },
+                              {
+                                "line": 91,
+                                "character": 9
+                              }
+                            ],
+                            "children": [
+                              {
+                                "name": "missingEnv",
+                                "kind": 6,
+                                "range": [
+                                  {
+                                    "line": 90,
+                                    "character": 10
+                                  },
+                                  {
+                                    "line": 90,
+                                    "character": 20
+                                  }
+                                ],
+                                "children": []
+                              },
+                              {
+                                "name": "status",
+                                "kind": 6,
+                                "range": [
+                                  {
+                                    "line": 89,
+                                    "character": 10
+                                  },
+                                  {
+                                    "line": 89,
+                                    "character": 44
+                                  }
+                                ],
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "name": "database",
+                            "kind": 6,
+                            "range": [
+                              {
+                                "line": 92,
+                                "character": 8
+                              },
+                              {
+                                "line": 95,
+                                "character": 9
+                              }
+                            ],
+                            "children": [
+                              {
+                                "name": "<unknown>",
+                                "kind": 6,
+                                "range": [
+                                  {
+                                    "line": 94,
+                                    "character": 10
+                                  },
+                                  {
+                                    "line": 94,
+                                    "character": 50
+                                  }
+                                ],
+                                "children": []
+                              },
+                              {
+                                "name": "status",
+                                "kind": 6,
+                                "range": [
+                                  {
+                                    "line": 93,
+                                    "character": 10
+                                  },
+                                  {
+                                    "line": 93,
+                                    "character": 27
+                                  }
+                                ],
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "service",
+                        "kind": 6,
+                        "range": [
+                          {
+                            "line": 84,
+                            "character": 6
+                          },
+                          {
+                            "line": 84,
+                            "character": 42
+                          }
+                        ],
+                        "children": []
+                      },
+                      {
+                        "name": "status",
+                        "kind": 6,
+                        "range": [
+                          {
+                            "line": 83,
+                            "character": 6
+                          },
+                          {
+                            "line": 83,
+                            "character": 46
+                          }
+                        ],
+                        "children": []
+                      },
+                      {
+                        "name": "timestamp",
+                        "kind": 6,
+                        "range": [
+                          {
+                            "line": 85,
+                            "character": 6
+                          },
+                          {
+                            "line": 85,
+                            "character": 19
+                          }
+                        ],
+                        "children": []
+                      },
+                      {
+                        "name": "uptimeSeconds",
+                        "kind": 6,
+                        "range": [
+                          {
+                            "line": 86,
+                            "character": 6
+                          },
+                          {
+                            "line": 86,
+                            "character": 49
+                          }
+                        ],
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "service",
+                    "kind": 6,
+                    "range": [
+                      {
+                        "line": 104,
+                        "character": 6
+                      },
+                      {
+                        "line": 104,
+                        "character": 42
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "name": "ts",
+                    "kind": 12,
+                    "range": [
+                      {
+                        "line": 74,
+                        "character": 10
+                      },
+                      {
+                        "line": 80,
+                        "character": 60
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "name": "url",
+                    "kind": 12,
+                    "range": [
+                      {
+                        "line": 64,
+                        "character": 8
+                      },
+                      {
+                        "line": 64,
+                        "character": 75
+                      }
+                    ],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "server.listen() callback",
+            "kind": 11,
+            "range": [
+              {
+                "line": 113,
+                "character": 26
+              },
+              {
+                "line": 115,
+                "character": 1
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    ],
+    [
+      "docker-compose.yml",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docker-compose.yml",
+        "relativePath": "docker-compose.yml",
+        "size": 10393,
+        "lastModified": "2026-12-29T09:01:31.714Z",
+        "hash": "f2f2d9556ff2b9c28e0cd597d2d082de",
+        "language": "yaml"
+      }
+    ],
+    [
+      "docs/README.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/README.md",
+        "relativePath": "docs/README.md",
+        "size": 2948,
+        "lastModified": "2026-06-27T02:04:49.895Z",
+        "hash": "d316f3374388e7b706a67cec4aa525ec",
+        "language": "markdown"
+      }
+    ],
+    [
+      "docs/api/README.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/api/README.md",
+        "relativePath": "docs/api/README.md",
+        "size": 4287,
+        "lastModified": "2026-06-27T02:03:52.949Z",
+        "hash": "93a60f2785697393595210ee4f2e7165",
+        "language": "markdown"
+      }
+    ],
+    [
+      "docs/cli/phase-7-testing.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/cli/phase-7-testing.md",
+        "relativePath": "docs/cli/phase-7-testing.md",
+        "size": 13204,
+        "lastModified": "2026-06-24T12:48:07.896Z",
+        "hash": "f8ade15f01c04c006bf18185b6ea5e2b",
+        "language": "markdown"
+      }
+    ],
+    [
+      "docs/cli/testing.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/cli/testing.md",
+        "relativePath": "docs/cli/testing.md",
+        "size": 5981,
+        "lastModified": "2026-06-24T12:44:22.850Z",
+        "hash": "2b8a80fdee4ee18d6101218f0205180b",
+        "language": "markdown"
+      }
+    ],
+    [
+      "docs/cli/user-guide.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/cli/user-guide.md",
+        "relativePath": "docs/cli/user-guide.md",
+        "size": 22848,
+        "lastModified": "2026-12-29T09:01:31.714Z",
+        "hash": "74ff41bd75de37f8bf218e46373ed4b6",
+        "language": "markdown"
+      }
+    ],
+    [
+      "docs/database/apex-installation.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/database/apex-installation.md",
+        "relativePath": "docs/database/apex-installation.md",
+        "size": 2597,
+        "lastModified": "2026-06-24T19:07:07.163Z",
+        "hash": "5c10df04097523b2e13639bfd3683b09",
+        "language": "markdown"
+      }
+    ],
+    [
+      "docs/database/connectivity.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/database/connectivity.md",
+        "relativePath": "docs/database/connectivity.md",
+        "size": 3351,
+        "lastModified": "2026-06-24T19:07:16.203Z",
+        "hash": "b6da6b73747dd39f319cca364224f59a",
+        "language": "markdown"
+      }
+    ],
+    [
+      "docs/database/external-access.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/database/external-access.md",
+        "relativePath": "docs/database/external-access.md",
+        "size": 4420,
+        "lastModified": "2026-06-24T19:07:40.459Z",
+        "hash": "9fb819442ede4f07688602aba3616198",
+        "language": "markdown"
+      }
+    ],
+    [
+      "docs/database/ords-rest-api.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/database/ords-rest-api.md",
+        "relativePath": "docs/database/ords-rest-api.md",
+        "size": 7867,
+        "lastModified": "2026-06-27T02:04:22.236Z",
+        "hash": "0d6c7087ec10c8c06fe49fc387662991",
+        "language": "markdown"
+      }
+    ],
+    [
+      "docs/database/sample-schemas.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/database/sample-schemas.md",
+        "relativePath": "docs/database/sample-schemas.md",
+        "size": 10555,
+        "lastModified": "2026-07-14T13:27:38.378Z",
+        "hash": "bbfb861895d44f37fcaef8eab30d1983",
+        "language": "markdown"
+      }
+    ],
+    [
+      "docs/faq.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/faq.md",
+        "relativePath": "docs/faq.md",
+        "size": 6011,
+        "lastModified": "2026-06-24T19:10:22.345Z",
+        "hash": "4de8755be0037e634d5e7d342e747100",
+        "language": "markdown"
+      }
+    ],
+    [
+      "docs/mcp/README.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/mcp/README.md",
+        "relativePath": "docs/mcp/README.md",
+        "size": 5972,
+        "lastModified": "2026-06-27T02:03:52.949Z",
+        "hash": "c795af2051ea7fefc8ff28fdcdd030e5",
+        "language": "markdown"
+      }
+    ],
+    [
+      "docs/operations/configuration-reference.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/operations/configuration-reference.md",
+        "relativePath": "docs/operations/configuration-reference.md",
+        "size": 4902,
+        "lastModified": "2026-06-24T14:04:03.869Z",
+        "hash": "35a7a663bc90cce5674a36f31dad08e5",
+        "language": "markdown"
+      }
+    ],
+    [
+      "docs/operations/deployment-guide.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/operations/deployment-guide.md",
+        "relativePath": "docs/operations/deployment-guide.md",
+        "size": 8863,
+        "lastModified": "2026-06-22T16:42:10.652Z",
+        "hash": "bdd90da76f86490395e091be78dc00e2",
+        "language": "markdown"
+      }
+    ],
+    [
+      "docs/operations/docker-publishing.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/operations/docker-publishing.md",
+        "relativePath": "docs/operations/docker-publishing.md",
+        "size": 5979,
+        "lastModified": "2026-06-22T10:29:45.644Z",
+        "hash": "8ee656b18d1b44e114b9f629f9238587",
+        "language": "markdown"
+      }
+    ],
+    [
+      "docs/operations/monitoring.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/operations/monitoring.md",
+        "relativePath": "docs/operations/monitoring.md",
+        "size": 3509,
+        "lastModified": "2026-06-24T19:07:16.201Z",
+        "hash": "ba1c0de62e010899f14121140a03a404",
+        "language": "markdown"
+      }
+    ],
+    [
+      "docs/operations/service-management.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/operations/service-management.md",
+        "relativePath": "docs/operations/service-management.md",
+        "size": 3773,
+        "lastModified": "2026-06-24T19:09:23.359Z",
+        "hash": "194a916db4db42d647c958ae7969f3e8",
+        "language": "markdown"
+      }
+    ],
+    [
+      "docs/operations/startup-configuration.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/operations/startup-configuration.md",
+        "relativePath": "docs/operations/startup-configuration.md",
+        "size": 13172,
+        "lastModified": "2026-06-24T19:16:09.403Z",
+        "hash": "c9436144d8317253df4ce304d47e63c9",
+        "language": "markdown"
+      }
+    ],
+    [
+      "docs/operations/troubleshooting.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/operations/troubleshooting.md",
+        "relativePath": "docs/operations/troubleshooting.md",
+        "size": 7447,
+        "lastModified": "2026-06-24T19:09:03.381Z",
+        "hash": "631aceb6d787f69f44cf904bcd663b5d",
+        "language": "markdown"
+      }
+    ],
+    [
+      "docs/quick-reference.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/quick-reference.md",
+        "relativePath": "docs/quick-reference.md",
+        "size": 4360,
+        "lastModified": "2026-07-13T15:55:53.563Z",
+        "hash": "5a261a5c8efb038a43d0b07c19a856af",
+        "language": "markdown"
+      }
+    ],
+    [
+      "docs/roadmap/tools-reference.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/roadmap/tools-reference.md",
+        "relativePath": "docs/roadmap/tools-reference.md",
+        "size": 16216,
+        "lastModified": "2026-06-24T19:07:52.827Z",
+        "hash": "f030bcba29773d9569ee17445bddded4",
+        "language": "markdown"
+      }
+    ],
+    [
+      "docs/security/production-hardening.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/security/production-hardening.md",
+        "relativePath": "docs/security/production-hardening.md",
+        "size": 9113,
+        "lastModified": "2026-06-22T16:42:10.652Z",
+        "hash": "3f59cca1dd00fa1c067b44913471c501",
+        "language": "markdown"
+      }
+    ],
+    [
+      "docs/security/security-audit.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/security/security-audit.md",
+        "relativePath": "docs/security/security-audit.md",
+        "size": 6763,
+        "lastModified": "2026-06-26T18:24:56.053Z",
+        "hash": "72f6cff09b03fb43ee2a9ad004d73765",
+        "language": "markdown"
+      }
+    ],
+    [
+      "docs/security/security.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/security/security.md",
+        "relativePath": "docs/security/security.md",
+        "size": 5893,
+        "lastModified": "2026-06-22T10:29:45.654Z",
+        "hash": "b15ceaf15337107f8699af5aaf35d3c0",
+        "language": "markdown"
+      }
+    ],
+    [
+      "docs/testing/automation-guide.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/testing/automation-guide.md",
+        "relativePath": "docs/testing/automation-guide.md",
+        "size": 8026,
+        "lastModified": "2026-07-13T19:17:17.532Z",
+        "hash": "686a13ef7a0c72ff12d55f47ea5e00e8",
+        "language": "markdown"
+      }
+    ],
+    [
+      "libs/oracle/SQLcl/sqlcl-latest.zip",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/SQLcl/sqlcl-latest.zip",
+        "relativePath": "libs/oracle/SQLcl/sqlcl-latest.zip",
+        "size": 92132703,
+        "lastModified": "2025-07-28T08:52:16.170Z",
+        "hash": "14a776af64a96e471345b01be2cffe0e"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient-basic-linux.x64-19.26.0.0.0dbru.zip",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient-basic-linux.x64-19.26.0.0.0dbru.zip",
+        "relativePath": "libs/oracle/clients/instantclient-basic-linux.x64-19.26.0.0.0dbru.zip",
+        "size": 77020960,
+        "lastModified": "2025-12-01T06:50:45.669Z",
+        "hash": "3904d979d9e43296c835f2c4f1ecb064"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient-basic-linux.x64-21.17.0.0.0dbru.zip",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient-basic-linux.x64-21.17.0.0.0dbru.zip",
+        "relativePath": "libs/oracle/clients/instantclient-basic-linux.x64-21.17.0.0.0dbru.zip",
+        "size": 83559858,
+        "lastModified": "2025-12-01T06:50:45.707Z",
+        "hash": "047113bf96026bcf526fe8919dbe94c3"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient-basic-linux.x64-23.7.0.25.01.zip",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient-basic-linux.x64-23.7.0.25.01.zip",
+        "relativePath": "libs/oracle/clients/instantclient-basic-linux.x64-23.7.0.25.01.zip",
+        "size": 128438949,
+        "lastModified": "2025-12-01T06:50:45.764Z",
+        "hash": "2c9d0d48dc47d434e22d08366b233c11"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_19_26/BASIC_LICENSE",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/BASIC_LICENSE",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/BASIC_LICENSE",
+        "size": 5780,
+        "lastModified": "2025-12-01T06:50:45.764Z",
+        "hash": "a4e7eaf268c4efe9a6b61fb260daadbc"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_19_26/BASIC_README",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/BASIC_README",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/BASIC_README",
+        "size": 1634,
+        "lastModified": "2025-12-01T06:50:45.764Z",
+        "hash": "63ea7c83db37b90dce66cbf7197cc016"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_19_26/adrci",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/adrci",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/adrci",
+        "size": 41984,
+        "lastModified": "2025-12-01T06:50:45.764Z",
+        "hash": "87e338764e72c7af7f534872f3f6ace6"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_19_26/genezi",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/genezi",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/genezi",
+        "size": 59328,
+        "lastModified": "2025-12-01T06:50:45.765Z",
+        "hash": "83c422b8dac80d6033cd0b05072d6c99"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_19_26/libccme_asym.so",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/libccme_asym.so",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/libccme_asym.so",
+        "size": 640088,
+        "lastModified": "2025-12-01T06:50:45.765Z",
+        "hash": "f04e1e08a1a8d6833d8aa78c3d6dba88"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_19_26/libccme_base.so",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/libccme_base.so",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/libccme_base.so",
+        "size": 821488,
+        "lastModified": "2025-12-01T06:50:45.767Z",
+        "hash": "0cc5fc87e62c32388d7dde5ceeab963d"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_19_26/libccme_base_non_fips.so",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/libccme_base_non_fips.so",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/libccme_base_non_fips.so",
+        "size": 713792,
+        "lastModified": "2025-12-01T06:50:45.769Z",
+        "hash": "ce4dec0dcf1f03240c30531c98de85fd"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_19_26/libccme_ecc.so",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/libccme_ecc.so",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/libccme_ecc.so",
+        "size": 1080384,
+        "lastModified": "2025-12-01T06:50:45.770Z",
+        "hash": "79c4bdf01099c35e0d6e37cc0728125d"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_19_26/libccme_ecc_non_fips.so",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/libccme_ecc_non_fips.so",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/libccme_ecc_non_fips.so",
+        "size": 151744,
+        "lastModified": "2025-12-01T06:50:45.770Z",
+        "hash": "add60c3fb131872dfc9b9079fc1c9a7c"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_19_26/libclntsh.so.19.1",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/libclntsh.so.19.1",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/libclntsh.so.19.1",
+        "size": 82725112,
+        "lastModified": "2025-12-01T06:50:45.809Z",
+        "hash": "d3aabfe58f4eea055b455ceaba43ecac"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_19_26/libclntshcore.so.19.1",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/libclntshcore.so.19.1",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/libclntshcore.so.19.1",
+        "size": 8062680,
+        "lastModified": "2025-12-01T06:50:45.813Z",
+        "hash": "13bae8f5813ed55ae6b38616531c7402"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_19_26/libcryptocme.so",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/libcryptocme.so",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/libcryptocme.so",
+        "size": 403440,
+        "lastModified": "2025-12-01T06:50:45.813Z",
+        "hash": "efcdb1c8a260a41c76f1075e1d7ff3b8"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_19_26/libipc1.so",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/libipc1.so",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/libipc1.so",
+        "size": 3813840,
+        "lastModified": "2025-12-01T06:50:45.815Z",
+        "hash": "ab3f38a8a7d11c34ec4b22c07832dd66"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_19_26/libmql1.so",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/libmql1.so",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/libmql1.so",
+        "size": 478784,
+        "lastModified": "2025-12-01T06:50:45.815Z",
+        "hash": "4f6f5565464062e1b4aba2a36b58a74d"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_19_26/libnnz19.so",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/libnnz19.so",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/libnnz19.so",
+        "size": 5910424,
+        "lastModified": "2025-12-01T06:50:45.820Z",
+        "hash": "9a9b05e5868cb59c9e4468f6bcea299a"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_19_26/libocci.so.19.1",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/libocci.so.19.1",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/libocci.so.19.1",
+        "size": 2337384,
+        "lastModified": "2025-12-01T06:50:45.821Z",
+        "hash": "94d87fd9bb71cbec617e713948212d71"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_19_26/libociei.so",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/libociei.so",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/libociei.so",
+        "size": 130576848,
+        "lastModified": "2025-12-01T06:50:45.882Z",
+        "hash": "72c8b6d7bf31ae409025155d896d1a4f"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_19_26/libocijdbc19.so",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/libocijdbc19.so",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/libocijdbc19.so",
+        "size": 153624,
+        "lastModified": "2025-12-01T06:50:45.882Z",
+        "hash": "d76fd63d752697e4d44182bdf9ad7f06"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_19_26/liboramysql19.so",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/liboramysql19.so",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/liboramysql19.so",
+        "size": 116352,
+        "lastModified": "2025-12-01T06:50:45.882Z",
+        "hash": "ce1f64ccaaf011928bb0667f882ffd3b"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_19_26/libtfojdbc1.so",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/libtfojdbc1.so",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/libtfojdbc1.so",
+        "size": 18840,
+        "lastModified": "2025-12-01T06:50:45.883Z",
+        "hash": "e790eeb246b339fd6297e7e237294b11"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_19_26/network/admin/README",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/network/admin/README",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/network/admin/README",
+        "size": 502,
+        "lastModified": "2025-12-01T06:50:45.883Z",
+        "hash": "f4f0bc299cbfd3f53670fe08f6bd7a22"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_19_26/ojdbc8.jar",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/ojdbc8.jar",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/ojdbc8.jar",
+        "size": 4533489,
+        "lastModified": "2025-12-01T06:50:45.885Z",
+        "hash": "c6fcc29159d984c5bedb51f116e61d1b"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_19_26/ucp.jar",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/ucp.jar",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/ucp.jar",
+        "size": 1698367,
+        "lastModified": "2025-12-01T06:50:45.886Z",
+        "hash": "0e283588323c26a07d50186b10103b45"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_19_26/uidrvci",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/uidrvci",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/uidrvci",
+        "size": 237840,
+        "lastModified": "2025-12-01T06:50:45.886Z",
+        "hash": "439d75d3ca2c278ed069dbd0bb1e849e"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_19_26/xstreams.jar",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/xstreams.jar",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/xstreams.jar",
+        "size": 31825,
+        "lastModified": "2025-12-01T06:50:45.886Z",
+        "hash": "e83756cf58e89cc170afe1f25f6e6d2d"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_21_17/BASIC_LICENSE",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_21_17/BASIC_LICENSE",
+        "relativePath": "libs/oracle/clients/instantclient_21_17/BASIC_LICENSE",
+        "size": 5780,
+        "lastModified": "2025-12-01T06:50:45.887Z",
+        "hash": "a4e7eaf268c4efe9a6b61fb260daadbc"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_21_17/BASIC_README",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_21_17/BASIC_README",
+        "relativePath": "libs/oracle/clients/instantclient_21_17/BASIC_README",
+        "size": 1634,
+        "lastModified": "2025-12-01T06:50:45.887Z",
+        "hash": "e1cec3e7f6f03849db95ad7f86242699"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_21_17/adrci",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_21_17/adrci",
+        "relativePath": "libs/oracle/clients/instantclient_21_17/adrci",
+        "size": 42184,
+        "lastModified": "2025-12-01T06:50:45.887Z",
+        "hash": "19c95d6a08a2ba7d39c69b501bab5885"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_21_17/genezi",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_21_17/genezi",
+        "relativePath": "libs/oracle/clients/instantclient_21_17/genezi",
+        "size": 59536,
+        "lastModified": "2025-12-01T06:50:45.887Z",
+        "hash": "45585cdb8f0ba2a8871f20b6eb8f79bd"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_21_17/libclntsh.so.21.1",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_21_17/libclntsh.so.21.1",
+        "relativePath": "libs/oracle/clients/instantclient_21_17/libclntsh.so.21.1",
+        "size": 84281056,
+        "lastModified": "2025-12-01T06:50:45.921Z",
+        "hash": "2b99f5b18ab6b298406546e5f3ed5560"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_21_17/libclntshcore.so.21.1",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_21_17/libclntshcore.so.21.1",
+        "relativePath": "libs/oracle/clients/instantclient_21_17/libclntshcore.so.21.1",
+        "size": 8111824,
+        "lastModified": "2025-12-01T06:50:45.925Z",
+        "hash": "e4b4cfba77ba81a9cc3e81754c76dab0"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_21_17/libnnz21.so",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_21_17/libnnz21.so",
+        "relativePath": "libs/oracle/clients/instantclient_21_17/libnnz21.so",
+        "size": 5901568,
+        "lastModified": "2025-12-01T06:50:45.928Z",
+        "hash": "76beb406e40176d4d9bf6e2bb2da3116"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_21_17/libocci.so.21.1",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_21_17/libocci.so.21.1",
+        "relativePath": "libs/oracle/clients/instantclient_21_17/libocci.so.21.1",
+        "size": 2374880,
+        "lastModified": "2025-12-01T06:50:45.931Z",
+        "hash": "99e075faf23faa4957d4d160b8275c37"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_21_17/libocci_gcc53.so.21.1",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_21_17/libocci_gcc53.so.21.1",
+        "relativePath": "libs/oracle/clients/instantclient_21_17/libocci_gcc53.so.21.1",
+        "size": 956832,
+        "lastModified": "2025-12-01T06:50:45.932Z",
+        "hash": "7610f9ee88236aae6844ba2a2f7c6a6d"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_21_17/libociei.so",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_21_17/libociei.so",
+        "relativePath": "libs/oracle/clients/instantclient_21_17/libociei.so",
+        "size": 142717496,
+        "lastModified": "2025-12-01T06:50:45.992Z",
+        "hash": "45ddd0e7740b77d347e0a2b69e4b5fd4"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_21_17/libocijdbc21.so",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_21_17/libocijdbc21.so",
+        "relativePath": "libs/oracle/clients/instantclient_21_17/libocijdbc21.so",
+        "size": 153616,
+        "lastModified": "2025-12-01T06:50:45.993Z",
+        "hash": "a7be9aaedcdffa4ea2228aacb2bfe79d"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_21_17/liboramysql.so",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_21_17/liboramysql.so",
+        "relativePath": "libs/oracle/clients/instantclient_21_17/liboramysql.so",
+        "size": 116184,
+        "lastModified": "2025-12-01T06:50:45.993Z",
+        "hash": "d565d3a40a835e396adf10e0114b22c8"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_21_17/network/admin/README",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_21_17/network/admin/README",
+        "relativePath": "libs/oracle/clients/instantclient_21_17/network/admin/README",
+        "size": 502,
+        "lastModified": "2025-12-01T06:50:45.993Z",
+        "hash": "f4f0bc299cbfd3f53670fe08f6bd7a22"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_21_17/ojdbc11.jar",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_21_17/ojdbc11.jar",
+        "relativePath": "libs/oracle/clients/instantclient_21_17/ojdbc11.jar",
+        "size": 5251900,
+        "lastModified": "2025-12-01T06:50:45.995Z",
+        "hash": "b92f0c5e7917d1e0f9d948fcc11c658a"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_21_17/ojdbc8.jar",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_21_17/ojdbc8.jar",
+        "relativePath": "libs/oracle/clients/instantclient_21_17/ojdbc8.jar",
+        "size": 5159560,
+        "lastModified": "2025-12-01T06:50:45.998Z",
+        "hash": "9307d2800a70d6b3508978d118b09581"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_21_17/ucp.jar",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_21_17/ucp.jar",
+        "relativePath": "libs/oracle/clients/instantclient_21_17/ucp.jar",
+        "size": 1806289,
+        "lastModified": "2025-12-01T06:50:46.000Z",
+        "hash": "6fb0806adee49fef7ae257427fd5d0fb"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_21_17/uidrvci",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_21_17/uidrvci",
+        "relativePath": "libs/oracle/clients/instantclient_21_17/uidrvci",
+        "size": 240200,
+        "lastModified": "2025-12-01T06:50:46.003Z",
+        "hash": "7d6ad73d7fb4f973e8e70ab9a4dab0d8"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_21_17/xstreams.jar",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_21_17/xstreams.jar",
+        "relativePath": "libs/oracle/clients/instantclient_21_17/xstreams.jar",
+        "size": 31869,
+        "lastModified": "2025-12-01T06:50:46.003Z",
+        "hash": "e2e50b2fa0a15cad6f38774c1ca79863"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_23_7/BASIC_LICENSE",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/BASIC_LICENSE",
+        "relativePath": "libs/oracle/clients/instantclient_23_7/BASIC_LICENSE",
+        "size": 6506,
+        "lastModified": "2025-12-01T06:50:46.004Z",
+        "hash": "e311037adcbd0d13e4d1e6e20f21c848"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_23_7/BASIC_README",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/BASIC_README",
+        "relativePath": "libs/oracle/clients/instantclient_23_7/BASIC_README",
+        "size": 409,
+        "lastModified": "2025-12-01T06:50:46.004Z",
+        "hash": "fe288d3389be8025b22b6e15047da00d"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_23_7/adrci",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/adrci",
+        "relativePath": "libs/oracle/clients/instantclient_23_7/adrci",
+        "size": 42768,
+        "lastModified": "2025-12-01T06:50:46.004Z",
+        "hash": "881a044d8786eea9f4d5f977d364b88a"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_23_7/fips.so",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/fips.so",
+        "relativePath": "libs/oracle/clients/instantclient_23_7/fips.so",
+        "size": 2127136,
+        "lastModified": "2025-12-01T06:50:46.005Z",
+        "hash": "e58e2d79d32443d7fd10171392d3783c"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_23_7/genezi",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/genezi",
+        "relativePath": "libs/oracle/clients/instantclient_23_7/genezi",
+        "size": 72888,
+        "lastModified": "2025-12-01T06:50:46.005Z",
+        "hash": "f3c58840df96909a31fb64adc3dadca5"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_23_7/legacy.so",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/legacy.so",
+        "relativePath": "libs/oracle/clients/instantclient_23_7/legacy.so",
+        "size": 5475144,
+        "lastModified": "2025-12-01T06:50:46.008Z",
+        "hash": "4ffe12ce8fc247223b94d34df1d43e55"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_23_7/libclntsh.so.23.1",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/libclntsh.so.23.1",
+        "relativePath": "libs/oracle/clients/instantclient_23_7/libclntsh.so.23.1",
+        "size": 95358448,
+        "lastModified": "2025-12-01T06:50:46.049Z",
+        "hash": "0c9bbbde534fe08f6262ca0a73c4181c"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_23_7/libclntshcore.so.23.1",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/libclntshcore.so.23.1",
+        "relativePath": "libs/oracle/clients/instantclient_23_7/libclntshcore.so.23.1",
+        "size": 5269960,
+        "lastModified": "2025-12-01T06:50:46.052Z",
+        "hash": "3a56f030578cff50804c66083b83774f"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_23_7/libnnz.so",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/libnnz.so",
+        "relativePath": "libs/oracle/clients/instantclient_23_7/libnnz.so",
+        "size": 9858728,
+        "lastModified": "2025-12-01T06:50:46.056Z",
+        "hash": "9767eb3fc9ee56d94c2b7aea5193a25c"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_23_7/libocci.so.23.1",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/libocci.so.23.1",
+        "relativePath": "libs/oracle/clients/instantclient_23_7/libocci.so.23.1",
+        "size": 1321216,
+        "lastModified": "2025-12-01T06:50:46.057Z",
+        "hash": "0ee5fe739d2b157ff9cc616092740928"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_23_7/libociei.so",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/libociei.so",
+        "relativePath": "libs/oracle/clients/instantclient_23_7/libociei.so",
+        "size": 201544144,
+        "lastModified": "2025-12-01T06:50:46.143Z",
+        "hash": "b2c7c3c72e683a5b65b14f753124c93c"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_23_7/libocijdbc23.so",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/libocijdbc23.so",
+        "relativePath": "libs/oracle/clients/instantclient_23_7/libocijdbc23.so",
+        "size": 164328,
+        "lastModified": "2025-12-01T06:50:46.144Z",
+        "hash": "1e47b5698030885bbf0ae8d653a54c56"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_23_7/libtfojdbc1.so",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/libtfojdbc1.so",
+        "relativePath": "libs/oracle/clients/instantclient_23_7/libtfojdbc1.so",
+        "size": 18792,
+        "lastModified": "2025-12-01T06:50:46.145Z",
+        "hash": "a2954fef1f953d0abd3cb1a71bd4408d"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_23_7/network/admin/README",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/network/admin/README",
+        "relativePath": "libs/oracle/clients/instantclient_23_7/network/admin/README",
+        "size": 502,
+        "lastModified": "2025-12-01T06:50:46.145Z",
+        "hash": "f4f0bc299cbfd3f53670fe08f6bd7a22"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_23_7/ojdbc11.jar",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/ojdbc11.jar",
+        "relativePath": "libs/oracle/clients/instantclient_23_7/ojdbc11.jar",
+        "size": 7307859,
+        "lastModified": "2025-12-01T06:50:46.148Z",
+        "hash": "c2afafffd0efb0b5b24619c48f59ff17"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_23_7/ojdbc17.jar",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/ojdbc17.jar",
+        "relativePath": "libs/oracle/clients/instantclient_23_7/ojdbc17.jar",
+        "size": 7310772,
+        "lastModified": "2025-12-01T06:50:46.151Z",
+        "hash": "03cf5174edb8d7569889921d53e7a1ba"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_23_7/ojdbc8.jar",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/ojdbc8.jar",
+        "relativePath": "libs/oracle/clients/instantclient_23_7/ojdbc8.jar",
+        "size": 7193413,
+        "lastModified": "2025-12-01T06:50:46.155Z",
+        "hash": "4db0e1611b3b803acec532eaecdb644e"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_23_7/pkcs11.so",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/pkcs11.so",
+        "relativePath": "libs/oracle/clients/instantclient_23_7/pkcs11.so",
+        "size": 5496672,
+        "lastModified": "2025-12-01T06:50:46.158Z",
+        "hash": "e6853abad5c69d39f497f07c6478b1a4"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_23_7/ucp.jar",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/ucp.jar",
+        "relativePath": "libs/oracle/clients/instantclient_23_7/ucp.jar",
+        "size": 1500323,
+        "lastModified": "2025-12-01T06:50:46.160Z",
+        "hash": "dbba78fda8e7587e726eafb95521b53b"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_23_7/ucp11.jar",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/ucp11.jar",
+        "relativePath": "libs/oracle/clients/instantclient_23_7/ucp11.jar",
+        "size": 1543071,
+        "lastModified": "2025-12-01T06:50:46.162Z",
+        "hash": "661cbfcd271685a45599b9c6228b2a30"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_23_7/ucp17.jar",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/ucp17.jar",
+        "relativePath": "libs/oracle/clients/instantclient_23_7/ucp17.jar",
+        "size": 1543765,
+        "lastModified": "2025-12-01T06:50:46.163Z",
+        "hash": "b38c02d9467bad35ec80001840a9c054"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_23_7/uidrvci",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/uidrvci",
+        "relativePath": "libs/oracle/clients/instantclient_23_7/uidrvci",
+        "size": 183696,
+        "lastModified": "2025-12-01T06:50:46.166Z",
+        "hash": "9df04cdd33483e44f9e0637c60bac029"
+      }
+    ],
+    [
+      "libs/oracle/clients/instantclient_23_7/xstreams.jar",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/xstreams.jar",
+        "relativePath": "libs/oracle/clients/instantclient_23_7/xstreams.jar",
+        "size": 32663,
+        "lastModified": "2025-12-01T06:50:46.166Z",
+        "hash": "86f08fe4093fcce89536ea6266cf8d55"
+      }
+    ],
+    [
+      "log-vector.txt",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/log-vector.txt",
+        "relativePath": "log-vector.txt",
+        "size": 6833,
+        "lastModified": "2026-12-09T09:46:40.297Z",
+        "hash": "2e0076ba580e8ff751f408bda7c1f1e9"
+      }
+    ],
+    [
+      "log.txt",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/log.txt",
+        "relativePath": "log.txt",
+        "size": 5490,
+        "lastModified": "2026-12-07T19:45:54.727Z",
+        "hash": "799e7489954a0889befb75523ca75219"
+      }
+    ],
+    [
+      "logs/security-reports/demasy-server-scan_20260615_173330.html",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/logs/security-reports/demasy-server-scan_20260615_173330.html",
+        "relativePath": "logs/security-reports/demasy-server-scan_20260615_173330.html",
+        "size": 179895,
+        "lastModified": "2026-06-15T14:34:15.097Z",
+        "hash": "95ccfb93668fbdd83979749b1826196c",
+        "language": "html"
+      }
+    ],
+    [
+      "logs/security-reports/demasy-server-scan_20260615_173330.json",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/logs/security-reports/demasy-server-scan_20260615_173330.json",
+        "relativePath": "logs/security-reports/demasy-server-scan_20260615_173330.json",
+        "size": 2069867,
+        "lastModified": "2026-06-15T14:34:14.983Z",
+        "hash": "4d7ee177fb72c8eb5f2a75896f5770d5",
+        "language": "json"
+      }
+    ],
+    [
+      "logs/security-reports/demasy-server-scan_20260615_173330.sarif",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/logs/security-reports/demasy-server-scan_20260615_173330.sarif",
+        "relativePath": "logs/security-reports/demasy-server-scan_20260615_173330.sarif",
+        "size": 233719,
+        "lastModified": "2026-06-15T14:34:15.202Z",
+        "hash": "593f87027a7a496c67f930ca40658300"
+      }
+    ],
+    [
+      "logs/security-reports/oracle-db-scan_20260615_172700.html",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/logs/security-reports/oracle-db-scan_20260615_172700.html",
+        "relativePath": "logs/security-reports/oracle-db-scan_20260615_172700.html",
+        "size": 0,
+        "lastModified": "2026-06-15T14:28:57.277Z",
+        "hash": "d41d8cd98f00b204e9800998ecf8427e",
+        "language": "html"
+      }
+    ],
+    [
+      "logs/security-reports/oracle-db-scan_20260615_172700.json",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/logs/security-reports/oracle-db-scan_20260615_172700.json",
+        "relativePath": "logs/security-reports/oracle-db-scan_20260615_172700.json",
+        "size": 2662152,
+        "lastModified": "2026-06-15T14:28:57.167Z",
+        "hash": "15093addd82cf1c4fb150b9a2d0bd3b3",
+        "language": "json"
+      }
+    ],
+    [
+      "logs/security-reports/oracle-db-scan_20260615_173330.html",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/logs/security-reports/oracle-db-scan_20260615_173330.html",
+        "relativePath": "logs/security-reports/oracle-db-scan_20260615_173330.html",
+        "size": 276911,
+        "lastModified": "2026-06-15T14:33:30.867Z",
+        "hash": "02d480ad81d51e7ef44dea0a7c151287",
+        "language": "html"
+      }
+    ],
+    [
+      "logs/security-reports/oracle-db-scan_20260615_173330.json",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/logs/security-reports/oracle-db-scan_20260615_173330.json",
+        "relativePath": "logs/security-reports/oracle-db-scan_20260615_173330.json",
+        "size": 2662152,
+        "lastModified": "2026-06-15T14:33:30.745Z",
+        "hash": "3f93ed3a473d806ff57543456e31aec2",
+        "language": "json"
+      }
+    ],
+    [
+      "logs/security-reports/oracle-db-scan_20260615_173330.sarif",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/logs/security-reports/oracle-db-scan_20260615_173330.sarif",
+        "relativePath": "logs/security-reports/oracle-db-scan_20260615_173330.sarif",
+        "size": 167445,
+        "lastModified": "2026-06-15T14:33:30.974Z",
+        "hash": "a08591f721495eb80ffa06eb96cf5953"
+      }
+    ],
+    [
+      "package-lock.json",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/package-lock.json",
+        "relativePath": "package-lock.json",
+        "size": 18215,
+        "lastModified": "2025-12-01T12:01:14.940Z",
+        "hash": "ae08016a2baefef007232b500e519acb",
+        "language": "json"
+      }
+    ],
+    [
+      "package.json",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/package.json",
+        "relativePath": "package.json",
+        "size": 862,
+        "lastModified": "2026-06-26T18:24:09.090Z",
+        "hash": "abd9ad8bf98d24f83895560b371495f5",
+        "language": "json"
+      }
+    ],
+    [
+      "src/ops/docker/deploy-scripts.sh",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/src/ops/docker/deploy-scripts.sh",
+        "relativePath": "src/ops/docker/deploy-scripts.sh",
+        "size": 14394,
+        "lastModified": "2026-07-13T15:55:53.563Z",
+        "hash": "dafffb223748b8e8334ee072545a5180",
+        "language": "shellscript"
+      }
+    ],
+    [
+      "src/ops/docker/publish-images.sh",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/src/ops/docker/publish-images.sh",
+        "relativePath": "src/ops/docker/publish-images.sh",
+        "size": 6030,
+        "lastModified": "2026-06-22T10:25:54.059Z",
+        "hash": "9f1b1cfa819ca7caaa170f12c5c71acf",
+        "language": "shellscript"
+      }
+    ],
+    [
+      "src/ops/docker/reset-container.sh",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/src/ops/docker/reset-container.sh",
+        "relativePath": "src/ops/docker/reset-container.sh",
+        "size": 7597,
+        "lastModified": "2026-06-22T10:28:47.200Z",
+        "hash": "f097d1350eab05c8b5d1f37ed9efc4d1",
+        "language": "shellscript"
+      }
+    ],
+    [
+      "src/ops/security/vulnerability-scan.sh",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/src/ops/security/vulnerability-scan.sh",
+        "relativePath": "src/ops/security/vulnerability-scan.sh",
+        "size": 5607,
+        "lastModified": "2026-06-22T10:25:54.064Z",
+        "hash": "0704217ca36cd3ee452a855a957ceb86",
+        "language": "shellscript"
+      }
+    ],
+    [
+      "tests/quick-schema-test.sh",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/tests/quick-schema-test.sh",
+        "relativePath": "tests/quick-schema-test.sh",
+        "size": 2134,
+        "lastModified": "2026-07-13T19:17:17.532Z",
+        "hash": "7872f979c4709ec905f2a5bbcf558575",
+        "language": "shellscript"
+      }
+    ],
+    [
+      "tests/test-suite.sh",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/tests/test-suite.sh",
+        "relativePath": "tests/test-suite.sh",
+        "size": 14741,
+        "lastModified": "2026-06-27T01:53:15.463Z",
+        "hash": "64305f26f648727840bb885f9eca4c58",
+        "language": "shellscript"
+      }
+    ],
+    [
+      "xxr_ai_abs_api.sql",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/xxr_ai_abs_api.sql",
+        "relativePath": "xxr_ai_abs_api.sql",
+        "size": 14968,
+        "lastModified": "2026-12-09T13:36:06.816Z",
+        "hash": "e5e3191567209663bd03c192d85321f2",
+        "language": "sql",
+        "symbols": [
+          {
+            "name": "PROCEDURE ddl (p_sql IN VARCHAR2)",
+            "kind": 5,
+            "range": [
+              {
+                "line": 9,
+                "character": 4
+              },
+              {
+                "line": 17,
+                "character": 12
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "xxr_ai_abs_config",
+            "kind": 20,
+            "range": [
+              {
+                "line": 38,
+                "character": 0
+              },
+              {
+                "line": 44,
+                "character": 91
+              }
+            ],
+            "children": [
+              {
+                "name": "c",
+                "kind": 20,
+                "range": [
+                  {
+                    "line": 38,
+                    "character": 0
+                  },
+                  {
+                    "line": 44,
+                    "character": 91
+                  }
+                ],
+                "children": [
+                  {
+                    "name": "n",
+                    "kind": 20,
+                    "range": [
+                      {
+                        "line": 39,
+                        "character": 14
+                      },
+                      {
+                        "line": 39,
+                        "character": 27
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "name": "v",
+                    "kind": 20,
+                    "range": [
+                      {
+                        "line": 39,
+                        "character": 29
+                      },
+                      {
+                        "line": 39,
+                        "character": 35
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "name": "d",
+                    "kind": 20,
+                    "range": [
+                      {
+                        "line": 39,
+                        "character": 37
+                      },
+                      {
+                        "line": 39,
+                        "character": 100
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "name": "dual",
+                    "kind": 20,
+                    "range": [
+                      {
+                        "line": 39,
+                        "character": 101
+                      },
+                      {
+                        "line": 39,
+                        "character": 110
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "name": "dual",
+                    "kind": 20,
+                    "range": [
+                      {
+                        "line": 40,
+                        "character": 100
+                      },
+                      {
+                        "line": 40,
+                        "character": 109
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "name": "dual",
+                    "kind": 20,
+                    "range": [
+                      {
+                        "line": 41,
+                        "character": 100
+                      },
+                      {
+                        "line": 41,
+                        "character": 109
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "name": "dual",
+                    "kind": 20,
+                    "range": [
+                      {
+                        "line": 42,
+                        "character": 100
+                      },
+                      {
+                        "line": 42,
+                        "character": 109
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "name": "s",
+                    "kind": 20,
+                    "range": [
+                      {
+                        "line": 39,
+                        "character": 0
+                      },
+                      {
+                        "line": 42,
+                        "character": 112
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "name": "c",
+                    "kind": 20,
+                    "range": [
+                      {
+                        "line": 43,
+                        "character": 7
+                      },
+                      {
+                        "line": 43,
+                        "character": 9
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "name": "param_name",
+                    "kind": 20,
+                    "range": [
+                      {
+                        "line": 43,
+                        "character": 7
+                      },
+                      {
+                        "line": 43,
+                        "character": 19
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "name": "s",
+                    "kind": 20,
+                    "range": [
+                      {
+                        "line": 43,
+                        "character": 22
+                      },
+                      {
+                        "line": 43,
+                        "character": 24
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "name": "n",
+                    "kind": 20,
+                    "range": [
+                      {
+                        "line": 43,
+                        "character": 22
+                      },
+                      {
+                        "line": 43,
+                        "character": 25
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "name": "param_name",
+                    "kind": 20,
+                    "range": [
+                      {
+                        "line": 44,
+                        "character": 30
+                      },
+                      {
+                        "line": 44,
+                        "character": 68
+                      }
+                    ],
+                    "children": [
+                      {
+                        "name": "param_value",
+                        "kind": 20,
+                        "range": [
+                          {
+                            "line": 44,
+                            "character": 41
+                          },
+                          {
+                            "line": 44,
+                            "character": 54
+                          }
+                        ],
+                        "children": []
+                      },
+                      {
+                        "name": "description",
+                        "kind": 20,
+                        "range": [
+                          {
+                            "line": 44,
+                            "character": 41
+                          },
+                          {
+                            "line": 44,
+                            "character": 67
+                          }
+                        ],
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "name": "s",
+                    "kind": 20,
+                    "range": [
+                      {
+                        "line": 44,
+                        "character": 77
+                      },
+                      {
+                        "line": 44,
+                        "character": 79
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "name": "n",
+                    "kind": 20,
+                    "range": [
+                      {
+                        "line": 44,
+                        "character": 77
+                      },
+                      {
+                        "line": 44,
+                        "character": 80
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "name": "s",
+                    "kind": 20,
+                    "range": [
+                      {
+                        "line": 44,
+                        "character": 82
+                      },
+                      {
+                        "line": 44,
+                        "character": 84
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "name": "v",
+                    "kind": 20,
+                    "range": [
+                      {
+                        "line": 44,
+                        "character": 82
+                      },
+                      {
+                        "line": 44,
+                        "character": 85
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "name": "s",
+                    "kind": 20,
+                    "range": [
+                      {
+                        "line": 44,
+                        "character": 87
+                      },
+                      {
+                        "line": 44,
+                        "character": 89
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "name": "d",
+                    "kind": 20,
+                    "range": [
+                      {
+                        "line": 44,
+                        "character": 87
+                      },
+                      {
+                        "line": 44,
+                        "character": 90
+                      }
+                    ],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "CREATE OR REPLACE VIEW xxr_ai_abs_misses_v",
+            "kind": 18,
+            "range": [
+              {
+                "line": 47,
+                "character": 0
+              },
+              {
+                "line": 52,
+                "character": 43
+              }
+            ],
+            "children": [
+              {
+                "name": "query_text",
+                "kind": 20,
+                "range": [
+                  {
+                    "line": 48,
+                    "character": 7
+                  },
+                  {
+                    "line": 48,
+                    "character": 43
+                  }
+                ],
+                "children": [
+                  {
+                    "name": "times_asked",
+                    "kind": 20,
+                    "range": [
+                      {
+                        "line": 48,
+                        "character": 29
+                      },
+                      {
+                        "line": 48,
+                        "character": 43
+                      }
+                    ],
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "created_at",
+                "kind": 20,
+                "range": [
+                  {
+                    "line": 48,
+                    "character": 45
+                  },
+                  {
+                    "line": 48,
+                    "character": 61
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "last_asked",
+                "kind": 20,
+                "range": [
+                  {
+                    "line": 48,
+                    "character": 62
+                  },
+                  {
+                    "line": 48,
+                    "character": 75
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "xxr_ai_abs_search_log",
+                "kind": 20,
+                "range": [
+                  {
+                    "line": 49,
+                    "character": 2
+                  },
+                  {
+                    "line": 49,
+                    "character": 28
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "result_count",
+                "kind": 20,
+                "range": [
+                  {
+                    "line": 50,
+                    "character": 7
+                  },
+                  {
+                    "line": 50,
+                    "character": 23
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "query_text",
+                "kind": 20,
+                "range": [
+                  {
+                    "line": 51,
+                    "character": 1
+                  },
+                  {
+                    "line": 51,
+                    "character": 20
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "times_asked",
+                "kind": 20,
+                "range": [
+                  {
+                    "line": 52,
+                    "character": 10
+                  },
+                  {
+                    "line": 52,
+                    "character": 26
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "last_asked",
+                "kind": 20,
+                "range": [
+                  {
+                    "line": 52,
+                    "character": 28
+                  },
+                  {
+                    "line": 52,
+                    "character": 43
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "xxr_ai_abs_api AUTHID DEFINER",
+            "kind": 3,
+            "range": [
+              {
+                "line": 57,
+                "character": 18
+              },
+              {
+                "line": 120,
+                "character": 18
+              }
+            ],
+            "children": [
+              {
+                "name": "c_default_max_rows CONSTANT PLS_INTEGER := 3",
+                "kind": 12,
+                "range": [
+                  {
+                    "line": 58,
+                    "character": 4
+                  },
+                  {
+                    "line": 58,
+                    "character": 50
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "c_max_query_length CONSTANT PLS_INTEGER := 1000",
+                "kind": 12,
+                "range": [
+                  {
+                    "line": 59,
+                    "character": 4
+                  },
+                  {
+                    "line": 59,
+                    "character": 53
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "e_unknown_abs_type EXCEPTION",
+                "kind": 23,
+                "range": [
+                  {
+                    "line": 61,
+                    "character": 4
+                  },
+                  {
+                    "line": 61,
+                    "character": 34
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "EXCEPTION_INIT",
+                "kind": 20,
+                "range": [
+                  {
+                    "line": 62,
+                    "character": 4
+                  },
+                  {
+                    "line": 62,
+                    "character": 54
+                  }
+                ],
+                "children": [
+                  {
+                    "name": "e_unknown_abs_type",
+                    "kind": 20,
+                    "range": [
+                      {
+                        "line": 62,
+                        "character": 27
+                      },
+                      {
+                        "line": 62,
+                        "character": 53
+                      }
+                    ],
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "e_empty_phrase EXCEPTION",
+                "kind": 23,
+                "range": [
+                  {
+                    "line": 63,
+                    "character": 4
+                  },
+                  {
+                    "line": 63,
+                    "character": 34
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "EXCEPTION_INIT",
+                "kind": 20,
+                "range": [
+                  {
+                    "line": 64,
+                    "character": 4
+                  },
+                  {
+                    "line": 64,
+                    "character": 50
+                  }
+                ],
+                "children": [
+                  {
+                    "name": "e_empty_phrase",
+                    "kind": 20,
+                    "range": [
+                      {
+                        "line": 64,
+                        "character": 27
+                      },
+                      {
+                        "line": 64,
+                        "character": 49
+                      }
+                    ],
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "FUNCTION search_abs_types ( p_query IN VARCHAR2, p_max_rows IN PLS_INTEGER DEFAULT c_default_max_rows, p_threshold IN NUMBER DEFAULT NULL, p_margin IN NUMBER DEFAULT NULL ) RETURN SYS_REFCURSOR",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 70,
+                    "character": 4
+                  },
+                  {
+                    "line": 75,
+                    "character": 27
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "FUNCTION search_abs_types_json ( p_query IN VARCHAR2, p_max_rows IN PLS_INTEGER DEFAULT c_default_max_rows, p_threshold IN NUMBER DEFAULT NULL, p_margin IN NUMBER DEFAULT NULL, p_log IN BOOLEAN DEFAULT TRUE, p_source IN VARCHAR2 DEFAULT NULL ) RETURN CLOB",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 80,
+                    "character": 4
+                  },
+                  {
+                    "line": 87,
+                    "character": 18
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "FUNCTION add_phrase ( p_abs_type_id IN NUMBER, p_content IN VARCHAR2 ) RETURN NUMBER",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 92,
+                    "character": 4
+                  },
+                  {
+                    "line": 95,
+                    "character": 20
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "PROCEDURE add_phrase ( p_abs_type_id IN NUMBER, p_content IN VARCHAR2 )",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 97,
+                    "character": 4
+                  },
+                  {
+                    "line": 100,
+                    "character": 6
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "FUNCTION remove_phrase ( p_abs_type_id IN NUMBER, p_seq_no IN NUMBER ) RETURN PLS_INTEGER",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 103,
+                    "character": 4
+                  },
+                  {
+                    "line": 106,
+                    "character": 25
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "FUNCTION embed_missing RETURN PLS_INTEGER",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 109,
+                    "character": 4
+                  },
+                  {
+                    "line": 109,
+                    "character": 46
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "PROCEDURE log_search ( p_query IN VARCHAR2, p_result_count IN NUMBER, p_top_id IN NUMBER DEFAULT NULL, p_top_distance IN NUMBER DEFAULT NULL, p_top_conf IN VARCHAR2 DEFAULT NULL, p_source IN VARCHAR2 DEFAULT NULL )",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 112,
+                    "character": 4
+                  },
+                  {
+                    "line": 119,
+                    "character": 6
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "xxr_ai_abs_api",
+            "kind": 3,
+            "range": [
+              {
+                "line": 123,
+                "character": 18
+              },
+              {
+                "line": 371,
+                "character": 19
+              }
+            ],
+            "children": [
+              {
+                "name": "k_threshold CONSTANT NUMBER := 0.21",
+                "kind": 12,
+                "range": [
+                  {
+                    "line": 126,
+                    "character": 4
+                  },
+                  {
+                    "line": 126,
+                    "character": 39
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "k_margin CONSTANT NUMBER := 0.02",
+                "kind": 12,
+                "range": [
+                  {
+                    "line": 127,
+                    "character": 4
+                  },
+                  {
+                    "line": 127,
+                    "character": 39
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "k_high CONSTANT NUMBER := 0.10",
+                "kind": 12,
+                "range": [
+                  {
+                    "line": 128,
+                    "character": 4
+                  },
+                  {
+                    "line": 128,
+                    "character": 39
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "k_medium CONSTANT NUMBER := 0.16",
+                "kind": 12,
+                "range": [
+                  {
+                    "line": 129,
+                    "character": 4
+                  },
+                  {
+                    "line": 129,
+                    "character": 39
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "FUNCTION cfg (p_name IN VARCHAR2, p_default IN NUMBER) RETURN NUMBER",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 131,
+                    "character": 4
+                  },
+                  {
+                    "line": 139,
+                    "character": 12
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "FUNCTION clean_text (p_text IN VARCHAR2, p_max IN PLS_INTEGER) RETURN VARCHAR2",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 142,
+                    "character": 4
+                  },
+                  {
+                    "line": 149,
+                    "character": 19
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "PROCEDURE log_search ( p_query IN VARCHAR2, p_result_count IN NUMBER, p_top_id IN NUMBER DEFAULT NULL, p_top_distance IN NUMBER DEFAULT NULL, p_top_conf IN VARCHAR2 DEFAULT NULL, p_source IN VARCHAR2 DEFAULT NULL )",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 151,
+                    "character": 4
+                  },
+                  {
+                    "line": 169,
+                    "character": 19
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "FUNCTION search_abs_types ( p_query IN VARCHAR2, p_max_rows IN PLS_INTEGER DEFAULT c_default_max_rows, p_threshold IN NUMBER DEFAULT NULL, p_margin IN NUMBER DEFAULT NULL ) RETURN SYS_REFCURSOR",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 171,
+                    "character": 4
+                  },
+                  {
+                    "line": 245,
+                    "character": 25
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "FUNCTION search_abs_types_json ( p_query IN VARCHAR2, p_max_rows IN PLS_INTEGER DEFAULT c_default_max_rows, p_threshold IN NUMBER DEFAULT NULL, p_margin IN NUMBER DEFAULT NULL, p_log IN BOOLEAN DEFAULT TRUE, p_source IN VARCHAR2 DEFAULT NULL ) RETURN CLOB",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 247,
+                    "character": 4
+                  },
+                  {
+                    "line": 303,
+                    "character": 30
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "FUNCTION add_phrase ( p_abs_type_id IN NUMBER, p_content IN VARCHAR2 ) RETURN NUMBER",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 305,
+                    "character": 4
+                  },
+                  {
+                    "line": 341,
+                    "character": 19
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "PROCEDURE add_phrase ( p_abs_type_id IN NUMBER, p_content IN VARCHAR2 )",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 343,
+                    "character": 4
+                  },
+                  {
+                    "line": 350,
+                    "character": 19
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "FUNCTION remove_phrase ( p_abs_type_id IN NUMBER, p_seq_no IN NUMBER ) RETURN PLS_INTEGER",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 352,
+                    "character": 4
+                  },
+                  {
+                    "line": 361,
+                    "character": 22
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "FUNCTION embed_missing RETURN PLS_INTEGER",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 363,
+                    "character": 4
+                  },
+                  {
+                    "line": 369,
+                    "character": 22
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "xxr_ai_abs_api",
+            "kind": 20,
+            "range": [
+              {
+                "line": 374,
+                "character": 5
+              },
+              {
+                "line": 374,
+                "character": 34
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "xxr_ai_abs_api",
+            "kind": 20,
+            "range": [
+              {
+                "line": 375,
+                "character": 5
+              },
+              {
+                "line": 375,
+                "character": 39
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    ],
+    [
+      "xxr_ai_abs_api_test.sql",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/xxr_ai_abs_api_test.sql",
+        "relativePath": "xxr_ai_abs_api_test.sql",
+        "size": 5098,
+        "lastModified": "2026-12-09T13:40:09.011Z",
+        "hash": "7e180bebb423575c4b4ad704b6d059db",
+        "language": "sql",
+        "symbols": [
+          {
+            "name": "l_fail PLS_INTEGER := 0",
+            "kind": 12,
+            "range": [
+              {
+                "line": 4,
+                "character": 4
+              },
+              {
+                "line": 4,
+                "character": 27
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "l_seq NUMBER",
+            "kind": 12,
+            "range": [
+              {
+                "line": 5,
+                "character": 4
+              },
+              {
+                "line": 5,
+                "character": 17
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "l_id1 NUMBER",
+            "kind": 12,
+            "range": [
+              {
+                "line": 6,
+                "character": 4
+              },
+              {
+                "line": 6,
+                "character": 17
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "l_rows PLS_INTEGER",
+            "kind": 12,
+            "range": [
+              {
+                "line": 7,
+                "character": 4
+              },
+              {
+                "line": 7,
+                "character": 22
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "l_first VARCHAR2 (400)",
+            "kind": 12,
+            "range": [
+              {
+                "line": 7,
+                "character": 24
+              },
+              {
+                "line": 7,
+                "character": 46
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "l_conf VARCHAR2 (6)",
+            "kind": 12,
+            "range": [
+              {
+                "line": 7,
+                "character": 48
+              },
+              {
+                "line": 7,
+                "character": 67
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "l_json CLOB",
+            "kind": 12,
+            "range": [
+              {
+                "line": 8,
+                "character": 4
+              },
+              {
+                "line": 8,
+                "character": 15
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "l_logs_before NUMBER",
+            "kind": 12,
+            "range": [
+              {
+                "line": 8,
+                "character": 17
+              },
+              {
+                "line": 8,
+                "character": 37
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "l_logs_after NUMBER",
+            "kind": 12,
+            "range": [
+              {
+                "line": 8,
+                "character": 39
+              },
+              {
+                "line": 8,
+                "character": 58
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "l_miss NUMBER",
+            "kind": 12,
+            "range": [
+              {
+                "line": 8,
+                "character": 60
+              },
+              {
+                "line": 8,
+                "character": 73
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "PROCEDURE check_ok (p_name IN VARCHAR2, p_ok IN BOOLEAN)",
+            "kind": 5,
+            "range": [
+              {
+                "line": 10,
+                "character": 4
+              },
+              {
+                "line": 16,
+                "character": 17
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "PROCEDURE run_search (p_q IN VARCHAR2, p_rows OUT PLS_INTEGER, p_first OUT VARCHAR2, p_conf OUT VARCHAR2, p_max IN PLS_INTEGER DEFAULT 3)",
+            "kind": 5,
+            "range": [
+              {
+                "line": 19,
+                "character": 4
+              },
+              {
+                "line": 32,
+                "character": 19
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    ],
+    [
+      "xxr_ai_abs_arabic_phrases.sql",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/xxr_ai_abs_arabic_phrases.sql",
+        "relativePath": "xxr_ai_abs_arabic_phrases.sql",
+        "size": 11105,
+        "lastModified": "2026-12-09T13:39:41.953Z",
+        "hash": "eb507016d5210ec3d3b7526b9f566cd1",
+        "language": "sql",
+        "symbols": [
+          {
+            "name": "l_added PLS_INTEGER := 0",
+            "kind": 12,
+            "range": [
+              {
+                "line": 7,
+                "character": 4
+              },
+              {
+                "line": 7,
+                "character": 30
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "l_skipped PLS_INTEGER := 0",
+            "kind": 12,
+            "range": [
+              {
+                "line": 8,
+                "character": 4
+              },
+              {
+                "line": 8,
+                "character": 30
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "FUNCTION phrases_for (p_name IN VARCHAR2) RETURN VARCHAR2",
+            "kind": 5,
+            "range": [
+              {
+                "line": 11,
+                "character": 4
+              },
+              {
+                "line": 73,
+                "character": 20
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    ],
+    [
+      ".autoclaude/CLAUDE_CONTEXT.md",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.autoclaude/CLAUDE_CONTEXT.md",
+        "relativePath": ".autoclaude/CLAUDE_CONTEXT.md",
+        "size": 2620,
+        "lastModified": "2026-12-29T09:44:58.652Z",
+        "hash": "30754db0f1d43f8cf920adfa3bf850b1",
+        "language": "markdown"
+      }
+    ],
+    [
+      ".autoclaude/tasks/sessions.json",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.autoclaude/tasks/sessions.json",
+        "relativePath": ".autoclaude/tasks/sessions.json",
+        "size": 206,
+        "lastModified": "2026-12-29T09:48:58.745Z",
+        "hash": "3ae095220e5ed652b748f8569658286d",
+        "language": "json"
+      }
+    ],
+    [
+      ".autoclaude/tasks/tasks.json",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.autoclaude/tasks/tasks.json",
+        "relativePath": ".autoclaude/tasks/tasks.json",
+        "size": 2,
+        "lastModified": "2026-12-29T09:48:58.745Z",
+        "hash": "d751713988987e9331980363e24189ce",
+        "language": "json"
+      }
+    ],
+    [
+      ".autoclaude/config.json",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.autoclaude/config.json",
+        "relativePath": ".autoclaude/config.json",
+        "size": 3765,
+        "lastModified": "2026-12-29T08:49:58.557Z",
+        "hash": "9fd02bd402392906c962fa1ef0b32959",
+        "language": "json"
+      }
+    ]
+  ],
+  "dependencies": {
+    "npm": {
+      "name": "oracle-sandbox",
+      "version": "1.0.1",
+      "description": "<br>",
+      "main": "app.js",
+      "scripts": {
+        "validate": "docker compose config >/dev/null && find src/builder/system src/builder/scripts/oracle src/builder/scripts/download src/builder/scripts/install -name '*.sh' -print0 | xargs -0 -n1 bash -n && node -c app.js",
+        "test": "npm run validate"
+      },
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/demasy/oracle-sandbox.git"
+      },
+      "keywords": [],
+      "author": "Ahmed El-Demasy <founder@demasy.io> (https://github.com/demasy)",
+      "license": "MIT",
+      "type": "commonjs",
+      "bugs": {
+        "url": "https://github.com/demasy/oracle-sandbox/issues"
+      },
+      "homepage": "https://github.com/demasy/oracle-sandbox#readme",
+      "dependencies": {
+        "oracledb": "^6.9.0",
+        "cross-spawn": "^7.0.5",
+        "glob": "^10.5.0"
+      }
+    }
+  },
+  "structure": {
+    "type": "single",
+    "mainLanguages": [],
+    "frameworks": [],
+    "testFrameworks": [],
+    "buildTools": [],
+    "configFiles": [
+      "package.json"
+    ]
+  },
+  "codebaseStats": {
+    "totalFiles": 144,
+    "totalLines": 2968,
+    "filesByLanguage": [
+      [
+        "json",
+        17866
+      ],
+      [
+        "yaml",
+        14088
+      ],
+      [
+        "shellscript",
+        12327
+      ],
+      [
+        "xml",
+        1761
+      ],
+      [
+        "markdown",
+        47546
+      ],
+      [
+        "javascript",
+        1761
+      ],
+      [
+        "html",
+        5283
+      ],
+      [
+        "sql",
+        5283
+      ]
+    ],
+    "avgFileSize": 8656066.423611112,
+    "largestFiles": [
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/libociei.so",
+        "relativePath": "libs/oracle/clients/instantclient_23_7/libociei.so",
+        "size": 201544144,
+        "lastModified": "2025-12-01T06:50:46.143Z",
+        "hash": "b2c7c3c72e683a5b65b14f753124c93c"
+      },
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_21_17/libociei.so",
+        "relativePath": "libs/oracle/clients/instantclient_21_17/libociei.so",
+        "size": 142717496,
+        "lastModified": "2025-12-01T06:50:45.992Z",
+        "hash": "45ddd0e7740b77d347e0a2b69e4b5fd4"
+      },
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/libociei.so",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/libociei.so",
+        "size": 130576848,
+        "lastModified": "2025-12-01T06:50:45.882Z",
+        "hash": "72c8b6d7bf31ae409025155d896d1a4f"
+      },
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient-basic-linux.x64-23.7.0.25.01.zip",
+        "relativePath": "libs/oracle/clients/instantclient-basic-linux.x64-23.7.0.25.01.zip",
+        "size": 128438949,
+        "lastModified": "2025-12-01T06:50:45.764Z",
+        "hash": "2c9d0d48dc47d434e22d08366b233c11"
+      },
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/libclntsh.so.23.1",
+        "relativePath": "libs/oracle/clients/instantclient_23_7/libclntsh.so.23.1",
+        "size": 95358448,
+        "lastModified": "2025-12-01T06:50:46.049Z",
+        "hash": "0c9bbbde534fe08f6262ca0a73c4181c"
+      },
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/SQLcl/sqlcl-latest.zip",
+        "relativePath": "libs/oracle/SQLcl/sqlcl-latest.zip",
+        "size": 92132703,
+        "lastModified": "2025-07-28T08:52:16.170Z",
+        "hash": "14a776af64a96e471345b01be2cffe0e"
+      },
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_21_17/libclntsh.so.21.1",
+        "relativePath": "libs/oracle/clients/instantclient_21_17/libclntsh.so.21.1",
+        "size": 84281056,
+        "lastModified": "2025-12-01T06:50:45.921Z",
+        "hash": "2b99f5b18ab6b298406546e5f3ed5560"
+      },
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient-basic-linux.x64-21.17.0.0.0dbru.zip",
+        "relativePath": "libs/oracle/clients/instantclient-basic-linux.x64-21.17.0.0.0dbru.zip",
+        "size": 83559858,
+        "lastModified": "2025-12-01T06:50:45.707Z",
+        "hash": "047113bf96026bcf526fe8919dbe94c3"
+      },
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_19_26/libclntsh.so.19.1",
+        "relativePath": "libs/oracle/clients/instantclient_19_26/libclntsh.so.19.1",
+        "size": 82725112,
+        "lastModified": "2025-12-01T06:50:45.809Z",
+        "hash": "d3aabfe58f4eea055b455ceaba43ecac"
+      },
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient-basic-linux.x64-19.26.0.0.0dbru.zip",
+        "relativePath": "libs/oracle/clients/instantclient-basic-linux.x64-19.26.0.0.0dbru.zip",
+        "size": 77020960,
+        "lastModified": "2025-12-01T06:50:45.669Z",
+        "hash": "3904d979d9e43296c835f2c4f1ecb064"
+      }
+    ]
+  }
+}
