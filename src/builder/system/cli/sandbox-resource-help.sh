@@ -223,6 +223,37 @@ case "${ACTION}/${RESOURCE}" in
         _rh_e "sandbox install schema --name sh"
         _rh_end ;;
 
+    download/onnx-model)
+        _rh_print "[--model <key>] [--list] [--force] [--yes]"
+        _rh_params
+        _rh_p "--model" "<key>" "e5-small (default) | e5-base | minilm | clip"
+        _rh_p "--list" "" "Show available models and which are downloaded"
+        _rh_p "--force" "" "Download again even if the file exists"
+        _rh_p "--yes" "" "Skip the confirmation for large models"
+        _rh_note "Files are saved to ${CYAN}/opt/oracle/models${NC} (host: ${CYAN}./libs/models${NC}), which the database can read."
+        _rh_note "Next step: ${CYAN}sandbox install onnx-model --user <user> --pdb <pdb>${NC}"
+        _rh_examples
+        _rh_e "sandbox download onnx-model --list"
+        _rh_e "sandbox download onnx-model"
+        _rh_e "sandbox download onnx-model --model minilm"
+        _rh_end ;;
+
+    install/onnx-model)
+        _rh_print "--user <user> --pdb <pdb> [--model <key>] [--name <db_name>] [--file <file.onnx>] [--force]"
+        _rh_params
+        _rh_p "--user" "<user>" "Required. Schema that will own the model"
+        _rh_p "--pdb" "<pdb>" "Required. PDB the user lives in"
+        _rh_p "--model" "<key>" "e5-small (default) | e5-base | minilm | clip"
+        _rh_p "--name" "<db_name>" "Model name in the database (default depends on --model)"
+        _rh_p "--file" "<file.onnx>" "Use your own file from /opt/oracle/models"
+        _rh_p "--force" "" "Drop and reload if the model already exists"
+        _rh_note "The user's password is read from ${CYAN}SANDBOX_ONNX_USER_PASSWORD${NC}, or asked for (hidden). It is never a flag, because commands are written to the audit log."
+        _rh_note "Run ${CYAN}sandbox download onnx-model${NC} first if the file is missing."
+        _rh_examples
+        _rh_e "sandbox install onnx-model --user roketto --pdb ROKETTO_PDB"
+        _rh_e "sandbox install onnx-model --user roketto --pdb ROKETTO_PDB --model minilm"
+        _rh_end ;;
+
     install/oracle|install/client|install/sqlcl|install/sqlplus)
         _rh_print
         _rh_examples

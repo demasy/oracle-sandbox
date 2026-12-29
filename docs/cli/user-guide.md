@@ -330,6 +330,30 @@ sandbox download apex          # Download APEX installation package
 sandbox download ords          # Download ORDS installation package
 ```
 
+#### ONNX embedding models (AI Vector Search)
+
+Two commands replace the manual download, `docker cp` and SQL: one fetches Oracle's pre-built model into `./libs/models` (shared with the database container), the other loads it into a PDB user.
+
+```
+sandbox download onnx-model --list                  # models, sizes, which are downloaded
+sandbox download onnx-model                         # default: e5-small (384 dims, Arabic + English)
+sandbox download onnx-model --model minilm          # e5-small | e5-base | minilm | clip
+sandbox install onnx-model --user roketto --pdb ROKETTO_PDB
+sandbox install onnx-model --user roketto --pdb ROKETTO_PDB --model minilm --force
+```
+
+| Key | Model | Dimensions | Download | Database name |
+|---|---|---|---|---|
+| `e5-small` | multilingual-e5-small | 384 | 77 MB | `E5_MULTI` |
+| `e5-base` | multilingual-e5-base | 768 | 1,040 MB | `E5_BASE` |
+| `minilm` | all-MiniLM-L12-v2 (English) | 384 | 117 MB | `ALL_MINILM` |
+| `clip` | CLIP text + image pair | 512 | 244 + 335 MB | `CLIP_TXT`, `CLIP_IMG` |
+
+- The model owner's password is read from `SANDBOX_ONNX_USER_PASSWORD`, or asked for (hidden). It is never a flag, because every command is written to the audit log.
+- Oracle's links are pre-authenticated and can expire. Replace one with `ENV_SRC_ORACLE_ONNX_MODEL_<KEY>` in `.env`, or put the zip in `libs/models` and run the command again (offline).
+- Models with a different size than your existing `VECTOR(n)` columns need those columns rebuilt; `install` warns you but never changes tables.
+- To remove a model: `EXEC DBMS_VECTOR.DROP_ONNX_MODEL('E5_MULTI', TRUE);` as the owner.
+
 ---
 
 ### `monitor` — Metrics Dashboard

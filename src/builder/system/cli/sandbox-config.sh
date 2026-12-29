@@ -9,8 +9,8 @@ VALID_SQLCL_USERS="sys system sandbox sandbox_ai demasy demasy_ai"
 # ─── Action & Resource Definitions ────────────────────────────────────────────
 # Maps actions → valid resources (replaces inline resources_for() function)
 declare -A SANDBOX_RESOURCES=(
-    [download]="apex"
-    [install]="apex schema"
+    [download]="apex onnx-model"
+    [install]="apex schema onnx-model"
     [uninstall]="apex"
     [start]="apex mcp"
     [stop]="apex mcp"
@@ -94,7 +94,7 @@ declare -A SANDBOX_HELP_SHORT=(
     [restart]="Restart a service"
     [install]="Install Oracle components"
     [uninstall]="Uninstall Oracle components"
-    [download]="Download Oracle APEX + ORDS"
+    [download]="Download Oracle components (APEX, ORDS, ONNX models)"
     [conn]="Manage saved database connections"
     [logs]="View and stream log files"
     [export]="Export configuration and connections"
@@ -145,8 +145,10 @@ declare -A SANDBOX_HELP_SHORT=(
     # ── install / uninstall / download ──
     [install:apex]="Install Oracle APEX + ORDS"
     [install:schema]="Install Oracle sample schemas (HR, OE, PM, SH)"
+    [install:onnx-model]="Load an ONNX embedding model into a PDB user (AI Vector Search)"
     [uninstall:apex]="Uninstall Oracle APEX + ORDS"
     [download:apex]="Download Oracle APEX + ORDS packages"
+    [download:onnx-model]="Download a pre-built ONNX embedding model (e5-small, e5-base, minilm, clip)"
 
     # ── export / import ──
     [export:config]="Export all sandbox settings"
@@ -225,10 +227,10 @@ declare -A SANDBOX_HELP_KEYWORDS=(
     [startup]="logs:startup status:database"
     [debug]="logs:all logs:startup run:healthcheck"
     [error]="logs:startup logs:apex logs:mcp"
-    [install]="install:apex download:apex"
+    [install]="install:apex install:schema install:onnx-model download:apex download:onnx-model"
     [setup]="install:apex run:healthcheck logs:startup"
     [deploy]="install:apex download:apex run:healthcheck"
-    [download]="download:apex"
+    [download]="download:apex download:onnx-model"
     [backup]="backup:full backup:connections backup:ords backup:config backup:schemas backup:list"
     [restore]="restore:full restore:connections restore:ords restore:config restore:schemas"
     [audit]="audit:list audit:search audit:stats audit:export audit:rollback"
@@ -242,10 +244,15 @@ declare -A SANDBOX_HELP_KEYWORDS=(
     [rename]="conn:rename"
     [delete]="conn:delete template:delete"
     [save]="template:save backup:full"
-    [schema]="backup:schemas restore:schemas"
+    [schema]="backup:schemas restore:schemas install:schema"
     [schemas]="backup:schemas restore:schemas"
     [pump]="backup:schemas restore:schemas"
     [full]="backup:full restore:full"
+    [onnx]="download:onnx-model install:onnx-model"
+    [model]="download:onnx-model install:onnx-model"
+    [vector]="download:onnx-model install:onnx-model"
+    [embedding]="download:onnx-model install:onnx-model"
+    [ai]="download:onnx-model install:onnx-model"
 )
 
 # ─── Command categories (for help organization) ────────────────────────────────
@@ -254,7 +261,7 @@ declare -a SANDBOX_HELP_CATEGORIES=(
     "Services:     start:apex start:mcp stop:apex stop:mcp restart:apex restart:mcp"
     "Status:       status:database status:apex status:mcp status:network run:healthcheck"
     "Logs:         logs:startup logs:apex logs:ords logs:mcp logs:all"
-    "Installation:  install:apex uninstall:apex download:apex"
+    "Installation:  install:apex uninstall:apex download:apex download:onnx-model install:onnx-model"
     "Backup:       backup:full backup:connections backup:schemas backup:list restore:full"
     "Data:         export:config export:connections import:config import:connections"
     "Audit:        audit:list audit:search audit:stats audit:rollback"

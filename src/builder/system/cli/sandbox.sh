@@ -24,9 +24,9 @@
 #   conn:                           list | add | delete | test
 #   logs:                           apex | install | ords | startup | mcp | all
 #   start / stop / restart:         apex | mcp
-#   install:                        apex
+#   install:                        apex | schema | onnx-model
 #   uninstall:                      apex
-#   download:                       apex | ords
+#   download:                       apex | onnx-model
 #
 # Examples:
 #   sandbox run healthcheck
@@ -70,9 +70,9 @@ print_usage() {
     echo -e "    ${CYAN}start${NC}      apex | mcp"
     echo -e "    ${CYAN}stop${NC}       apex | mcp"
     echo -e "    ${CYAN}restart${NC}    apex | mcp"
-    echo -e "    ${CYAN}install${NC}    apex | schema"
+    echo -e "    ${CYAN}install${NC}    apex | schema | onnx-model"
     echo -e "    ${CYAN}uninstall${NC}  apex"
-    echo -e "    ${CYAN}download${NC}   apex"
+    echo -e "    ${CYAN}download${NC}   apex | onnx-model"
     echo -e "    ${CYAN}export${NC}     config | connections | all"
     echo -e "    ${CYAN}import${NC}     config | connections | all"
     echo -e "    ${CYAN}batch${NC}      apply-connections | apply-commands | execute"

@@ -21,6 +21,8 @@ services:
       - ORACLE_CHARACTERSET=${ENV_DB_CHARACTERSET}
     volumes:
       - sandbox_oracle_vol:/opt/oracle/oradata
+      # ONNX embedding models for AI Vector Search (written by "sandbox download onnx-model")
+      - ./libs/models:/opt/oracle/models:ro
     logging:
       driver: "json-file"
       options:
@@ -126,6 +128,14 @@ services:
       - SANDBOX_ORDS_STATEMENT_TIMEOUT=${ENV_ORDS_STATEMENT_TIMEOUT}
       - SANDBOX_SAMPLE_SCHEMAS_HOME=${ENV_SAMPLE_SCHEMAS_HOME}
       - SANDBOX_SRC_ORACLE_SAMPLE_SCHEMAS=${ENV_SRC_ORACLE_SAMPLE_SCHEMAS}
+      - SANDBOX_ONNX_MODEL_DIR=/opt/oracle/models
+      - SANDBOX_ONNX_DEFAULT_MODEL=${ENV_ONNX_DEFAULT_MODEL:-e5-small}
+      # Optional: replace an Oracle download link (the built-in links are pre-authenticated and can expire)
+      - SANDBOX_SRC_ORACLE_ONNX_MODEL_E5_SMALL=${ENV_SRC_ORACLE_ONNX_MODEL_E5_SMALL:-}
+      - SANDBOX_SRC_ORACLE_ONNX_MODEL_E5_BASE=${ENV_SRC_ORACLE_ONNX_MODEL_E5_BASE:-}
+      - SANDBOX_SRC_ORACLE_ONNX_MODEL_MINILM=${ENV_SRC_ORACLE_ONNX_MODEL_MINILM:-}
+      - SANDBOX_SRC_ORACLE_ONNX_MODEL_CLIP_TXT=${ENV_SRC_ORACLE_ONNX_MODEL_CLIP_TXT:-}
+      - SANDBOX_SRC_ORACLE_ONNX_MODEL_CLIP_IMG=${ENV_SRC_ORACLE_ONNX_MODEL_CLIP_IMG:-}
       - SANDBOX_HR_SCHEMA_PDB=${SANDBOX_HR_SCHEMA_PDB}
       - SANDBOX_HR_SCHEMA_PASSWORD=${SANDBOX_HR_SCHEMA_PASSWORD}
       - SANDBOX_OE_SCHEMA_PDB=${SANDBOX_OE_SCHEMA_PDB}
@@ -143,6 +153,8 @@ services:
     volumes:  
       - sandbox_logs_vol:/home/oracle/logs
       - sandbox_dbtools_vol:/home/sandbox/.dbtools
+      # ONNX embedding models, shared with the database container (it mounts them read-only)
+      - ./libs/models:/opt/oracle/models
     logging:
       driver: "json-file"
       options:

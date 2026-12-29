@@ -62,4 +62,25 @@ case "$RESOURCE" in
                 ;;
         esac
         ;;
+
+    onnx-model)
+        # Options: --user <u> --pdb <p> [--model <key>] [--name <n>] [--file <f>] [--force]
+        # The password is never a flag (every command is written to the audit log):
+        # it comes from SANDBOX_ONNX_USER_PASSWORD or a hidden prompt.
+        # The script handles --dry-run itself (SANDBOX_DRY_RUN is exported).
+        if [[ " $PARAMS " != *" --user "* || " $PARAMS " != *" --pdb "* ]]; then
+            log_error "--user and --pdb are required"
+            echo ""
+            echo "Usage: sandbox install onnx-model --user <user> --pdb <pdb> [--model <key>] [--force]"
+            echo ""
+            echo "Example:"
+            echo "  sandbox install onnx-model --user roketto --pdb ROKETTO_PDB"
+            echo ""
+            echo "Download the model first with: sandbox download onnx-model"
+            echo ""
+            exit 1
+        fi
+        log_step "Installing ONNX embedding model..."
+        bash /usr/sandbox/app/oracle/admin/ddl/install-onnx-model.sh $PARAMS
+        ;;
 esac

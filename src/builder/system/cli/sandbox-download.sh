@@ -8,9 +8,15 @@ case "$RESOURCE" in
         log_step "Downloading APEX + ORDS..."
         bash /usr/sandbox/app/download/download-apex.sh
         ;;
+    onnx-model)
+        # Options (--model, --list, --force, --yes) are passed straight through.
+        # The script handles --dry-run itself (SANDBOX_DRY_RUN is exported).
+        log_step "Downloading ONNX embedding model..."
+        bash /usr/sandbox/app/download/download-onnx-model.sh $PARAMS
+        ;;
     *)
         log_error "Unknown resource '${RESOURCE}' for sandbox download"
-        echo -e "  ${YELLOW}Valid resources:${NC} apex"
+        echo -e "  ${YELLOW}Valid resources:${NC} apex | onnx-model"
         exit 1
         ;;
 esac

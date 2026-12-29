@@ -63,10 +63,11 @@ _sandbox() {
         'mcp:Restart MCP server'
     )
 
-    install_resources=('apex:Install APEX')
+    install_resources=('apex:Install APEX' 'schema:Install sample schemas' 'onnx-model:Load an ONNX embedding model')
     uninstall_resources=('apex:Uninstall APEX')
     download_resources=(
         'apex:Download APEX + ORDS'
+        'onnx-model:Download an ONNX embedding model'
     )
 
     conn_resources=(
