@@ -1,6 +1,6 @@
 # AutoClaude Project Context
 
-Generated at: 2026-12-29T13:14:58.848Z
+Generated at: 2026-12-29T13:29:58.862Z
 
 ---
 
@@ -9,22 +9,22 @@ Generated at: 2026-12-29T13:14:58.848Z
 ## Workspace
 - **Root**: /Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox
 - **Type**: single
-- **Last Updated**: 2026-12-29T13:14:29.353Z
+- **Last Updated**: 2026-12-29T13:29:29.537Z
 
 ## Statistics
-- **Total Files**: 148
-- **Estimated Lines**: 2968
-- **Average File Size**: 9929360 bytes
+- **Total Files**: 151
+- **Estimated Lines**: 3170
+- **Average File Size**: 9732130 bytes
 
 ## Languages
-- **markdown**: 71306 files
-- **json**: 28409 files
-- **yaml**: 21128 files
-- **shellscript**: 18487 files
-- **html**: 7923 files
-- **sql**: 7923 files
-- **xml**: 2641 files
-- **javascript**: 2641 files
+- **markdown**: 73574 files
+- **json**: 29417 files
+- **yaml**: 21800 files
+- **shellscript**: 19075 files
+- **sql**: 8231 files
+- **html**: 8175 files
+- **xml**: 2725 files
+- **javascript**: 2725 files
 
 ## Project Structure
 - **Main Languages**: Not detected
@@ -90,11 +90,13 @@ No unfinished tasks
 ```
  M .autoclaude/CLAUDE_CONTEXT.md
  M .autoclaude/cache/project-index.json
+ M .gitignore
 
 ```
 
 ### Recent Commits
 ```
+479e93f chore: refresh autoclaude context and project index
 c09ffa5 feat: add sandbox download/install/uninstall utplsql commands
 4f183b2 chore: refresh autoclaude project index
 a0e320e chore: refresh autoclaude context and ignore Untitled-1.json
@@ -104,11 +106,107 @@ a0e320e chore: refresh autoclaude context and ignore Untitled-1.json
 78b48d9 docs: add testing and automation guide for sample schemas
 ea5c57c test: add sample schema test scripts
 e3ade4a feat: add OE schema direct table creation script
-57c9020 chore: simplify Codacy configuration
 
 ```
 
 ---
 
-## Current File
-No file currently open
+## Current File Context
+# File Context: example/ut_demo_calc.sql
+
+- **Size**: 4114 bytes
+- **Language**: sql
+- **Last Modified**: 2026-12-29T13:27:14.712Z
+- **Hash**: 0a770f174cf1436d5403c05d9ae10af8
+
+
+## Symbols
+- **ut_demo_calc** (Package)
+  - **procedure announce_suite** (Method)
+  - **procedure reset_state** (Method)
+  - **procedure add_positive** (Method)
+  - **procedure add_negative** (Method)
+  - **procedure add_null** (Method)
+  - **procedure divide_ok** (Method)
+  - **procedure divide_by_zero** (Method)
+  - **procedure divide_zero_numerator** (Method)
+  - **procedure even_returns_one** (Method)
+  - **procedure odd_returns_zero** (Method)
+  - **procedure even_null** (Method)
+  - **procedure title_case_words** (Method)
+  - **procedure title_case_trim** (Method)
+  - **procedure days_forward** (Method)
+  - **procedure days_ignore_time** (Method)
+  - **procedure days_backward** (Method)
+- **ut_demo_calc** (Package)
+  - **g_runs pls_integer := 0** (Variable)
+  - **procedure announce_suite** (Method)
+  - **procedure reset_state** (Method)
+  - **procedure add_positive** (Method)
+  - **procedure add_negative** (Method)
+  - **procedure add_null** (Method)
+  - **procedure divide_ok** (Method)
+  - **procedure divide_by_zero** (Method)
+  - **procedure divide_zero_numerator** (Method)
+  - **procedure even_returns_one** (Method)
+  - **procedure odd_returns_zero** (Method)
+  - **procedure even_null** (Method)
+  - **procedure title_case_words** (Method)
+  - **procedure title_case_trim** (Method)
+  - **procedure days_forward** (Method)
+  - **procedure days_ignore_time** (Method)
+  - **procedure days_backward** (Method)
+
+### Visible Content (first 50 lines)
+```oracle-sql
+-- ============================================================================
+-- ut_demo_calc: utPLSQL tests for demo_calc.
+-- Needs utPLSQL installed (sandbox install utplsql --pdb <PDB>) and demo_calc.sql
+-- loaded in the same schema. All tests are expected to pass.
+--
+-- Run:  exec ut.run('ut_demo_calc');      or     exec ut.run();
+-- ============================================================================
+create or replace package ut_demo_calc as
+  --%suite(demo_calc)
+  --%suitepath(examples)
+
+  --%beforeall
+  procedure announce_suite;
+
+  --%aftereach
+  procedure reset_state;
+
+  --%context(add_numbers)
+
+  --%test(Adds two positive numbers)
+  procedure add_positive;
+
+  --%test(Adds a negative number)
+  procedure add_negative;
+
+  --%test(Returns NULL when an argument is NULL)
+  procedure add_null;
+
+  --%endcontext
+
+  --%context(divide)
+
+  --%test(Divides two numbers)
+  procedure divide_ok;
+
+  --%test(Raises ORA-20001 on division by zero)
+  --%throws(-20001)
+  procedure divide_by_zero;
+
+  --%test(Zero divided by a number is zero)
+  procedure divide_zero_numerator;
+
+  --%endcontext
+
+  --%context(is_even)
+
+  --%test(Even numbers return 1)
+  procedure even_returns_one;
+
+  --%test(Odd numbers return 0)
+```

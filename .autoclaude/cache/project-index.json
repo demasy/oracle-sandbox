@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "createdAt": "2026-12-23T06:40:45.926Z",
-  "lastUpdated": "2026-12-29T13:17:59.347Z",
+  "lastUpdated": "2026-12-29T13:31:59.423Z",
   "workspaceRoot": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox",
   "files": [
     [
@@ -2222,9 +2222,9 @@
       {
         "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/log.txt",
         "relativePath": "log.txt",
-        "size": 5791,
-        "lastModified": "2026-12-29T10:18:27.198Z",
-        "hash": "e4b14824cd36715062744684fdc18205"
+        "size": 5988,
+        "lastModified": "2026-12-29T13:22:47.246Z",
+        "hash": "d499a2dc90c62b881bda5200b12ddb74"
       }
     ],
     [
@@ -2402,10 +2402,931 @@
       }
     ],
     [
-      "xxr_ai_abs_api.sql",
+      ".autoclaude/CLAUDE_CONTEXT.md",
       {
-        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/xxr_ai_abs_api.sql",
-        "relativePath": "xxr_ai_abs_api.sql",
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.autoclaude/CLAUDE_CONTEXT.md",
+        "relativePath": ".autoclaude/CLAUDE_CONTEXT.md",
+        "size": 5560,
+        "lastModified": "2026-12-29T13:29:58.862Z",
+        "hash": "840783186f5cbccde5f5eaa9e90775bf",
+        "language": "markdown"
+      }
+    ],
+    [
+      ".autoclaude/tasks/sessions.json",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.autoclaude/tasks/sessions.json",
+        "relativePath": ".autoclaude/tasks/sessions.json",
+        "size": 206,
+        "lastModified": "2026-12-29T13:31:59.283Z",
+        "hash": "3ae095220e5ed652b748f8569658286d",
+        "language": "json"
+      }
+    ],
+    [
+      ".autoclaude/tasks/tasks.json",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.autoclaude/tasks/tasks.json",
+        "relativePath": ".autoclaude/tasks/tasks.json",
+        "size": 2,
+        "lastModified": "2026-12-29T13:31:59.283Z",
+        "hash": "d751713988987e9331980363e24189ce",
+        "language": "json"
+      }
+    ],
+    [
+      ".autoclaude/config.json",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.autoclaude/config.json",
+        "relativePath": ".autoclaude/config.json",
+        "size": 3765,
+        "lastModified": "2026-12-29T08:49:58.557Z",
+        "hash": "9fd02bd402392906c962fa1ef0b32959",
+        "language": "json"
+      }
+    ],
+    [
+      "libs/models/.download.AHwb4C/multilingual_e5_small_augmented.zip",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/models/.download.AHwb4C/multilingual_e5_small_augmented.zip",
+        "relativePath": "libs/models/.download.AHwb4C/multilingual_e5_small_augmented.zip",
+        "size": 80450976,
+        "lastModified": "2026-12-29T09:50:28.151Z",
+        "hash": "104169cef20d022f7e925adb3c55be91"
+      }
+    ],
+    [
+      "libs/models/.download.AHwb4C/multilingual_e5_small.onnx",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/models/.download.AHwb4C/multilingual_e5_small.onnx",
+        "relativePath": "libs/models/.download.AHwb4C/multilingual_e5_small.onnx",
+        "size": 19595264,
+        "lastModified": "2026-12-29T09:50:29.149Z",
+        "hash": "334d7fd54d599d736930009e9388ac18"
+      }
+    ],
+    [
+      "libs/models/multilingual_e5_small.onnx",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/models/multilingual_e5_small.onnx",
+        "relativePath": "libs/models/multilingual_e5_small.onnx",
+        "size": 123021105,
+        "lastModified": "2025-10-30T14:01:40.000Z",
+        "hash": "7db2c33bcda3acfb0276c4540847504b"
+      }
+    ],
+    [
+      "Untitled-1.json",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/Untitled-1.json",
+        "relativePath": "Untitled-1.json",
+        "size": 1282,
+        "lastModified": "2026-12-29T09:51:39.870Z",
+        "hash": "6ce3da78cc662bb3401f5f27de4ffb17",
+        "language": "json"
+      }
+    ],
+    [
+      "example/demo_calc.sql",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/example/demo_calc.sql",
+        "relativePath": "example/demo_calc.sql",
+        "size": 1832,
+        "lastModified": "2026-12-29T13:27:14.693Z",
+        "hash": "97539a384c4abb2507c55ca391681fdb",
+        "language": "sql",
+        "symbols": [
+          {
+            "name": "demo_calc",
+            "kind": 3,
+            "range": [
+              {
+                "line": 5,
+                "character": 18
+              },
+              {
+                "line": 20,
+                "character": 13
+              }
+            ],
+            "children": [
+              {
+                "name": "function add_numbers(p_a in number, p_b in number) return number",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 7,
+                    "character": 2
+                  },
+                  {
+                    "line": 7,
+                    "character": 67
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "function divide(p_a in number, p_b in number) return number",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 10,
+                    "character": 2
+                  },
+                  {
+                    "line": 10,
+                    "character": 62
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "function is_even(p_n in number) return number",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 13,
+                    "character": 2
+                  },
+                  {
+                    "line": 13,
+                    "character": 48
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "function to_title_case(p_text in varchar2) return varchar2",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 16,
+                    "character": 2
+                  },
+                  {
+                    "line": 16,
+                    "character": 61
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "function days_between(p_d1 in date, p_d2 in date) return number",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 19,
+                    "character": 2
+                  },
+                  {
+                    "line": 19,
+                    "character": 66
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "demo_calc",
+            "kind": 3,
+            "range": [
+              {
+                "line": 23,
+                "character": 18
+              },
+              {
+                "line": 54,
+                "character": 14
+              }
+            ],
+            "children": [
+              {
+                "name": "function add_numbers(p_a in number, p_b in number) return number",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 24,
+                    "character": 2
+                  },
+                  {
+                    "line": 27,
+                    "character": 18
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "function divide(p_a in number, p_b in number) return number",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 29,
+                    "character": 2
+                  },
+                  {
+                    "line": 35,
+                    "character": 13
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "function is_even(p_n in number) return number",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 37,
+                    "character": 2
+                  },
+                  {
+                    "line": 43,
+                    "character": 14
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "function to_title_case(p_text in varchar2) return varchar2",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 45,
+                    "character": 2
+                  },
+                  {
+                    "line": 48,
+                    "character": 20
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "function days_between(p_d1 in date, p_d2 in date) return number",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 50,
+                    "character": 2
+                  },
+                  {
+                    "line": 53,
+                    "character": 19
+                  }
+                ],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      "example/demo_calc_drop.sql",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/example/demo_calc_drop.sql",
+        "relativePath": "example/demo_calc_drop.sql",
+        "size": 130,
+        "lastModified": "2026-12-29T13:27:14.734Z",
+        "hash": "7b43bb925ef40040a715886c3bbb0b87",
+        "language": "sql",
+        "symbols": [
+          {
+            "name": "drop package ut_demo_calc",
+            "kind": 18,
+            "range": [
+              {
+                "line": 1,
+                "character": 0
+              },
+              {
+                "line": 1,
+                "character": 25
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "drop package demo_calc",
+            "kind": 18,
+            "range": [
+              {
+                "line": 2,
+                "character": 0
+              },
+              {
+                "line": 2,
+                "character": 22
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    ],
+    [
+      "example/ut_demo_calc.sql",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/example/ut_demo_calc.sql",
+        "relativePath": "example/ut_demo_calc.sql",
+        "size": 4114,
+        "lastModified": "2026-12-29T13:27:14.712Z",
+        "hash": "0a770f174cf1436d5403c05d9ae10af8",
+        "language": "sql",
+        "symbols": [
+          {
+            "name": "ut_demo_calc",
+            "kind": 3,
+            "range": [
+              {
+                "line": 7,
+                "character": 18
+              },
+              {
+                "line": 79,
+                "character": 16
+              }
+            ],
+            "children": [
+              {
+                "name": "procedure announce_suite",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 12,
+                    "character": 2
+                  },
+                  {
+                    "line": 12,
+                    "character": 27
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure reset_state",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 15,
+                    "character": 2
+                  },
+                  {
+                    "line": 15,
+                    "character": 24
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure add_positive",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 20,
+                    "character": 2
+                  },
+                  {
+                    "line": 20,
+                    "character": 25
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure add_negative",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 23,
+                    "character": 2
+                  },
+                  {
+                    "line": 23,
+                    "character": 25
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure add_null",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 26,
+                    "character": 2
+                  },
+                  {
+                    "line": 26,
+                    "character": 21
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure divide_ok",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 33,
+                    "character": 2
+                  },
+                  {
+                    "line": 33,
+                    "character": 22
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure divide_by_zero",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 37,
+                    "character": 2
+                  },
+                  {
+                    "line": 37,
+                    "character": 27
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure divide_zero_numerator",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 40,
+                    "character": 2
+                  },
+                  {
+                    "line": 40,
+                    "character": 34
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure even_returns_one",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 47,
+                    "character": 2
+                  },
+                  {
+                    "line": 47,
+                    "character": 29
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure odd_returns_zero",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 50,
+                    "character": 2
+                  },
+                  {
+                    "line": 50,
+                    "character": 29
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure even_null",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 53,
+                    "character": 2
+                  },
+                  {
+                    "line": 53,
+                    "character": 22
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure title_case_words",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 60,
+                    "character": 2
+                  },
+                  {
+                    "line": 60,
+                    "character": 29
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure title_case_trim",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 63,
+                    "character": 2
+                  },
+                  {
+                    "line": 63,
+                    "character": 28
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure days_forward",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 70,
+                    "character": 2
+                  },
+                  {
+                    "line": 70,
+                    "character": 25
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure days_ignore_time",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 73,
+                    "character": 2
+                  },
+                  {
+                    "line": 73,
+                    "character": 29
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure days_backward",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 76,
+                    "character": 2
+                  },
+                  {
+                    "line": 76,
+                    "character": 26
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "ut_demo_calc",
+            "kind": 3,
+            "range": [
+              {
+                "line": 82,
+                "character": 18
+              },
+              {
+                "line": 174,
+                "character": 17
+              }
+            ],
+            "children": [
+              {
+                "name": "g_runs pls_integer := 0",
+                "kind": 12,
+                "range": [
+                  {
+                    "line": 83,
+                    "character": 2
+                  },
+                  {
+                    "line": 83,
+                    "character": 25
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure announce_suite",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 85,
+                    "character": 2
+                  },
+                  {
+                    "line": 89,
+                    "character": 21
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure reset_state",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 91,
+                    "character": 2
+                  },
+                  {
+                    "line": 95,
+                    "character": 18
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure add_positive",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 98,
+                    "character": 2
+                  },
+                  {
+                    "line": 101,
+                    "character": 19
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure add_negative",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 103,
+                    "character": 2
+                  },
+                  {
+                    "line": 106,
+                    "character": 19
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure add_null",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 108,
+                    "character": 2
+                  },
+                  {
+                    "line": 111,
+                    "character": 15
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure divide_ok",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 114,
+                    "character": 2
+                  },
+                  {
+                    "line": 117,
+                    "character": 16
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure divide_by_zero",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 119,
+                    "character": 2
+                  },
+                  {
+                    "line": 123,
+                    "character": 21
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure divide_zero_numerator",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 125,
+                    "character": 2
+                  },
+                  {
+                    "line": 128,
+                    "character": 28
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure even_returns_one",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 131,
+                    "character": 2
+                  },
+                  {
+                    "line": 134,
+                    "character": 23
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure odd_returns_zero",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 136,
+                    "character": 2
+                  },
+                  {
+                    "line": 139,
+                    "character": 23
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure even_null",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 141,
+                    "character": 2
+                  },
+                  {
+                    "line": 144,
+                    "character": 16
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure title_case_words",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 147,
+                    "character": 2
+                  },
+                  {
+                    "line": 150,
+                    "character": 23
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure title_case_trim",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 152,
+                    "character": 2
+                  },
+                  {
+                    "line": 155,
+                    "character": 22
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure days_forward",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 158,
+                    "character": 2
+                  },
+                  {
+                    "line": 161,
+                    "character": 19
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure days_ignore_time",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 163,
+                    "character": 2
+                  },
+                  {
+                    "line": 168,
+                    "character": 23
+                  }
+                ],
+                "children": []
+              },
+              {
+                "name": "procedure days_backward",
+                "kind": 5,
+                "range": [
+                  {
+                    "line": 170,
+                    "character": 2
+                  },
+                  {
+                    "line": 173,
+                    "character": 20
+                  }
+                ],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      "example/xxr_ai_abs_arabic_phrases.sql",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/example/xxr_ai_abs_arabic_phrases.sql",
+        "relativePath": "example/xxr_ai_abs_arabic_phrases.sql",
+        "size": 11105,
+        "lastModified": "2026-12-09T13:39:41.953Z",
+        "hash": "eb507016d5210ec3d3b7526b9f566cd1",
+        "language": "sql",
+        "symbols": [
+          {
+            "name": "l_added PLS_INTEGER := 0",
+            "kind": 12,
+            "range": [
+              {
+                "line": 7,
+                "character": 4
+              },
+              {
+                "line": 7,
+                "character": 30
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "l_skipped PLS_INTEGER := 0",
+            "kind": 12,
+            "range": [
+              {
+                "line": 8,
+                "character": 4
+              },
+              {
+                "line": 8,
+                "character": 30
+              }
+            ],
+            "children": []
+          },
+          {
+            "name": "FUNCTION phrases_for (p_name IN VARCHAR2) RETURN VARCHAR2",
+            "kind": 5,
+            "range": [
+              {
+                "line": 11,
+                "character": 4
+              },
+              {
+                "line": 73,
+                "character": 20
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    ],
+    [
+      "example/xxr_ai_abs_api.sql",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/example/xxr_ai_abs_api.sql",
+        "relativePath": "example/xxr_ai_abs_api.sql",
         "size": 14968,
         "lastModified": "2026-12-09T13:36:06.816Z",
         "hash": "e5e3191567209663bd03c192d85321f2",
@@ -3414,10 +4335,10 @@
       }
     ],
     [
-      "xxr_ai_abs_api_test.sql",
+      "example/xxr_ai_abs_api_test.sql",
       {
-        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/xxr_ai_abs_api_test.sql",
-        "relativePath": "xxr_ai_abs_api_test.sql",
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/example/xxr_ai_abs_api_test.sql",
+        "relativePath": "example/xxr_ai_abs_api_test.sql",
         "size": 5098,
         "lastModified": "2026-12-09T13:40:09.011Z",
         "hash": "7e180bebb423575c4b4ad704b6d059db",
@@ -3605,149 +4526,6 @@
           }
         ]
       }
-    ],
-    [
-      "xxr_ai_abs_arabic_phrases.sql",
-      {
-        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/xxr_ai_abs_arabic_phrases.sql",
-        "relativePath": "xxr_ai_abs_arabic_phrases.sql",
-        "size": 11105,
-        "lastModified": "2026-12-09T13:39:41.953Z",
-        "hash": "eb507016d5210ec3d3b7526b9f566cd1",
-        "language": "sql",
-        "symbols": [
-          {
-            "name": "l_added PLS_INTEGER := 0",
-            "kind": 12,
-            "range": [
-              {
-                "line": 7,
-                "character": 4
-              },
-              {
-                "line": 7,
-                "character": 30
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "l_skipped PLS_INTEGER := 0",
-            "kind": 12,
-            "range": [
-              {
-                "line": 8,
-                "character": 4
-              },
-              {
-                "line": 8,
-                "character": 30
-              }
-            ],
-            "children": []
-          },
-          {
-            "name": "FUNCTION phrases_for (p_name IN VARCHAR2) RETURN VARCHAR2",
-            "kind": 5,
-            "range": [
-              {
-                "line": 11,
-                "character": 4
-              },
-              {
-                "line": 73,
-                "character": 20
-              }
-            ],
-            "children": []
-          }
-        ]
-      }
-    ],
-    [
-      ".autoclaude/CLAUDE_CONTEXT.md",
-      {
-        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.autoclaude/CLAUDE_CONTEXT.md",
-        "relativePath": ".autoclaude/CLAUDE_CONTEXT.md",
-        "size": 2651,
-        "lastModified": "2026-12-29T13:14:58.849Z",
-        "hash": "9e88721274541d772b78a0e149bf4874",
-        "language": "markdown"
-      }
-    ],
-    [
-      ".autoclaude/tasks/sessions.json",
-      {
-        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.autoclaude/tasks/sessions.json",
-        "relativePath": ".autoclaude/tasks/sessions.json",
-        "size": 206,
-        "lastModified": "2026-12-29T13:17:59.259Z",
-        "hash": "3ae095220e5ed652b748f8569658286d",
-        "language": "json"
-      }
-    ],
-    [
-      ".autoclaude/tasks/tasks.json",
-      {
-        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.autoclaude/tasks/tasks.json",
-        "relativePath": ".autoclaude/tasks/tasks.json",
-        "size": 2,
-        "lastModified": "2026-12-29T13:17:59.258Z",
-        "hash": "d751713988987e9331980363e24189ce",
-        "language": "json"
-      }
-    ],
-    [
-      ".autoclaude/config.json",
-      {
-        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.autoclaude/config.json",
-        "relativePath": ".autoclaude/config.json",
-        "size": 3765,
-        "lastModified": "2026-12-29T08:49:58.557Z",
-        "hash": "9fd02bd402392906c962fa1ef0b32959",
-        "language": "json"
-      }
-    ],
-    [
-      "libs/models/.download.AHwb4C/multilingual_e5_small_augmented.zip",
-      {
-        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/models/.download.AHwb4C/multilingual_e5_small_augmented.zip",
-        "relativePath": "libs/models/.download.AHwb4C/multilingual_e5_small_augmented.zip",
-        "size": 80450976,
-        "lastModified": "2026-12-29T09:50:28.151Z",
-        "hash": "104169cef20d022f7e925adb3c55be91"
-      }
-    ],
-    [
-      "libs/models/.download.AHwb4C/multilingual_e5_small.onnx",
-      {
-        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/models/.download.AHwb4C/multilingual_e5_small.onnx",
-        "relativePath": "libs/models/.download.AHwb4C/multilingual_e5_small.onnx",
-        "size": 19595264,
-        "lastModified": "2026-12-29T09:50:29.149Z",
-        "hash": "334d7fd54d599d736930009e9388ac18"
-      }
-    ],
-    [
-      "libs/models/multilingual_e5_small.onnx",
-      {
-        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/models/multilingual_e5_small.onnx",
-        "relativePath": "libs/models/multilingual_e5_small.onnx",
-        "size": 123021105,
-        "lastModified": "2025-10-30T14:01:40.000Z",
-        "hash": "7db2c33bcda3acfb0276c4540847504b"
-      }
-    ],
-    [
-      "Untitled-1.json",
-      {
-        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/Untitled-1.json",
-        "relativePath": "Untitled-1.json",
-        "size": 1282,
-        "lastModified": "2026-12-29T09:51:39.870Z",
-        "hash": "6ce3da78cc662bb3401f5f27de4ffb17",
-        "language": "json"
-      }
     ]
   ],
   "dependencies": {
@@ -3790,43 +4568,43 @@
     ]
   },
   "codebaseStats": {
-    "totalFiles": 148,
-    "totalLines": 2968,
+    "totalFiles": 151,
+    "totalLines": 3170,
     "filesByLanguage": [
       [
         "json",
-        28589
+        29549
       ],
       [
         "yaml",
-        21248
+        21888
       ],
       [
         "shellscript",
-        18592
+        19152
       ],
       [
         "xml",
-        2656
+        2736
       ],
       [
         "markdown",
-        71711
+        73871
       ],
       [
         "javascript",
-        2656
+        2736
       ],
       [
         "html",
-        7968
+        8208
       ],
       [
         "sql",
-        7968
+        8297
       ]
     ],
-    "avgFileSize": 9929360.27027027,
+    "avgFileSize": 9732149.01986755,
     "largestFiles": [
       {
         "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/libociei.so",
