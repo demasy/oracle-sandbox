@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "createdAt": "2026-12-23T06:40:45.926Z",
-  "lastUpdated": "2026-12-29T13:31:59.423Z",
+  "lastUpdated": "2026-12-29T14:01:29.460Z",
   "workspaceRoot": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox",
   "files": [
     [
@@ -201,9 +201,9 @@
       {
         "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/Dockerfile",
         "relativePath": "Dockerfile",
-        "size": 6233,
-        "lastModified": "2026-12-29T12:46:25.837Z",
-        "hash": "5abfb60cf686e45112be5020fefb6a4a"
+        "size": 6283,
+        "lastModified": "2026-12-29T13:38:59.635Z",
+        "hash": "de8370074942f8b77e9396afec977a04"
       }
     ],
     [
@@ -1226,9 +1226,9 @@
       {
         "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docker-compose.yml",
         "relativePath": "docker-compose.yml",
-        "size": 10762,
-        "lastModified": "2026-12-29T12:46:25.838Z",
-        "hash": "d35637c982687861c598405cc9b8bb7f",
+        "size": 10898,
+        "lastModified": "2026-12-29T13:38:59.635Z",
+        "hash": "389d8bfc28c0c2a6f13254f391a12766",
         "language": "yaml"
       }
     ],
@@ -1281,9 +1281,9 @@
       {
         "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/cli/user-guide.md",
         "relativePath": "docs/cli/user-guide.md",
-        "size": 24927,
-        "lastModified": "2026-12-29T12:46:40.110Z",
-        "hash": "104063baf1f1b01c470c8e3a6fc6e0a2",
+        "size": 26057,
+        "lastModified": "2026-12-29T13:38:59.635Z",
+        "hash": "fed7ccd638e6da31162ff192835c4d07",
         "language": "markdown"
       }
     ],
@@ -2406,9 +2406,9 @@
       {
         "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.autoclaude/CLAUDE_CONTEXT.md",
         "relativePath": ".autoclaude/CLAUDE_CONTEXT.md",
-        "size": 5560,
-        "lastModified": "2026-12-29T13:29:58.862Z",
-        "hash": "840783186f5cbccde5f5eaa9e90775bf",
+        "size": 4702,
+        "lastModified": "2026-12-29T13:59:58.881Z",
+        "hash": "7488425f10e53a4da8134ce0024df18c",
         "language": "markdown"
       }
     ],
@@ -2418,7 +2418,7 @@
         "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.autoclaude/tasks/sessions.json",
         "relativePath": ".autoclaude/tasks/sessions.json",
         "size": 206,
-        "lastModified": "2026-12-29T13:31:59.283Z",
+        "lastModified": "2026-12-29T14:01:29.339Z",
         "hash": "3ae095220e5ed652b748f8569658286d",
         "language": "json"
       }
@@ -2429,7 +2429,7 @@
         "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.autoclaude/tasks/tasks.json",
         "relativePath": ".autoclaude/tasks/tasks.json",
         "size": 2,
-        "lastModified": "2026-12-29T13:31:59.283Z",
+        "lastModified": "2026-12-29T14:01:29.339Z",
         "hash": "d751713988987e9331980363e24189ce",
         "language": "json"
       }
@@ -4526,6 +4526,39 @@
           }
         ]
       }
+    ],
+    [
+      "libs/test-reports/roketto-20261229-164515/junit.xml",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/test-reports/roketto-20261229-164515/junit.xml",
+        "relativePath": "libs/test-reports/roketto-20261229-164515/junit.xml",
+        "size": 3742,
+        "lastModified": "2026-12-29T13:45:17.004Z",
+        "hash": "414cbdac2ed258bb39076bc2b0e29a56",
+        "language": "xml"
+      }
+    ],
+    [
+      "libs/test-reports/roketto-20261229-164817/junit.xml",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/test-reports/roketto-20261229-164817/junit.xml",
+        "relativePath": "libs/test-reports/roketto-20261229-164817/junit.xml",
+        "size": 3742,
+        "lastModified": "2026-12-29T13:48:22.730Z",
+        "hash": "2be216dcd92eef98b6a94c4a4bf052d6",
+        "language": "xml"
+      }
+    ],
+    [
+      "libs/test-reports/roketto-20261229-170056/junit.xml",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/test-reports/roketto-20261229-170056/junit.xml",
+        "relativePath": "libs/test-reports/roketto-20261229-170056/junit.xml",
+        "size": 3742,
+        "lastModified": "2026-12-29T14:01:02.420Z",
+        "hash": "9dc4338cae25e490945fe3b757f5b6cb",
+        "language": "xml"
+      }
     ]
   ],
   "dependencies": {
@@ -4568,43 +4601,43 @@
     ]
   },
   "codebaseStats": {
-    "totalFiles": 151,
+    "totalFiles": 154,
     "totalLines": 3170,
     "filesByLanguage": [
       [
         "json",
-        29549
+        31265
       ],
       [
         "yaml",
-        21888
+        23032
       ],
       [
         "shellscript",
-        19152
+        20153
       ],
       [
         "xml",
-        2736
+        3026
       ],
       [
         "markdown",
-        73871
+        77732
       ],
       [
         "javascript",
-        2736
+        2879
       ],
       [
         "html",
-        8208
+        8637
       ],
       [
         "sql",
-        8297
+        9155
       ]
     ],
-    "avgFileSize": 9732149.01986755,
+    "avgFileSize": 9542637.57142857,
     "largestFiles": [
       {
         "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/libociei.so",

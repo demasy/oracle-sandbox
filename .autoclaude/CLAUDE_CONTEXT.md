@@ -1,6 +1,6 @@
 # AutoClaude Project Context
 
-Generated at: 2026-12-29T13:29:58.862Z
+Generated at: 2026-12-29T13:59:58.881Z
 
 ---
 
@@ -9,22 +9,22 @@ Generated at: 2026-12-29T13:29:58.862Z
 ## Workspace
 - **Root**: /Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox
 - **Type**: single
-- **Last Updated**: 2026-12-29T13:29:29.537Z
+- **Last Updated**: 2026-12-29T13:59:30.061Z
 
 ## Statistics
-- **Total Files**: 151
+- **Total Files**: 153
 - **Estimated Lines**: 3170
-- **Average File Size**: 9732130 bytes
+- **Average File Size**: 9604984 bytes
 
 ## Languages
-- **markdown**: 73574 files
-- **json**: 29417 files
-- **yaml**: 21800 files
-- **shellscript**: 19075 files
-- **sql**: 8231 files
-- **html**: 8175 files
-- **xml**: 2725 files
-- **javascript**: 2725 files
+- **markdown**: 77408 files
+- **json**: 31121 files
+- **yaml**: 22936 files
+- **shellscript**: 20069 files
+- **sql**: 9083 files
+- **html**: 8601 files
+- **xml**: 2986 files
+- **javascript**: 2867 files
 
 ## Project Structure
 - **Main Languages**: Not detected
@@ -90,12 +90,24 @@ No unfinished tasks
 ```
  M .autoclaude/CLAUDE_CONTEXT.md
  M .autoclaude/cache/project-index.json
- M .gitignore
+ M Dockerfile
+ M docker-compose.yml
+ M docs/cli/user-guide.md
+ M src/builder/scripts/oracle/admin/ddl/install-utplsql.sh
+ M src/builder/system/cli/sandbox-completion.bash
+ M src/builder/system/cli/sandbox-completion.zsh
+ M src/builder/system/cli/sandbox-config.sh
+ M src/builder/system/cli/sandbox-help.sh
+ M src/builder/system/cli/sandbox-resource-help.sh
+ M src/builder/system/cli/sandbox-run.sh
+ M src/builder/system/cli/sandbox.sh
+?? src/builder/scripts/oracle/admin/ddl/run-utplsql.sh
 
 ```
 
 ### Recent Commits
 ```
+52e2f66 chore: refresh autoclaude context and ignore example folder
 479e93f chore: refresh autoclaude context and project index
 c09ffa5 feat: add sandbox download/install/uninstall utplsql commands
 4f183b2 chore: refresh autoclaude project index
@@ -105,108 +117,70 @@ a0e320e chore: refresh autoclaude context and ignore Untitled-1.json
 515e358 feat: add sandbox download/install onnx-model commands
 78b48d9 docs: add testing and automation guide for sample schemas
 ea5c57c test: add sample schema test scripts
-e3ade4a feat: add OE schema direct table creation script
 
 ```
 
 ---
 
 ## Current File Context
-# File Context: example/ut_demo_calc.sql
+# File Context: log.txt
 
-- **Size**: 4114 bytes
-- **Language**: sql
-- **Last Modified**: 2026-12-29T13:27:14.712Z
-- **Hash**: 0a770f174cf1436d5403c05d9ae10af8
+- **Size**: 5988 bytes
+- **Language**: Unknown
+- **Last Modified**: 2026-12-29T13:22:47.246Z
+- **Hash**: d499a2dc90c62b881bda5200b12ddb74
 
-
-## Symbols
-- **ut_demo_calc** (Package)
-  - **procedure announce_suite** (Method)
-  - **procedure reset_state** (Method)
-  - **procedure add_positive** (Method)
-  - **procedure add_negative** (Method)
-  - **procedure add_null** (Method)
-  - **procedure divide_ok** (Method)
-  - **procedure divide_by_zero** (Method)
-  - **procedure divide_zero_numerator** (Method)
-  - **procedure even_returns_one** (Method)
-  - **procedure odd_returns_zero** (Method)
-  - **procedure even_null** (Method)
-  - **procedure title_case_words** (Method)
-  - **procedure title_case_trim** (Method)
-  - **procedure days_forward** (Method)
-  - **procedure days_ignore_time** (Method)
-  - **procedure days_backward** (Method)
-- **ut_demo_calc** (Package)
-  - **g_runs pls_integer := 0** (Variable)
-  - **procedure announce_suite** (Method)
-  - **procedure reset_state** (Method)
-  - **procedure add_positive** (Method)
-  - **procedure add_negative** (Method)
-  - **procedure add_null** (Method)
-  - **procedure divide_ok** (Method)
-  - **procedure divide_by_zero** (Method)
-  - **procedure divide_zero_numerator** (Method)
-  - **procedure even_returns_one** (Method)
-  - **procedure odd_returns_zero** (Method)
-  - **procedure even_null** (Method)
-  - **procedure title_case_words** (Method)
-  - **procedure title_case_trim** (Method)
-  - **procedure days_forward** (Method)
-  - **procedure days_ignore_time** (Method)
-  - **procedure days_backward** (Method)
 
 ### Visible Content (first 50 lines)
-```oracle-sql
--- ============================================================================
--- ut_demo_calc: utPLSQL tests for demo_calc.
--- Needs utPLSQL installed (sandbox install utplsql --pdb <PDB>) and demo_calc.sql
--- loaded in the same schema. All tests are expected to pass.
---
--- Run:  exec ut.run('ut_demo_calc');      or     exec ut.run();
--- ============================================================================
-create or replace package ut_demo_calc as
-  --%suite(demo_calc)
-  --%suitepath(examples)
+```plaintext
+docker compose build --no-cache
 
-  --%beforeall
-  procedure announce_suite;
+docker exec -it sandbox-oracle-server bash
 
-  --%aftereach
-  procedure reset_state;
 
-  --%context(add_numbers)
 
-  --%test(Adds two positive numbers)
-  procedure add_positive;
+Updated changes
+-------------
 
-  --%test(Adds a negative number)
-  procedure add_negative;
+docker compose build sandbox-oracle-server
+docker compose up -d sandbox-oracle-server
 
-  --%test(Returns NULL when an argument is NULL)
-  procedure add_null;
 
-  --%endcontext
+sandbox download utplsql 
 
-  --%context(divide)
+sandbox install utplsql --pdb ROKETTO_PDB
 
-  --%test(Divides two numbers)
-  procedure divide_ok;
 
-  --%test(Raises ORA-20001 on division by zero)
-  --%throws(-20001)
-  procedure divide_by_zero;
+sql roketto/Roketto1986@//${SANDBOX_DB_HOST}:${SANDBOX_DB_PORT}/ROKETTO_PDB
 
-  --%test(Zero divided by a number is zero)
-  procedure divide_zero_numerator;
 
-  --%endcontext
+sandbox run utplsql --pdb ROKETTO_PDB --user roketto --path roketto.ut_demo_calc --junit
 
-  --%context(is_even)
+SELECT * FROM TABLE(ut.run());
 
-  --%test(Even numbers return 1)
-  procedure even_returns_one;
+docker exec sandbox-oracle-server /opt/oracle/utplsql/cli/utPLSQL-cli/bin/utplsql run \
+  roketto/Roketto1986@@//${SANDBOX_DB_HOST}:${SANDBOX_DB_PORT}/ROKETTO_PDB \
+  -p=roketto.ut_demo_calc \
+  -f=ut_documentation_reporter -s
 
-  --%test(Odd numbers return 0)
+
+
+
+sql -S system/Demasy1986@//192.168.1.110:1521/SANDBOX_PDB
+
+
+SELECT username FROM dba_users WHERE username IN ('HR','OE','PM','SH') ORDER BY username;
+
+
+sql -S hr/Demasy1986@//192.168.1.110:1521/SANDBOX_PDB
+
+
+docker exec sandbox-oracle-server sql -S system/Demasy1986@//192.168.1.110:1521/SANDBOX_PDB <<< "SELECT username FROM dba_users WHERE username IN ('HR','OE','PM','SH') ORDER BY username;"
+
+docker exec sandbox-oracle-server sql -S hr/Demasy1986@//192.168.1.110:1521/SANDBOX_PDB <<< "SELECT COUNT(*) as employee_count FROM employees;"
+
+
+
+sql system/${SANDBOX_DB_PASSWORD}@//${SANDBOX_DB_HOST}:${SANDBOX_DB_PORT}/SANDBOX_PDB
+
 ```
