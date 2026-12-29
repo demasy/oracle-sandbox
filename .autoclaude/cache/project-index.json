@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "createdAt": "2026-12-23T06:40:45.926Z",
-  "lastUpdated": "2026-12-29T09:48:58.888Z",
+  "lastUpdated": "2026-12-29T12:22:29.190Z",
   "workspaceRoot": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox",
   "files": [
     [
@@ -2222,9 +2222,9 @@
       {
         "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/log.txt",
         "relativePath": "log.txt",
-        "size": 5490,
-        "lastModified": "2026-12-07T19:45:54.727Z",
-        "hash": "799e7489954a0889befb75523ca75219"
+        "size": 5791,
+        "lastModified": "2026-12-29T10:18:27.198Z",
+        "hash": "e4b14824cd36715062744684fdc18205"
       }
     ],
     [
@@ -3669,9 +3669,9 @@
       {
         "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.autoclaude/CLAUDE_CONTEXT.md",
         "relativePath": ".autoclaude/CLAUDE_CONTEXT.md",
-        "size": 2620,
-        "lastModified": "2026-12-29T09:44:58.652Z",
-        "hash": "30754db0f1d43f8cf920adfa3bf850b1",
+        "size": 2647,
+        "lastModified": "2026-12-29T12:19:58.833Z",
+        "hash": "10af8b90023001984a588c9b665abf07",
         "language": "markdown"
       }
     ],
@@ -3681,7 +3681,7 @@
         "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.autoclaude/tasks/sessions.json",
         "relativePath": ".autoclaude/tasks/sessions.json",
         "size": 206,
-        "lastModified": "2026-12-29T09:48:58.745Z",
+        "lastModified": "2026-12-29T12:22:29.083Z",
         "hash": "3ae095220e5ed652b748f8569658286d",
         "language": "json"
       }
@@ -3692,7 +3692,7 @@
         "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.autoclaude/tasks/tasks.json",
         "relativePath": ".autoclaude/tasks/tasks.json",
         "size": 2,
-        "lastModified": "2026-12-29T09:48:58.745Z",
+        "lastModified": "2026-12-29T12:22:29.082Z",
         "hash": "d751713988987e9331980363e24189ce",
         "language": "json"
       }
@@ -3705,6 +3705,47 @@
         "size": 3765,
         "lastModified": "2026-12-29T08:49:58.557Z",
         "hash": "9fd02bd402392906c962fa1ef0b32959",
+        "language": "json"
+      }
+    ],
+    [
+      "libs/models/.download.AHwb4C/multilingual_e5_small_augmented.zip",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/models/.download.AHwb4C/multilingual_e5_small_augmented.zip",
+        "relativePath": "libs/models/.download.AHwb4C/multilingual_e5_small_augmented.zip",
+        "size": 80450976,
+        "lastModified": "2026-12-29T09:50:28.151Z",
+        "hash": "104169cef20d022f7e925adb3c55be91"
+      }
+    ],
+    [
+      "libs/models/.download.AHwb4C/multilingual_e5_small.onnx",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/models/.download.AHwb4C/multilingual_e5_small.onnx",
+        "relativePath": "libs/models/.download.AHwb4C/multilingual_e5_small.onnx",
+        "size": 19595264,
+        "lastModified": "2026-12-29T09:50:29.149Z",
+        "hash": "334d7fd54d599d736930009e9388ac18"
+      }
+    ],
+    [
+      "libs/models/multilingual_e5_small.onnx",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/models/multilingual_e5_small.onnx",
+        "relativePath": "libs/models/multilingual_e5_small.onnx",
+        "size": 123021105,
+        "lastModified": "2025-10-30T14:01:40.000Z",
+        "hash": "7db2c33bcda3acfb0276c4540847504b"
+      }
+    ],
+    [
+      "Untitled-1.json",
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/Untitled-1.json",
+        "relativePath": "Untitled-1.json",
+        "size": 1282,
+        "lastModified": "2026-12-29T09:51:39.870Z",
+        "hash": "6ce3da78cc662bb3401f5f27de4ffb17",
         "language": "json"
       }
     ]
@@ -3749,43 +3790,43 @@
     ]
   },
   "codebaseStats": {
-    "totalFiles": 144,
+    "totalFiles": 148,
     "totalLines": 2968,
     "filesByLanguage": [
       [
         "json",
-        17866
+        25709
       ],
       [
         "yaml",
-        14088
+        19328
       ],
       [
         "shellscript",
-        12327
+        16912
       ],
       [
         "xml",
-        1761
+        2416
       ],
       [
         "markdown",
-        47546
+        65231
       ],
       [
         "javascript",
-        1761
+        2416
       ],
       [
         "html",
-        5283
+        7248
       ],
       [
         "sql",
-        5283
+        7248
       ]
     ],
-    "avgFileSize": 8656066.423611112,
+    "avgFileSize": 9929341.35135135,
     "largestFiles": [
       {
         "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/libociei.so",
@@ -3814,6 +3855,13 @@
         "size": 128438949,
         "lastModified": "2025-12-01T06:50:45.764Z",
         "hash": "2c9d0d48dc47d434e22d08366b233c11"
+      },
+      {
+        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/models/multilingual_e5_small.onnx",
+        "relativePath": "libs/models/multilingual_e5_small.onnx",
+        "size": 123021105,
+        "lastModified": "2025-10-30T14:01:40.000Z",
+        "hash": "7db2c33bcda3acfb0276c4540847504b"
       },
       {
         "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/libclntsh.so.23.1",
@@ -3849,13 +3897,6 @@
         "size": 82725112,
         "lastModified": "2025-12-01T06:50:45.809Z",
         "hash": "d3aabfe58f4eea055b455ceaba43ecac"
-      },
-      {
-        "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient-basic-linux.x64-19.26.0.0.0dbru.zip",
-        "relativePath": "libs/oracle/clients/instantclient-basic-linux.x64-19.26.0.0.0dbru.zip",
-        "size": 77020960,
-        "lastModified": "2025-12-01T06:50:45.669Z",
-        "hash": "3904d979d9e43296c835f2c4f1ecb064"
       }
     ]
   }
