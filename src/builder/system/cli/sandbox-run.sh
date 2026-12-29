@@ -105,6 +105,36 @@ case "$RESOURCE" in
                 ;;
         esac
         ;;
+    utplsql)
+        # Options: --pdb <p> --user <u> [--path <p>] [--tags <expr>] [--junit] [--coverage] [--out <dir>]
+        # The password is never a flag (this command line is audit-logged):
+        # SANDBOX_RUN_PASSWORD or a hidden prompt, handled by the script.
+        if [[ " $PARAMS " != *" --pdb "* || " $PARAMS " != *" --user "* ]]; then
+            log_error "--pdb and --user are required"
+            echo ""
+            echo "Usage: sandbox run utplsql --pdb <pdb> --user <user> [--path <schema[.pkg]>] [--tags <expr>] [--junit] [--coverage] [--out <dir>]"
+            echo ""
+            echo "Example:"
+            echo "  sandbox run utplsql --pdb ROKETTO_PDB --user roketto --path roketto.ut_demo_calc --junit"
+            echo ""
+            exit ${EXIT_USAGE:-1}
+        fi
+        # --pass / -p <password> is accepted for convenience. It is masked on screen and in the
+        # audit log, and handed to the script through the environment (not its arguments).
+        _ut_args=""
+        set -- $PARAMS
+        while [[ $# -gt 0 ]]; do
+            case "$1" in
+                -p|--pass|--password)
+                    _parse_flag_with_value "$1" "${2:-}" SANDBOX_RUN_PASSWORD || exit ${EXIT_USAGE:-1}
+                    export SANDBOX_RUN_PASSWORD
+                    log_warn "A password on the command line is visible in your shell history. Prefer the prompt or SANDBOX_RUN_PASSWORD."
+                    shift 2 ;;
+                *) _ut_args="${_ut_args:+${_ut_args} }$1"; shift ;;
+            esac
+        done
+        bash /usr/sandbox/app/oracle/admin/ddl/run-utplsql.sh $_ut_args
+        ;;
     mcp)
         log_step "Starting MCP server (foreground)..."
         bash /usr/sandbox/app/oracle/mcp/start-mcp-with-saved-connection.sh

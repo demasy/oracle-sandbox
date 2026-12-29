@@ -348,7 +348,7 @@ echo ""
 log_info "Try it from SQLcl, connected as any user in ${PDB_NAME}:"
 echo -e "  ${CYAN}SELECT * FROM TABLE(ut.run());${NC}"
 if [[ -x "$UTPLSQL_CLI_BIN" ]]; then
-    log_info "CLI: ${UTPLSQL_CLI_BIN} run <user>/<password>@//${DB_HOST}:${DB_PORT}/${PDB_NAME}"
+    log_info "Run the tests with the CLI: sandbox run utplsql --pdb ${PDB_NAME} --user <user>"
 fi
 log_info "Remove it with: sandbox uninstall utplsql --pdb ${PDB_NAME}$([[ "$SCHEMA" != "$UTPLSQL_DEFAULT_SCHEMA" ]] && echo " --schema ${SCHEMA}")"
 echo ""

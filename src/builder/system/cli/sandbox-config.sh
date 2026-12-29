@@ -15,7 +15,7 @@ declare -A SANDBOX_RESOURCES=(
     [start]="apex mcp"
     [stop]="apex mcp"
     [restart]="apex mcp"
-    [run]="sqlcl mcp healthcheck script"
+    [run]="sqlcl mcp healthcheck script utplsql"
     [status]="database apex mcp network all"
     [conn]="list add delete test rename"
     [logs]="apex install ords startup mcp all"
@@ -111,6 +111,7 @@ declare -A SANDBOX_HELP_SHORT=(
     [run:mcp]="Run the MCP server (use start mcp instead)"
     [run:healthcheck]="Run a full sandbox health check"
     [run:script]="Execute an Oracle admin script"
+    [run:utplsql]="Run the utPLSQL unit tests of a schema"
 
     # ── status ──
     [status:database]="Check database port and SQL connectivity"
@@ -256,9 +257,9 @@ declare -A SANDBOX_HELP_KEYWORDS=(
     [vector]="download:onnx-model install:onnx-model"
     [embedding]="download:onnx-model install:onnx-model"
     [ai]="download:onnx-model install:onnx-model"
-    [utplsql]="download:utplsql install:utplsql uninstall:utplsql"
-    [unit-test]="download:utplsql install:utplsql"
-    [plsql]="download:utplsql install:utplsql"
+    [utplsql]="download:utplsql install:utplsql uninstall:utplsql run:utplsql"
+    [unit-test]="download:utplsql install:utplsql run:utplsql"
+    [plsql]="download:utplsql install:utplsql run:utplsql"
 )
 
 # ─── Command categories (for help organization) ────────────────────────────────

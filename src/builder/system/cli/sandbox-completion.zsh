@@ -38,6 +38,7 @@ _sandbox() {
         'mcp:Start MCP server'
         'healthcheck:Run health checks'
         'script:Execute oracle admin scripts'
+        'utplsql:Run utPLSQL unit tests'
     )
 
     status_resources=(

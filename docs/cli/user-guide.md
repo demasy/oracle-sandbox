@@ -372,7 +372,20 @@ sandbox uninstall utplsql --pdb SANDBOX_PDB    # asks first; --yes skips the que
 - Protected: `SYS`, `SYSTEM`, `PUBLIC`, Oracle-maintained schemas and the sample schemas are refused as the owner, an existing user that is not a utPLSQL owner is never touched, and a failed install removes what it created.
 - The install checks itself at three levels: `ut.version`, a framework query, and (if the CLI is downloaded) `utplsql info` through JDBC. A CLI problem is only a warning.
 - Versions and links: set `ENV_UTPLSQL_CORE_VERSION` / `ENV_UTPLSQL_CLI_VERSION` (or `ENV_SRC_UTPLSQL_CORE` / `ENV_SRC_UTPLSQL_CLI`) in `.env`, or put `utPLSQL.zip` / `utPLSQL-cli.zip` in `/opt/oracle/utplsql` to work offline.
-- Run the CLI by hand: `/opt/oracle/utplsql/cli/utPLSQL-cli/bin/utplsql run <user>/<password>@//sandbox-oracle-database:1521/<PDB>`. The CLI only accepts the password on its own command line, so it is visible to `ps` inside the container while it runs.
+
+**Running tests**
+
+```
+sandbox run utplsql --pdb ROKETTO_PDB --user roketto                                  # the user's whole schema
+sandbox run utplsql --pdb ROKETTO_PDB --user roketto --path roketto.ut_demo_calc --junit --coverage
+sandbox run utplsql --pdb ROKETTO_PDB --user roketto --tags '!demo_failure'           # tag expression, quoted
+```
+
+- The wrapper fills in the host, port and PDB, asks for the password without echo (or reads `SANDBOX_RUN_PASSWORD`), and uses the exit code of the CLI (non-zero when a test fails), so it works in scripts.
+- `--junit` and `--coverage` write into `libs/test-reports/<user>-<timestamp>/` on the host (a mount of the server container). On a Linux host create it first: `mkdir -p libs/test-reports && chmod 777 libs/test-reports`.
+- The CLI only accepts the password on its own command line, so it is visible to `ps` inside the container while a run lasts. From SQLcl there is no such exposure: `SELECT * FROM TABLE(ut.run());`.
+- Running the CLI by hand from your Mac: single quotes keep your shell from expanding the container variables, and do not type `<password>` literally (zsh reads `<` as a redirect):
+  `docker exec sandbox-oracle-server bash -c '/opt/oracle/utplsql/cli/utPLSQL-cli/bin/utplsql run roketto/YOUR_PASSWORD@//$SANDBOX_DB_HOST:$SANDBOX_DB_PORT/ROKETTO_PDB -p=roketto.ut_demo_calc -f=ut_documentation_reporter -s'`
 
 ---
 

@@ -160,6 +160,8 @@ services:
       - sandbox_dbtools_vol:/home/sandbox/.dbtools
       # ONNX embedding models, shared with the database container (it mounts them read-only)
       - ./libs/models:/opt/oracle/models
+      # utPLSQL test reports (written by "sandbox run utplsql --junit/--coverage")
+      - ./libs/test-reports:/opt/oracle/test-reports
     logging:
       driver: "json-file"
       options:

@@ -13,7 +13,7 @@ _sandbox_completion() {
 
     # Define actions and their resources
     local actions="run status start stop restart install uninstall download conn logs export import batch monitor audit template backup restore help shell"
-    local run_resources="sqlcl mcp healthcheck script"
+    local run_resources="sqlcl mcp healthcheck script utplsql"
     local status_resources="database apex mcp network all"
     local start_resources="apex mcp"
     local stop_resources="apex mcp"
@@ -77,7 +77,7 @@ _sandbox_completion() {
             ;;
         run)
             if [[ "$cur" == -* ]]; then
-                COMPREPLY=( $(compgen -W "--user --pass --pdb --help" -- "$cur") )
+                COMPREPLY=( $(compgen -W "--user --pass --pdb --path --tags --junit --coverage --out --help" -- "$cur") )
             fi
             ;;
         *)

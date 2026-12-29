@@ -95,6 +95,7 @@ case "$ACTION" in
         echo -e "    ${CYAN}sqlcl${NC}        Open an interactive SQLcl session"
         echo -e "    ${CYAN}mcp${NC}          Run the MCP server"
         echo -e "    ${CYAN}healthcheck${NC}  Run the Oracle sandbox healthcheck"
+        echo -e "    ${CYAN}utplsql${NC}      Run the utPLSQL unit tests of a schema (see: sandbox run utplsql --help)"
         echo ""
         echo -e "  ${YELLOW}Parameters (sqlcl):${NC}"
         echo -e "    ${CYAN}-u${NC}, ${CYAN}--user${NC} <user>       Required. Database user to connect as"

@@ -169,6 +169,25 @@ case "${ACTION}/${RESOURCE}" in
         _rh_e "sandbox run mcp"
         _rh_end ;;
 
+    run/utplsql)
+        _rh_print "--pdb <pdb> --user <user> [--pass <password>] [--path <schema[.pkg[.test]]>] [--tags <expr>] [--junit] [--coverage] [--out <dir>]"
+        _rh_params
+        _rh_p "--pdb" "<pdb>" "Required. PDB that holds the tests"
+        _rh_p "--user" "<user>" "Required. Database user that owns the tests"
+        _rh_p "-p, --pass" "<password>" "Optional. Masked in the audit log; the prompt or SANDBOX_RUN_PASSWORD is safer"
+        _rh_p "--path" "<path>" "schema, schema.package or schema.package.test (default: the user's schema)"
+        _rh_p "--tags" "<expr>" "Tag expression, one word. Quote it: --tags '!demo_failure'"
+        _rh_p "--junit" "" "Also write junit.xml"
+        _rh_p "--coverage" "" "Also write an HTML coverage report"
+        _rh_p "--out" "<dir>" "Report folder (default /opt/oracle/test-reports/<user>-<time>)"
+        _rh_note "The password is read from ${CYAN}--pass${NC}, ${CYAN}SANDBOX_RUN_PASSWORD${NC}, or asked without echo. The audit log and screen show ****, but a flag stays in your shell history."
+        _rh_note "Reports are saved on the host in ${CYAN}libs/test-reports/${NC}. The exit code is non-zero when a test fails."
+        _rh_note "Needs ${CYAN}sandbox download utplsql${NC} and ${CYAN}sandbox install utplsql --pdb <pdb>${NC} first."
+        _rh_examples
+        _rh_e "sandbox run utplsql --pdb ROKETTO_PDB --user roketto"
+        _rh_e "sandbox run utplsql --pdb ROKETTO_PDB --user roketto --path roketto.ut_demo_calc --junit --coverage"
+        _rh_end ;;
+
     run/script)
         _rh_print "<script-name>"
         _rh_examples
