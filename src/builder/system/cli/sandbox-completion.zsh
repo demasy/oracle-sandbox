@@ -63,11 +63,12 @@ _sandbox() {
         'mcp:Restart MCP server'
     )
 
-    install_resources=('apex:Install APEX' 'schema:Install sample schemas' 'onnx-model:Load an ONNX embedding model')
-    uninstall_resources=('apex:Uninstall APEX')
+    install_resources=('apex:Install APEX' 'schema:Install sample schemas' 'onnx-model:Load an ONNX embedding model' 'utplsql:Install utPLSQL')
+    uninstall_resources=('apex:Uninstall APEX' 'utplsql:Remove utPLSQL')
     download_resources=(
         'apex:Download APEX + ORDS'
         'onnx-model:Download an ONNX embedding model'
+        'utplsql:Download utPLSQL'
     )
 
     conn_resources=(

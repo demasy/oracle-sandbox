@@ -254,6 +254,46 @@ case "${ACTION}/${RESOURCE}" in
         _rh_e "sandbox install onnx-model --user roketto --pdb ROKETTO_PDB --model minilm"
         _rh_end ;;
 
+    download/utplsql)
+        _rh_print "[--core-only] [--force]"
+        _rh_params
+        _rh_p "--core-only" "" "Download only the database framework, not the CLI"
+        _rh_p "--force" "" "Download again even if the same version is already there"
+        _rh_note "Files are saved to ${CYAN}/opt/oracle/utplsql${NC} inside the server container (checksums are verified)."
+        _rh_note "Next step: ${CYAN}sandbox install utplsql --pdb <pdb>${NC}"
+        _rh_examples
+        _rh_e "sandbox download utplsql"
+        _rh_e "sandbox download utplsql --core-only"
+        _rh_end ;;
+
+    install/utplsql)
+        _rh_print "--pdb <pdb> [--schema <name>] [--tablespace <name>] [--ddl-trigger] [--force]"
+        _rh_params
+        _rh_p "--pdb" "<pdb>" "Required. PDB to install into"
+        _rh_p "--schema" "<name>" "Owner schema of the framework (default UT3)"
+        _rh_p "--tablespace" "<name>" "Tablespace for the owner (default: the PDB's default)"
+        _rh_p "--ddl-trigger" "" "Also install the DDL trigger"
+        _rh_p "--force" "" "Remove an existing installation first, then install again"
+        _rh_note "The owner password is read from ${CYAN}SANDBOX_UTPLSQL_PASSWORD${NC}, or a random one is used (never printed). It is never a flag, because commands are written to the audit log."
+        _rh_note "Grants and synonyms are for PUBLIC, so every user in the PDB can run tests."
+        _rh_note "Run ${CYAN}sandbox download utplsql${NC} first if the files are missing."
+        _rh_examples
+        _rh_e "sandbox install utplsql --pdb SANDBOX_PDB"
+        _rh_e "sandbox install utplsql --pdb ROKETTO_PDB --force"
+        _rh_end ;;
+
+    uninstall/utplsql)
+        _rh_print "--pdb <pdb> [--schema <name>] [--yes]"
+        _rh_params
+        _rh_p "--pdb" "<pdb>" "Required. PDB to remove utPLSQL from"
+        _rh_p "--schema" "<name>" "Owner schema (default UT3)"
+        _rh_p "--yes" "" "Do not ask for confirmation"
+        _rh_note "Drops the owner, the PUBLIC synonyms, the CBAC role and the context. Only a utPLSQL owner is ever dropped."
+        _rh_examples
+        _rh_e "sandbox uninstall utplsql --pdb SANDBOX_PDB"
+        _rh_e "sandbox uninstall utplsql --pdb SANDBOX_PDB --yes"
+        _rh_end ;;
+
     install/oracle|install/client|install/sqlcl|install/sqlplus)
         _rh_print
         _rh_examples

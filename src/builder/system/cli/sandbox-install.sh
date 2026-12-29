@@ -83,4 +83,25 @@ case "$RESOURCE" in
         log_step "Installing ONNX embedding model..."
         bash /usr/sandbox/app/oracle/admin/ddl/install-onnx-model.sh $PARAMS
         ;;
+
+    utplsql)
+        # Options: --pdb <p> [--schema <s>] [--tablespace <t>] [--ddl-trigger] [--force]
+        # The owner password is never a flag (every command is written to the audit log):
+        # it comes from SANDBOX_UTPLSQL_PASSWORD, or a random one is used.
+        # The script handles --dry-run itself (SANDBOX_DRY_RUN is exported).
+        if [[ " $PARAMS " != *" --pdb "* ]]; then
+            log_error "--pdb is required"
+            echo ""
+            echo "Usage: sandbox install utplsql --pdb <pdb> [--schema <name>] [--force]"
+            echo ""
+            echo "Example:"
+            echo "  sandbox install utplsql --pdb SANDBOX_PDB"
+            echo ""
+            echo "Download it first with: sandbox download utplsql"
+            echo ""
+            exit 1
+        fi
+        log_step "Installing utPLSQL..."
+        bash /usr/sandbox/app/oracle/admin/ddl/install-utplsql.sh $PARAMS
+        ;;
 esac

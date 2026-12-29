@@ -354,6 +354,26 @@ sandbox install onnx-model --user roketto --pdb ROKETTO_PDB --model minilm --for
 - Models with a different size than your existing `VECTOR(n)` columns need those columns rebuilt; `install` warns you but never changes tables.
 - To remove a model: `EXEC DBMS_VECTOR.DROP_ONNX_MODEL('E5_MULTI', TRUE);` as the owner.
 
+#### utPLSQL (unit testing for PL/SQL)
+
+Three commands install the [utPLSQL](https://github.com/utPLSQL/utPLSQL) framework into a PDB, so you can write and run unit tests for your packages. It is independent of every other feature and works with any PDB.
+
+```
+sandbox download utplsql                       # framework v3.2.4 + CLI v3.2.2 into /opt/oracle/utplsql
+sandbox download utplsql --core-only           # framework only, no CLI
+sandbox install utplsql --pdb SANDBOX_PDB      # installs the owner schema UT3 and the PUBLIC synonyms
+sandbox install utplsql --pdb ROKETTO_PDB --force
+sandbox uninstall utplsql --pdb SANDBOX_PDB    # asks first; --yes skips the question
+```
+
+- `--pdb` is always required. The framework is installed per PDB, in its own schema (`UT3` by default; `--schema` changes it).
+- **Access:** the install grants and creates synonyms for `PUBLIC`, so every user in that PDB can run tests (for example `SELECT * FROM TABLE(ut.run());`). That is fine for a sandbox.
+- The owner's password is read from `SANDBOX_UTPLSQL_PASSWORD`, or a random one is used and never printed; nothing needs to log in as `UT3`. It is never a flag, because every command is written to the audit log.
+- Protected: `SYS`, `SYSTEM`, `PUBLIC`, Oracle-maintained schemas and the sample schemas are refused as the owner, an existing user that is not a utPLSQL owner is never touched, and a failed install removes what it created.
+- The install checks itself at three levels: `ut.version`, a framework query, and (if the CLI is downloaded) `utplsql info` through JDBC. A CLI problem is only a warning.
+- Versions and links: set `ENV_UTPLSQL_CORE_VERSION` / `ENV_UTPLSQL_CLI_VERSION` (or `ENV_SRC_UTPLSQL_CORE` / `ENV_SRC_UTPLSQL_CLI`) in `.env`, or put `utPLSQL.zip` / `utPLSQL-cli.zip` in `/opt/oracle/utplsql` to work offline.
+- Run the CLI by hand: `/opt/oracle/utplsql/cli/utPLSQL-cli/bin/utplsql run <user>/<password>@//sandbox-oracle-database:1521/<PDB>`. The CLI only accepts the password on its own command line, so it is visible to `ps` inside the container while it runs.
+
 ---
 
 ### `monitor` — Metrics Dashboard

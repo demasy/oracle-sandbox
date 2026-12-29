@@ -176,10 +176,12 @@ case "$ACTION" in
         echo -e "    ${CYAN}apex${NC}      Install Oracle APEX + ORDS"
         echo -e "    ${CYAN}schema${NC}    Install Oracle sample schemas (HR, OE, PM, SH)"
         echo -e "    ${CYAN}onnx-model${NC} Load an ONNX embedding model into a PDB user (AI Vector Search)"
+        echo -e "    ${CYAN}utplsql${NC}    Install the utPLSQL unit-testing framework into a PDB"
         echo ""
         echo -e "  ${YELLOW}Examples:${NC}"
         echo -e "    sandbox install apex"
         echo -e "    sandbox install onnx-model --user roketto --pdb ROKETTO_PDB"
+        echo -e "    sandbox install utplsql --pdb SANDBOX_PDB"
         echo -e "    sandbox install schema --name hr"
         echo -e "    sandbox install schema --name oe"
         echo ""
@@ -192,9 +194,11 @@ case "$ACTION" in
         echo ""
         echo -e "  ${YELLOW}Resources:${NC}"
         echo -e "    ${CYAN}apex${NC}      Uninstall Oracle APEX + ORDS"
+        echo -e "    ${CYAN}utplsql${NC}   Remove the utPLSQL framework from a PDB"
         echo ""
         echo -e "  ${YELLOW}Examples:${NC}"
         echo -e "    sandbox uninstall apex"
+        echo -e "    sandbox uninstall utplsql --pdb SANDBOX_PDB"
         echo ""
         ;;
     download)
@@ -206,11 +210,13 @@ case "$ACTION" in
         echo -e "  ${YELLOW}Resources:${NC}"
         echo -e "    ${CYAN}apex${NC}         Download Oracle APEX + ORDS"
         echo -e "    ${CYAN}onnx-model${NC}   Download a pre-built ONNX embedding model"
+        echo -e "    ${CYAN}utplsql${NC}      Download the utPLSQL framework and CLI"
         echo ""
         echo -e "  ${YELLOW}Examples:${NC}"
         echo -e "    sandbox download apex"
         echo -e "    sandbox download onnx-model --list"
         echo -e "    sandbox download onnx-model --model e5-small"
+        echo -e "    sandbox download utplsql"
         echo ""
         ;;
     export)

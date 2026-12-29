@@ -9,9 +9,9 @@ VALID_SQLCL_USERS="sys system sandbox sandbox_ai demasy demasy_ai"
 # ─── Action & Resource Definitions ────────────────────────────────────────────
 # Maps actions → valid resources (replaces inline resources_for() function)
 declare -A SANDBOX_RESOURCES=(
-    [download]="apex onnx-model"
-    [install]="apex schema onnx-model"
-    [uninstall]="apex"
+    [download]="apex onnx-model utplsql"
+    [install]="apex schema onnx-model utplsql"
+    [uninstall]="apex utplsql"
     [start]="apex mcp"
     [stop]="apex mcp"
     [restart]="apex mcp"
@@ -94,7 +94,7 @@ declare -A SANDBOX_HELP_SHORT=(
     [restart]="Restart a service"
     [install]="Install Oracle components"
     [uninstall]="Uninstall Oracle components"
-    [download]="Download Oracle components (APEX, ORDS, ONNX models)"
+    [download]="Download Oracle components (APEX, ORDS, ONNX models, utPLSQL)"
     [conn]="Manage saved database connections"
     [logs]="View and stream log files"
     [export]="Export configuration and connections"
@@ -146,9 +146,12 @@ declare -A SANDBOX_HELP_SHORT=(
     [install:apex]="Install Oracle APEX + ORDS"
     [install:schema]="Install Oracle sample schemas (HR, OE, PM, SH)"
     [install:onnx-model]="Load an ONNX embedding model into a PDB user (AI Vector Search)"
+    [install:utplsql]="Install the utPLSQL unit-testing framework into a PDB"
     [uninstall:apex]="Uninstall Oracle APEX + ORDS"
+    [uninstall:utplsql]="Remove the utPLSQL framework from a PDB"
     [download:apex]="Download Oracle APEX + ORDS packages"
     [download:onnx-model]="Download a pre-built ONNX embedding model (e5-small, e5-base, minilm, clip)"
+    [download:utplsql]="Download the utPLSQL framework and CLI"
 
     # ── export / import ──
     [export:config]="Export all sandbox settings"
@@ -253,6 +256,9 @@ declare -A SANDBOX_HELP_KEYWORDS=(
     [vector]="download:onnx-model install:onnx-model"
     [embedding]="download:onnx-model install:onnx-model"
     [ai]="download:onnx-model install:onnx-model"
+    [utplsql]="download:utplsql install:utplsql uninstall:utplsql"
+    [unit-test]="download:utplsql install:utplsql"
+    [plsql]="download:utplsql install:utplsql"
 )
 
 # ─── Command categories (for help organization) ────────────────────────────────
@@ -261,7 +267,7 @@ declare -a SANDBOX_HELP_CATEGORIES=(
     "Services:     start:apex start:mcp stop:apex stop:mcp restart:apex restart:mcp"
     "Status:       status:database status:apex status:mcp status:network run:healthcheck"
     "Logs:         logs:startup logs:apex logs:ords logs:mcp logs:all"
-    "Installation:  install:apex uninstall:apex download:apex download:onnx-model install:onnx-model"
+    "Installation:  install:apex uninstall:apex download:apex download:onnx-model install:onnx-model download:utplsql install:utplsql uninstall:utplsql"
     "Backup:       backup:full backup:connections backup:schemas backup:list restore:full"
     "Data:         export:config export:connections import:config import:connections"
     "Audit:        audit:list audit:search audit:stats audit:rollback"
