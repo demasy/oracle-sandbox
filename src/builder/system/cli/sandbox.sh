@@ -19,7 +19,7 @@
 #   download   Download Oracle components
 #
 # Resources:
-#   run:                            sqlcl | mcp | healthcheck
+#   run:                            sqlcl | mcp | healthcheck | script | utplsql
 #   status:                         database | apex | mcp
 #   conn:                           list | add | delete | test
 #   logs:                           apex | install | ords | startup | mcp | all
@@ -63,7 +63,7 @@ print_usage() {
     echo -e "           sandbox <action> <resource> -h | --help"
     echo ""
     echo -e "  ${YELLOW}Actions & Resources:${NC}"
-    echo -e "    ${CYAN}run${NC}        sqlcl | mcp | healthcheck | script"
+    echo -e "    ${CYAN}run${NC}        sqlcl | mcp | healthcheck | script | utplsql"
     echo -e "    ${CYAN}status${NC}     database | apex | mcp | all"
     echo -e "    ${CYAN}conn${NC}       list | add | delete | rename | test"
     echo -e "    ${CYAN}logs${NC}       apex | install | ords | startup | mcp | all"
@@ -277,7 +277,15 @@ fi
 # ─── Dispatch ───────────────────────────────────────────────────────────
 
 echo ""
-log_step "sandbox ${ACTION} ${RESOURCE}${PARAMS:+ ${PARAMS}}"
+# Command line as shown on screen and written to the audit log: passwords are masked
+_SHOWN_PARAMS="$PARAMS"
+if [[ -n "$PARAMS" ]]; then
+    _SHOWN_PARAMS="$(echo "$PARAMS" | sed -E 's/(--pass(word)?[ =])[^ ]+/\1****/g')"
+    if [[ "$ACTION" == "run" && ( "$RESOURCE" == "sqlcl" || "$RESOURCE" == "utplsql" ) ]]; then
+        _SHOWN_PARAMS="$(echo "$_SHOWN_PARAMS" | sed -E 's/(^| )(-p )[^ ]+/\1\2****/g')"
+    fi
+fi
+log_step "sandbox ${ACTION} ${RESOURCE}${_SHOWN_PARAMS:+ ${_SHOWN_PARAMS}}"
 [[ "$SANDBOX_DRY_RUN" == "1" ]] && log_info "[dry-run] No changes will be made."
 echo ""
 
@@ -290,7 +298,7 @@ if [[ "$ACTION" != "audit" && "$ACTION" != "help" ]]; then
     _audit_log_operation \
         "$ACTION" \
         "${RESOURCE:-all}" \
-        "sandbox ${ACTION} ${RESOURCE}${PARAMS:+ ${PARAMS}}" \
+        "sandbox ${ACTION} ${RESOURCE}${_SHOWN_PARAMS:+ ${_SHOWN_PARAMS}}" \
         "${USER:-sandbox}" \
         "$([[ $_dispatch_exit -eq 0 ]] && echo success || echo failed)" \
         2>/dev/null || true
