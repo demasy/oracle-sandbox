@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "createdAt": "2026-12-23T06:40:45.926Z",
-  "lastUpdated": "2026-12-29T12:23:30.023Z",
+  "lastUpdated": "2026-12-29T13:17:59.347Z",
   "workspaceRoot": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox",
   "files": [
     [
@@ -180,9 +180,9 @@
       {
         "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.env.example",
         "relativePath": ".env.example",
-        "size": 6905,
-        "lastModified": "2026-12-29T09:01:31.714Z",
-        "hash": "0887a87e22c448a4265a9657aa5240b4"
+        "size": 7213,
+        "lastModified": "2026-12-29T12:46:25.838Z",
+        "hash": "ad7ec2e189f430be8459b420ae8598f8"
       }
     ],
     [
@@ -201,9 +201,9 @@
       {
         "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/Dockerfile",
         "relativePath": "Dockerfile",
-        "size": 6193,
-        "lastModified": "2026-12-29T09:01:31.714Z",
-        "hash": "4f903cee49012cc1dd23fc5e8c00e60b"
+        "size": 6233,
+        "lastModified": "2026-12-29T12:46:25.837Z",
+        "hash": "5abfb60cf686e45112be5020fefb6a4a"
       }
     ],
     [
@@ -1226,9 +1226,9 @@
       {
         "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docker-compose.yml",
         "relativePath": "docker-compose.yml",
-        "size": 10393,
-        "lastModified": "2026-12-29T09:01:31.714Z",
-        "hash": "f2f2d9556ff2b9c28e0cd597d2d082de",
+        "size": 10762,
+        "lastModified": "2026-12-29T12:46:25.838Z",
+        "hash": "d35637c982687861c598405cc9b8bb7f",
         "language": "yaml"
       }
     ],
@@ -1281,9 +1281,9 @@
       {
         "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/docs/cli/user-guide.md",
         "relativePath": "docs/cli/user-guide.md",
-        "size": 22848,
-        "lastModified": "2026-12-29T09:01:31.714Z",
-        "hash": "74ff41bd75de37f8bf218e46373ed4b6",
+        "size": 24927,
+        "lastModified": "2026-12-29T12:46:40.110Z",
+        "hash": "104063baf1f1b01c470c8e3a6fc6e0a2",
         "language": "markdown"
       }
     ],
@@ -3669,9 +3669,9 @@
       {
         "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.autoclaude/CLAUDE_CONTEXT.md",
         "relativePath": ".autoclaude/CLAUDE_CONTEXT.md",
-        "size": 2647,
-        "lastModified": "2026-12-29T12:19:58.833Z",
-        "hash": "10af8b90023001984a588c9b665abf07",
+        "size": 2651,
+        "lastModified": "2026-12-29T13:14:58.849Z",
+        "hash": "9e88721274541d772b78a0e149bf4874",
         "language": "markdown"
       }
     ],
@@ -3681,7 +3681,7 @@
         "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.autoclaude/tasks/sessions.json",
         "relativePath": ".autoclaude/tasks/sessions.json",
         "size": 206,
-        "lastModified": "2026-12-29T12:23:29.085Z",
+        "lastModified": "2026-12-29T13:17:59.259Z",
         "hash": "3ae095220e5ed652b748f8569658286d",
         "language": "json"
       }
@@ -3692,7 +3692,7 @@
         "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.autoclaude/tasks/tasks.json",
         "relativePath": ".autoclaude/tasks/tasks.json",
         "size": 2,
-        "lastModified": "2026-12-29T12:23:29.085Z",
+        "lastModified": "2026-12-29T13:17:59.258Z",
         "hash": "d751713988987e9331980363e24189ce",
         "language": "json"
       }
@@ -3795,38 +3795,38 @@
     "filesByLanguage": [
       [
         "json",
-        25757
+        28589
       ],
       [
         "yaml",
-        19360
+        21248
       ],
       [
         "shellscript",
-        16940
+        18592
       ],
       [
         "xml",
-        2420
+        2656
       ],
       [
         "markdown",
-        65339
+        71711
       ],
       [
         "javascript",
-        2420
+        2656
       ],
       [
         "html",
-        7260
+        7968
       ],
       [
         "sql",
-        7260
+        7968
       ]
     ],
-    "avgFileSize": 9929341.35135135,
+    "avgFileSize": 9929360.27027027,
     "largestFiles": [
       {
         "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/libs/oracle/clients/instantclient_23_7/libociei.so",

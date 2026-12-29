@@ -1,6 +1,6 @@
 # AutoClaude Project Context
 
-Generated at: 2026-12-29T12:19:58.833Z
+Generated at: 2026-12-29T13:14:58.848Z
 
 ---
 
@@ -9,22 +9,22 @@ Generated at: 2026-12-29T12:19:58.833Z
 ## Workspace
 - **Root**: /Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox
 - **Type**: single
-- **Last Updated**: 2026-12-29T12:19:29.385Z
+- **Last Updated**: 2026-12-29T13:14:29.353Z
 
 ## Statistics
 - **Total Files**: 148
 - **Estimated Lines**: 2968
-- **Average File Size**: 9929341 bytes
+- **Average File Size**: 9929360 bytes
 
 ## Languages
-- **markdown**: 64880 files
-- **json**: 25553 files
-- **yaml**: 19224 files
-- **shellscript**: 16821 files
-- **html**: 7209 files
-- **sql**: 7209 files
-- **xml**: 2403 files
-- **javascript**: 2403 files
+- **markdown**: 71306 files
+- **json**: 28409 files
+- **yaml**: 21128 files
+- **shellscript**: 18487 files
+- **html**: 7923 files
+- **sql**: 7923 files
+- **xml**: 2641 files
+- **javascript**: 2641 files
 
 ## Project Structure
 - **Main Languages**: Not detected
@@ -90,12 +90,14 @@ No unfinished tasks
 ```
  M .autoclaude/CLAUDE_CONTEXT.md
  M .autoclaude/cache/project-index.json
- M .gitignore
 
 ```
 
 ### Recent Commits
 ```
+c09ffa5 feat: add sandbox download/install/uninstall utplsql commands
+4f183b2 chore: refresh autoclaude project index
+a0e320e chore: refresh autoclaude context and ignore Untitled-1.json
 5967a60 chore: ignore local scratch SQL and setup logs
 7e463f0 chore: add autoclaude project config and helper scripts
 515e358 feat: add sandbox download/install onnx-model commands
@@ -103,13 +105,10 @@ No unfinished tasks
 ea5c57c test: add sample schema test scripts
 e3ade4a feat: add OE schema direct table creation script
 57c9020 chore: simplify Codacy configuration
-f5dbb60 ops: add sample schema scripts to deployment symlinks
-4a935dc build: create sample-schemas directory in Docker image
-21de538 docs: add sample schemas to documentation
 
 ```
 
 ---
 
 ## Current File
-File not indexed
+No file currently open
