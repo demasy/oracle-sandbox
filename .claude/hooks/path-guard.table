@@ -1,0 +1,6 @@
+# role<TAB>allowed prefixes (space separated). A prefix ending in / is a folder, otherwise an exact file.
+# Mirrored in AGENTS.md ("Docs ownership map"). Keep both in sync.
+oracle-lead	docs/database/oracle-rules.md
+oss-architect	README.md CONTRIBUTING.md SECURITY.md CODE_OF_CONDUCT.md CHANGELOG.md docs/community/ docs/architecture/
+product-analyst	docs/roadmap/ docs/product/
+tech-writer	docs/README.md docs/faq.md docs/quick-reference.md docs/testing/

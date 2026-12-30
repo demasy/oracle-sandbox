@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "ask": [
+      "Bash(git commit:*)",
+      "Bash(git add -A:*)"
+    ],
+    "deny": [
+      "Bash(git push:*)",
+      "Bash(git reset --hard:*)",
+      "Bash(rm -rf:*)",
+      "Bash(docker volume rm:*)",
+      "Bash(docker volume prune:*)",
+      "Bash(docker system prune:*)",
+      "Bash(docker image prune:*)",
+      "Edit(.env*)",
+      "Write(.env*)",
+      "Edit(builder/experimental/**)",
+      "Write(builder/experimental/**)"
+    ]
+  }
+}
