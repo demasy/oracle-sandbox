@@ -1,6 +1,6 @@
 # AutoClaude Project Context
 
-Generated at: 2026-12-30T11:00:56.473Z
+Generated at: 2026-12-30T15:06:45.683Z
 
 ---
 
@@ -9,23 +9,23 @@ Generated at: 2026-12-30T11:00:56.473Z
 ## Workspace
 - **Root**: /Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox
 - **Type**: single
-- **Last Updated**: 2026-12-30T11:00:49.063Z
+- **Last Updated**: 2026-12-30T14:52:37.470Z
 
 ## Statistics
-- **Total Files**: 219
-- **Estimated Lines**: 18568
-- **Average File Size**: 6714061 bytes
+- **Total Files**: 320
+- **Estimated Lines**: 40553
+- **Average File Size**: 4598320 bytes
 
 ## Languages
-- **markdown**: 125117 files
-- **json**: 52325 files
-- **yaml**: 37072 files
-- **shellscript**: 32438 files
-- **sql**: 25871 files
-- **xml**: 21685 files
-- **html**: 16113 files
-- **javascript**: 6798 files
-- **css**: 2220 files
+- **markdown**: 155066 files
+- **json**: 62546 files
+- **yaml**: 43464 files
+- **shellscript**: 39899 files
+- **xml**: 36420 files
+- **sql**: 34660 files
+- **html**: 21649 files
+- **javascript**: 10713 files
+- **css**: 5394 files
 
 ## Project Structure
 - **Main Languages**: Not detected
@@ -91,19 +91,20 @@ No unfinished tasks
 ```
  M .autoclaude/CLAUDE_CONTEXT.md
  M .autoclaude/cache/project-index.json
- M example/demo_calc_drop.sql
- M example/demo_calc_install.sql
-RM example/demo_calc.sql -> example/demo_calc_pkg.sql
-RM example/ut_demo_calc_dates.sql -> example/ut_demo_calc_dates_pkg.sql
-RM example/ut_demo_calc_failing.sql -> example/ut_demo_calc_failing_pkg.sql
-RM example/ut_demo_calc_items.sql -> example/ut_demo_calc_items_pkg.sql
-RM example/ut_demo_calc_numbers.sql -> example/ut_demo_calc_numbers_pkg.sql
-RM example/ut_demo_calc_text.sql -> example/ut_demo_calc_text_pkg.sql
+ M docs/cli/user-guide.md
+ M src/builder/scripts/oracle/admin/ddl/run-utplsql.sh
+ M src/builder/system/cli/sandbox-resource-help.sh
+ M src/builder/system/cli/sandbox-run.sh
+?? .claude/
+?? AGENTS.md
+?? CLAUDE.md
 
 ```
 
 ### Recent Commits
 ```
+f5197c3 chore: refresh autoclaude context and project index
+7ed3048 refactor: rename utPLSQL demo packages to end in _pkg and refine the test suites
 c363c65 feat: add utPLSQL demo (demo_calc and ut_demo_calc_* test suites)
 d922d2f chore: refresh autoclaude context and project index
 6fe89e0 feat: add sandbox run utplsql to run unit tests with JUnit and coverage reports
@@ -112,12 +113,10 @@ d922d2f chore: refresh autoclaude context and project index
 479e93f chore: refresh autoclaude context and project index
 c09ffa5 feat: add sandbox download/install/uninstall utplsql commands
 4f183b2 chore: refresh autoclaude project index
-a0e320e chore: refresh autoclaude context and ignore Untitled-1.json
-5967a60 chore: ignore local scratch SQL and setup logs
 
 ```
 
 ---
 
 ## Current File
-File not indexed
+No file currently open
