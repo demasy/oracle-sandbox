@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "createdAt": "2026-12-23T06:40:45.926Z",
-  "lastUpdated": "2026-12-30T15:08:15.836Z",
+  "lastUpdated": "2026-12-30T15:10:15.714Z",
   "workspaceRoot": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox",
   "files": [
     [
@@ -2418,7 +2418,7 @@
         "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.autoclaude/tasks/sessions.json",
         "relativePath": ".autoclaude/tasks/sessions.json",
         "size": 206,
-        "lastModified": "2026-12-30T15:08:15.617Z",
+        "lastModified": "2026-12-30T15:10:15.625Z",
         "hash": "3ae095220e5ed652b748f8569658286d",
         "language": "json"
       }
@@ -2429,7 +2429,7 @@
         "path": "/Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox/.autoclaude/tasks/tasks.json",
         "relativePath": ".autoclaude/tasks/tasks.json",
         "size": 2,
-        "lastModified": "2026-12-30T15:08:15.616Z",
+        "lastModified": "2026-12-30T15:10:15.625Z",
         "hash": "d751713988987e9331980363e24189ce",
         "language": "json"
       }
@@ -270304,39 +270304,39 @@
     "filesByLanguage": [
       [
         "json",
-        62663
+        62767
       ],
       [
         "yaml",
-        43536
+        43600
       ],
       [
         "shellscript",
-        39989
+        40069
       ],
       [
         "xml",
-        36609
+        36777
       ],
       [
         "markdown",
-        155435
+        155763
       ],
       [
         "javascript",
-        10767
+        10815
       ],
       [
         "html",
-        21721
+        21785
       ],
       [
         "sql",
-        34759
+        34847
       ],
       [
         "css",
-        5439
+        5479
       ]
     ],
     "avgFileSize": 4598320.259375,
