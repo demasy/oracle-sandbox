@@ -377,7 +377,7 @@ sandbox uninstall utplsql --pdb SANDBOX_PDB    # asks first; --yes skips the que
 
 ```
 sandbox run utplsql --pdb ROKETTO_PDB --user roketto                                  # the user's whole schema
-sandbox run utplsql --pdb ROKETTO_PDB --user roketto --path roketto.ut_demo_calc --junit --coverage
+sandbox run utplsql --pdb ROKETTO_PDB --user roketto --path roketto.ut_demo_calc_numbers_pkg --junit --coverage
 sandbox run utplsql --pdb ROKETTO_PDB --user roketto --tags '!demo_failure'           # tag expression, quoted
 ```
 
@@ -385,7 +385,7 @@ sandbox run utplsql --pdb ROKETTO_PDB --user roketto --tags '!demo_failure'     
 - `--junit` and `--coverage` write into `libs/test-reports/<user>-<timestamp>/` on the host (a mount of the server container). On a Linux host create it first: `mkdir -p libs/test-reports && chmod 777 libs/test-reports`.
 - The CLI only accepts the password on its own command line, so it is visible to `ps` inside the container while a run lasts. From SQLcl there is no such exposure: `SELECT * FROM TABLE(ut.run());`.
 - Running the CLI by hand from your Mac: single quotes keep your shell from expanding the container variables, and do not type `<password>` literally (zsh reads `<` as a redirect):
-  `docker exec sandbox-oracle-server bash -c '/opt/oracle/utplsql/cli/utPLSQL-cli/bin/utplsql run roketto/YOUR_PASSWORD@//$SANDBOX_DB_HOST:$SANDBOX_DB_PORT/ROKETTO_PDB -p=roketto.ut_demo_calc -f=ut_documentation_reporter -s'`
+  `docker exec sandbox-oracle-server bash -c '/opt/oracle/utplsql/cli/utPLSQL-cli/bin/utplsql run roketto/YOUR_PASSWORD@//$SANDBOX_DB_HOST:$SANDBOX_DB_PORT/ROKETTO_PDB -p=roketto.ut_demo_calc_numbers_pkg -f=ut_documentation_reporter -s'`
 
 ---
 

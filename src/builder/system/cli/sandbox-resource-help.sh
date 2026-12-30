@@ -185,7 +185,7 @@ case "${ACTION}/${RESOURCE}" in
         _rh_note "Needs ${CYAN}sandbox download utplsql${NC} and ${CYAN}sandbox install utplsql --pdb <pdb>${NC} first."
         _rh_examples
         _rh_e "sandbox run utplsql --pdb ROKETTO_PDB --user roketto"
-        _rh_e "sandbox run utplsql --pdb ROKETTO_PDB --user roketto --path roketto.ut_demo_calc --junit --coverage"
+        _rh_e "sandbox run utplsql --pdb ROKETTO_PDB --user roketto --path roketto.ut_demo_calc_numbers_pkg --junit --coverage"
         _rh_end ;;
 
     run/script)

@@ -115,7 +115,7 @@ case "$RESOURCE" in
             echo "Usage: sandbox run utplsql --pdb <pdb> --user <user> [--path <schema[.pkg]>] [--tags <expr>] [--junit] [--coverage] [--out <dir>]"
             echo ""
             echo "Example:"
-            echo "  sandbox run utplsql --pdb ROKETTO_PDB --user roketto --path roketto.ut_demo_calc --junit"
+            echo "  sandbox run utplsql --pdb ROKETTO_PDB --user roketto --path roketto.ut_demo_calc_numbers_pkg --junit"
             echo ""
             exit ${EXIT_USAGE:-1}
         fi

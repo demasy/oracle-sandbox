@@ -28,7 +28,7 @@
 #
 # EXAMPLES:
 #   run-utplsql.sh --pdb ROKETTO_PDB --user roketto
-#   run-utplsql.sh --pdb ROKETTO_PDB --user roketto --path roketto.ut_demo_calc --junit --coverage
+#   run-utplsql.sh --pdb ROKETTO_PDB --user roketto --path roketto.ut_demo_calc_numbers_pkg --junit --coverage
 ################################################################################
 
 SCRIPT_PATH="$(readlink -f "${BASH_SOURCE[0]}")"
@@ -78,7 +78,7 @@ while [[ $# -gt 0 ]]; do
         --coverage) WANT_COVERAGE=true;  shift ;;
         -h|--help)  usage; exit 0 ;;
         *)
-            log_error "Unknown option: $1"
+            log_error "Unknown option: ${1%%=*}"
             usage
             exit 1 ;;
     esac
@@ -189,18 +189,38 @@ fi
 log_step "Running tests: ${RUN_PATH} as ${RUN_USER} @ ${PDB_NAME}"
 echo ""
 
-"$UTPLSQL_CLI_BIN" "${ARGS[@]}"
-RC=$?
+# When the run fails before any test starts (for example an unknown --path), the CLI prints the
+# Oracle error block three times plus a Java stack trace. Show the normal output, hide that error
+# block, and give the first Oracle error as one clean line. A failing or errored TEST is a normal
+# result: its report (including any ORA-06512 backtrace) is shown unchanged.
+STARTED_TESTS=true
+CLI_LOG="$(mktemp "${TMPDIR:-/tmp}/run-utplsql.XXXXXX")" || { log_error "Cannot create a temporary file"; exit 1; }
+trap 'rm -f "$CLI_LOG"' EXIT
+trap 'exit 130' INT TERM HUP
+"$UTPLSQL_CLI_BIN" "${ARGS[@]}" 2>&1 | tee "$CLI_LOG" | awk '
+    hide { next }
+    prev == "Running tests" && /^ORA-[0-9]+:/ { hide = 1; next }
+    { print; fflush(); prev = $0 }'
+RC=${PIPESTATUS[0]}
 RUN_PASSWORD=""
 echo ""
 
 if [[ $RC -eq 0 ]]; then
     log_success "All tests passed"
 else
+    if grep -A1 -x 'Running tests' "$CLI_LOG" | grep -q '^ORA-[0-9]'; then
+        STARTED_TESTS=false
+        ORA_LINE="$(grep -Eo 'ORA-[0-9]+:.*' "$CLI_LOG" | grep -v '^ORA-06512' | head -1)"
+        [[ -z "$ORA_LINE" ]] && ORA_LINE="$(grep -Eo 'ORA-[0-9]+:.*' "$CLI_LOG" | head -1)"
+        [[ -n "$ORA_LINE" ]] && log_error "$ORA_LINE"
+    fi
     log_error "The run ended with exit code ${RC} (failed tests, or the CLI could not connect)"
 fi
+rm -f "$CLI_LOG"
 
-if [[ -n "$OUT_DIR" ]]; then
+# Report locations are shown when the tests actually ran (also when some tests failed, which is
+# when the reports are needed); not when the run failed before any test started.
+if $STARTED_TESTS && [[ -n "$OUT_DIR" ]]; then
     [[ -f "${OUT_DIR}/junit.xml" ]] && log_info "JUnit:    ${OUT_DIR}/junit.xml"
     [[ -f "${OUT_DIR}/coverage/index.html" ]] && log_info "Coverage: ${OUT_DIR}/coverage/index.html"
     if [[ "$OUT_DIR" == "${REPORTS_ROOT}"/* && ( -f "${OUT_DIR}/junit.xml" || -f "${OUT_DIR}/coverage/index.html" ) ]]; then
