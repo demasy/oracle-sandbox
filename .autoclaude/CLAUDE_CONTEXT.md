@@ -1,6 +1,6 @@
 # AutoClaude Project Context
 
-Generated at: 2026-12-29T13:59:58.881Z
+Generated at: 2026-12-30T11:00:56.473Z
 
 ---
 
@@ -9,22 +9,23 @@ Generated at: 2026-12-29T13:59:58.881Z
 ## Workspace
 - **Root**: /Users/Shared/data/projects/demasylabs/repo/github/demasy/github/oracle-sandbox
 - **Type**: single
-- **Last Updated**: 2026-12-29T13:59:30.061Z
+- **Last Updated**: 2026-12-30T11:00:49.063Z
 
 ## Statistics
-- **Total Files**: 153
-- **Estimated Lines**: 3170
-- **Average File Size**: 9604984 bytes
+- **Total Files**: 219
+- **Estimated Lines**: 18568
+- **Average File Size**: 6714061 bytes
 
 ## Languages
-- **markdown**: 77408 files
-- **json**: 31121 files
-- **yaml**: 22936 files
-- **shellscript**: 20069 files
-- **sql**: 9083 files
-- **html**: 8601 files
-- **xml**: 2986 files
-- **javascript**: 2867 files
+- **markdown**: 125117 files
+- **json**: 52325 files
+- **yaml**: 37072 files
+- **shellscript**: 32438 files
+- **sql**: 25871 files
+- **xml**: 21685 files
+- **html**: 16113 files
+- **javascript**: 6798 files
+- **css**: 2220 files
 
 ## Project Structure
 - **Main Languages**: Not detected
@@ -90,97 +91,33 @@ No unfinished tasks
 ```
  M .autoclaude/CLAUDE_CONTEXT.md
  M .autoclaude/cache/project-index.json
- M Dockerfile
- M docker-compose.yml
- M docs/cli/user-guide.md
- M src/builder/scripts/oracle/admin/ddl/install-utplsql.sh
- M src/builder/system/cli/sandbox-completion.bash
- M src/builder/system/cli/sandbox-completion.zsh
- M src/builder/system/cli/sandbox-config.sh
- M src/builder/system/cli/sandbox-help.sh
- M src/builder/system/cli/sandbox-resource-help.sh
- M src/builder/system/cli/sandbox-run.sh
- M src/builder/system/cli/sandbox.sh
-?? src/builder/scripts/oracle/admin/ddl/run-utplsql.sh
+ M example/demo_calc_drop.sql
+ M example/demo_calc_install.sql
+RM example/demo_calc.sql -> example/demo_calc_pkg.sql
+RM example/ut_demo_calc_dates.sql -> example/ut_demo_calc_dates_pkg.sql
+RM example/ut_demo_calc_failing.sql -> example/ut_demo_calc_failing_pkg.sql
+RM example/ut_demo_calc_items.sql -> example/ut_demo_calc_items_pkg.sql
+RM example/ut_demo_calc_numbers.sql -> example/ut_demo_calc_numbers_pkg.sql
+RM example/ut_demo_calc_text.sql -> example/ut_demo_calc_text_pkg.sql
 
 ```
 
 ### Recent Commits
 ```
+c363c65 feat: add utPLSQL demo (demo_calc and ut_demo_calc_* test suites)
+d922d2f chore: refresh autoclaude context and project index
+6fe89e0 feat: add sandbox run utplsql to run unit tests with JUnit and coverage reports
+963fc49 fix: mask --pass/--password values on screen and in the audit log
 52e2f66 chore: refresh autoclaude context and ignore example folder
 479e93f chore: refresh autoclaude context and project index
 c09ffa5 feat: add sandbox download/install/uninstall utplsql commands
 4f183b2 chore: refresh autoclaude project index
 a0e320e chore: refresh autoclaude context and ignore Untitled-1.json
 5967a60 chore: ignore local scratch SQL and setup logs
-7e463f0 chore: add autoclaude project config and helper scripts
-515e358 feat: add sandbox download/install onnx-model commands
-78b48d9 docs: add testing and automation guide for sample schemas
-ea5c57c test: add sample schema test scripts
 
 ```
 
 ---
 
-## Current File Context
-# File Context: log.txt
-
-- **Size**: 5988 bytes
-- **Language**: Unknown
-- **Last Modified**: 2026-12-29T13:22:47.246Z
-- **Hash**: d499a2dc90c62b881bda5200b12ddb74
-
-
-### Visible Content (first 50 lines)
-```plaintext
-docker compose build --no-cache
-
-docker exec -it sandbox-oracle-server bash
-
-
-
-Updated changes
--------------
-
-docker compose build sandbox-oracle-server
-docker compose up -d sandbox-oracle-server
-
-
-sandbox download utplsql 
-
-sandbox install utplsql --pdb ROKETTO_PDB
-
-
-sql roketto/Roketto1986@//${SANDBOX_DB_HOST}:${SANDBOX_DB_PORT}/ROKETTO_PDB
-
-
-sandbox run utplsql --pdb ROKETTO_PDB --user roketto --path roketto.ut_demo_calc --junit
-
-SELECT * FROM TABLE(ut.run());
-
-docker exec sandbox-oracle-server /opt/oracle/utplsql/cli/utPLSQL-cli/bin/utplsql run \
-  roketto/Roketto1986@@//${SANDBOX_DB_HOST}:${SANDBOX_DB_PORT}/ROKETTO_PDB \
-  -p=roketto.ut_demo_calc \
-  -f=ut_documentation_reporter -s
-
-
-
-
-sql -S system/Demasy1986@//192.168.1.110:1521/SANDBOX_PDB
-
-
-SELECT username FROM dba_users WHERE username IN ('HR','OE','PM','SH') ORDER BY username;
-
-
-sql -S hr/Demasy1986@//192.168.1.110:1521/SANDBOX_PDB
-
-
-docker exec sandbox-oracle-server sql -S system/Demasy1986@//192.168.1.110:1521/SANDBOX_PDB <<< "SELECT username FROM dba_users WHERE username IN ('HR','OE','PM','SH') ORDER BY username;"
-
-docker exec sandbox-oracle-server sql -S hr/Demasy1986@//192.168.1.110:1521/SANDBOX_PDB <<< "SELECT COUNT(*) as employee_count FROM employees;"
-
-
-
-sql system/${SANDBOX_DB_PASSWORD}@//${SANDBOX_DB_HOST}:${SANDBOX_DB_PORT}/SANDBOX_PDB
-
-```
+## Current File
+File not indexed
