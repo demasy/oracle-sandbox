@@ -1,5 +1,5 @@
 -- ============================================================================
--- ut_demo_calc_numbers: utPLSQL tests for the number functions of demo_calc.
+-- ut_demo_calc_numbers_pkg: utPLSQL tests for the number functions of demo_calc.
 -- Part of the ut_demo_calc_* family (see demo_calc_install.sql). All tests pass.
 --
 -- Shows: suite and nested contexts, suite-level hooks (--%beforeall --%afterall
@@ -7,9 +7,9 @@
 --        --%tags, equality / range / tolerance matchers, negation, and a
 --        table-driven test that reports which case failed through a message.
 --
--- Run:  exec ut.run('ut_demo_calc_numbers');
+-- Run:  exec ut.run('ut_demo_calc_numbers_pkg');
 -- ============================================================================
-create or replace package ut_demo_calc_numbers as
+create or replace package ut_demo_calc_numbers_pkg as
   --%suite(demo_calc: numbers)
   --%suitepath(examples.demo_calc)
 
@@ -117,10 +117,10 @@ create or replace package ut_demo_calc_numbers as
   procedure percent_zero_total;
 
   --%endcontext
-end ut_demo_calc_numbers;
+end ut_demo_calc_numbers_pkg;
 /
 
-create or replace package body ut_demo_calc_numbers as
+create or replace package body ut_demo_calc_numbers_pkg as
   g_suite_runs pls_integer := 0;
   g_each_runs  pls_integer := 0;
 
@@ -154,46 +154,46 @@ create or replace package body ut_demo_calc_numbers as
   -- add_numbers
   procedure add_positive is
   begin
-    ut.expect(demo_calc.add_numbers(2, 3)).to_equal(5);
+    ut.expect(demo_calc_pkg.add_numbers(2, 3)).to_equal(5);
   end add_positive;
 
   procedure add_negative is
   begin
-    ut.expect(demo_calc.add_numbers(5, -8)).to_equal(-3);
+    ut.expect(demo_calc_pkg.add_numbers(5, -8)).to_equal(-3);
   end add_negative;
 
   procedure add_null is
   begin
-    ut.expect(demo_calc.add_numbers(1, null)).to_be_null();
-    ut.expect(demo_calc.add_numbers(1, 1)).not_to_be_null();
+    ut.expect(demo_calc_pkg.add_numbers(1, null)).to_be_null();
+    ut.expect(demo_calc_pkg.add_numbers(1, 1)).not_to_be_null();
   end add_null;
 
   procedure add_not_equal is
   begin
-    ut.expect(demo_calc.add_numbers(2, 2)).not_to_equal(5);
+    ut.expect(demo_calc_pkg.add_numbers(2, 2)).not_to_equal(5);
   end add_not_equal;
 
   -- divide
   procedure divide_ok is
   begin
-    ut.expect(demo_calc.divide(10, 4)).to_equal(2.5);
+    ut.expect(demo_calc_pkg.divide(10, 4)).to_equal(2.5);
   end divide_ok;
 
   procedure divide_by_zero is
     l_result number;
   begin
-    l_result := demo_calc.divide(1, 0);   -- must raise ORA-20001 (see --%throws)
+    l_result := demo_calc_pkg.divide(1, 0);   -- must raise ORA-20001 (see --%throws)
   end divide_by_zero;
 
   procedure divide_zero_numerator is
   begin
-    ut.expect(demo_calc.divide(0, 7)).to_equal(0);
+    ut.expect(demo_calc_pkg.divide(0, 7)).to_equal(0);
   end divide_zero_numerator;
 
   procedure divide_any_of_two_errors is
     l_result number;
   begin
-    l_result := demo_calc.divide(1, 0);   -- raises -20001, one of the two allowed
+    l_result := demo_calc_pkg.divide(1, 0);   -- raises -20001, one of the two allowed
   end divide_any_of_two_errors;
 
   procedure named_exception is
@@ -205,17 +205,17 @@ create or replace package body ut_demo_calc_numbers as
   -- is_even
   procedure even_returns_one is
   begin
-    ut.expect(demo_calc.is_even(10)).to_equal(1);
+    ut.expect(demo_calc_pkg.is_even(10)).to_equal(1);
   end even_returns_one;
 
   procedure odd_returns_zero is
   begin
-    ut.expect(demo_calc.is_even(7)).to_equal(0);
+    ut.expect(demo_calc_pkg.is_even(7)).to_equal(0);
   end odd_returns_zero;
 
   procedure even_null is
   begin
-    ut.expect(demo_calc.is_even(null)).to_be_null();
+    ut.expect(demo_calc_pkg.is_even(null)).to_be_null();
   end even_null;
 
   procedure even_table_driven is
@@ -233,7 +233,7 @@ create or replace package body ut_demo_calc_numbers as
     add_case(-4, 1); add_case(-7, 0); add_case(1000001, 0);
     for i in 1 .. l_cases.count loop
       -- the message names the case, so a failure says exactly which input broke
-      ut.expect(demo_calc.is_even(l_cases(i).n), 'is_even(' || l_cases(i).n || ')')
+      ut.expect(demo_calc_pkg.is_even(l_cases(i).n), 'is_even(' || l_cases(i).n || ')')
         .to_equal(l_cases(i).expected);
     end loop;
   end even_table_driven;
@@ -241,48 +241,48 @@ create or replace package body ut_demo_calc_numbers as
   -- number matchers
   procedure round_decimals is
   begin
-    ut.expect(demo_calc.round_to(3.14159, 2)).to_equal(3.14);
-    ut.expect(demo_calc.round_to(2.5)).to_equal(3);
+    ut.expect(demo_calc_pkg.round_to(3.14159, 2)).to_equal(3.14);
+    ut.expect(demo_calc_pkg.round_to(2.5)).to_equal(3);
   end round_decimals;
 
   procedure between_range is
   begin
-    ut.expect(demo_calc.percent(30, 120)).to_be_between(0, 100);
+    ut.expect(demo_calc_pkg.percent(30, 120)).to_be_between(0, 100);
   end between_range;
 
   procedure greater_less is
   begin
-    ut.expect(demo_calc.add_numbers(10, 5)).to_be_greater_than(14);
-    ut.expect(demo_calc.add_numbers(10, 5)).to_be_less_than(16);
+    ut.expect(demo_calc_pkg.add_numbers(10, 5)).to_be_greater_than(14);
+    ut.expect(demo_calc_pkg.add_numbers(10, 5)).to_be_less_than(16);
   end greater_less;
 
   procedure greater_less_or_equal is
   begin
-    ut.expect(demo_calc.add_numbers(10, 5)).to_be_greater_or_equal(15);
-    ut.expect(demo_calc.add_numbers(10, 5)).to_be_less_or_equal(15);
+    ut.expect(demo_calc_pkg.add_numbers(10, 5)).to_be_greater_or_equal(15);
+    ut.expect(demo_calc_pkg.add_numbers(10, 5)).to_be_less_or_equal(15);
   end greater_less_or_equal;
 
   procedure within_tolerance is
   begin
-    ut.expect(demo_calc.divide(22, 7)).to_be_within(0.01).of_(3.1416);
+    ut.expect(demo_calc_pkg.divide(22, 7)).to_be_within(0.01).of_(3.1416);
   end within_tolerance;
 
   procedure within_percent is
   begin
-    ut.expect(demo_calc.add_numbers(98, 4)).to_be_within_pct(5).of_(100);
+    ut.expect(demo_calc_pkg.add_numbers(98, 4)).to_be_within_pct(5).of_(100);
   end within_percent;
 
   procedure percent_ok is
   begin
-    ut.expect(demo_calc.percent(1, 3)).to_equal(33.33);
+    ut.expect(demo_calc_pkg.percent(1, 3)).to_equal(33.33);
   end percent_ok;
 
   procedure percent_zero_total is
     l_result number;
   begin
-    l_result := demo_calc.percent(1, 0);
+    l_result := demo_calc_pkg.percent(1, 0);
   end percent_zero_total;
-end ut_demo_calc_numbers;
+end ut_demo_calc_numbers_pkg;
 /
 
 show errors

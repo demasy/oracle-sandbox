@@ -5,25 +5,29 @@
 --   sql <user>/<password>@//sandbox-oracle-database:1521/<PDB> @demo_calc_install.sql
 --
 -- Then:  exec ut.run('<user>:examples');            -- the passing suites (52 tests, 1 disabled)
---        exec ut.run('ut_demo_calc_failing');       -- the expected failures
+--        exec ut.run('ut_demo_calc_failing_pkg');       -- the expected failures
 -- Remove everything with demo_calc_drop.sql.
 -- ============================================================================
 set define off
 
--- the first version of this demo had a single test package
+-- earlier versions of this demo used other package names (without _pkg); remove them
 begin
-  execute immediate 'drop package ut_demo_calc';
-exception when others then
-  if sqlcode != -4043 then raise; end if;
+  for p in (select object_name from user_objects
+             where object_type = 'PACKAGE'
+               and object_name in ('UT_DEMO_CALC', 'UT_DEMO_CALC_NUMBERS', 'UT_DEMO_CALC_TEXT',
+                                   'UT_DEMO_CALC_DATES', 'UT_DEMO_CALC_ITEMS', 'UT_DEMO_CALC_FAILING',
+                                   'DEMO_CALC')) loop
+    execute immediate 'drop package ' || p.object_name;
+  end loop;
 end;
 /
 
-@@demo_calc.sql
-@@ut_demo_calc_numbers.sql
-@@ut_demo_calc_text.sql
-@@ut_demo_calc_dates.sql
-@@ut_demo_calc_items.sql
-@@ut_demo_calc_failing.sql
+@@demo_calc_pkg.sql
+@@ut_demo_calc_numbers_pkg.sql
+@@ut_demo_calc_text_pkg.sql
+@@ut_demo_calc_dates_pkg.sql
+@@ut_demo_calc_items_pkg.sql
+@@ut_demo_calc_failing_pkg.sql
 
 prompt
 prompt Invalid objects (none expected):

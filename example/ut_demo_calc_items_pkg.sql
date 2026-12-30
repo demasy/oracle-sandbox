@@ -1,5 +1,5 @@
 -- ============================================================================
--- ut_demo_calc_items: utPLSQL tests for the data functions (table demo_items).
+-- ut_demo_calc_items_pkg: utPLSQL tests for the data functions (table demo_items).
 -- Part of the ut_demo_calc_* family (see demo_calc_install.sql). All tests pass.
 --
 -- Shows: data set-up with --%beforeeach and automatic rollback after each test,
@@ -10,9 +10,9 @@
 -- Every test starts from the same three items:
 --   Pen 2.50 x 4 = 10.00,  Notebook 6.00 x 2 = 12.00,  Bag 30.00 x 1 = 30.00  (total 52)
 --
--- Run:  exec ut.run('ut_demo_calc_items');
+-- Run:  exec ut.run('ut_demo_calc_items_pkg');
 -- ============================================================================
-create or replace package ut_demo_calc_items as
+create or replace package ut_demo_calc_items_pkg as
   --%suite(demo_calc: data)
   --%suitepath(examples.demo_calc)
   --%tags(data)
@@ -82,36 +82,36 @@ create or replace package ut_demo_calc_items as
   -- Hooks named by --%beforetest / --%aftertest (they must be in the specification)
   procedure prepare_vip;
   procedure forget_vip;
-end ut_demo_calc_items;
+end ut_demo_calc_items_pkg;
 /
 
-create or replace package body ut_demo_calc_items as
+create or replace package body ut_demo_calc_items_pkg as
   g_vip_ready boolean := false;
 
   procedure seed_items is
     l_id number;
   begin
-    l_id := demo_calc.add_item('Pen',      2.50, 4);
-    l_id := demo_calc.add_item('Notebook', 6.00, 2);
-    l_id := demo_calc.add_item('Bag',     30.00, 1);
+    l_id := demo_calc_pkg.add_item('Pen',      2.50, 4);
+    l_id := demo_calc_pkg.add_item('Notebook', 6.00, 2);
+    l_id := demo_calc_pkg.add_item('Bag',     30.00, 1);
   end seed_items;
 
   procedure total_of_seed is
   begin
-    ut.expect(demo_calc.total_value).to_equal(52);
+    ut.expect(demo_calc_pkg.total_value).to_equal(52);
   end total_of_seed;
 
   procedure total_after_add is
     l_id number;
   begin
-    l_id := demo_calc.add_item('Ruler', 1.25, 8);       -- 10.00
-    ut.expect(demo_calc.total_value).to_equal(62);
+    l_id := demo_calc_pkg.add_item('Ruler', 1.25, 8);       -- 10.00
+    ut.expect(demo_calc_pkg.total_value).to_equal(62);
   end total_after_add;
 
   procedure add_item_no_name is
     l_id number;
   begin
-    l_id := demo_calc.add_item('   ', 1);               -- must raise ORA-20003
+    l_id := demo_calc_pkg.add_item('   ', 1);               -- must raise ORA-20003
   end add_item_no_name;
 
   -- cursors
@@ -119,7 +119,7 @@ create or replace package body ut_demo_calc_items as
     l_actual   sys_refcursor;
     l_expected sys_refcursor;
   begin
-    l_actual := demo_calc.items_cursor;
+    l_actual := demo_calc_pkg.items_cursor;
     open l_expected for
       select 0 as id, 'Bag'      as name, 30.00 as price, 1 as qty from dual union all
       select 0,       'Notebook',          6.00,           2        from dual union all
@@ -132,7 +132,7 @@ create or replace package body ut_demo_calc_items as
     l_actual   sys_refcursor;
     l_expected sys_refcursor;
   begin
-    l_actual := demo_calc.items_cursor;
+    l_actual := demo_calc_pkg.items_cursor;
     open l_expected for
       select 'Pen' as name, 4 as qty from dual union all
       select 'Bag',         1        from dual union all
@@ -142,39 +142,39 @@ create or replace package body ut_demo_calc_items as
 
   procedure cursor_count is
   begin
-    ut.expect(demo_calc.items_cursor).to_have_count(3);
+    ut.expect(demo_calc_pkg.items_cursor).to_have_count(3);
   end cursor_count;
 
   procedure cursor_empty is
     l_removed number;
   begin
-    l_removed := demo_calc.clear_items;
-    ut.expect(demo_calc.items_cursor).to_be_empty();
+    l_removed := demo_calc_pkg.clear_items;
+    ut.expect(demo_calc_pkg.items_cursor).to_be_empty();
   end cursor_empty;
 
   -- json
   procedure json_count is
   begin
-    ut.expect(json_element_t.parse(demo_calc.items_json)).to_have_count(3);
+    ut.expect(json_element_t.parse(demo_calc_pkg.items_json)).to_have_count(3);
   end json_count;
 
   procedure json_equals is
   begin
-    ut.expect(json_element_t.parse(demo_calc.items_json)).to_equal(json_element_t.parse(
+    ut.expect(json_element_t.parse(demo_calc_pkg.items_json)).to_equal(json_element_t.parse(
       '[{"name":"Bag","price":30,"qty":1},{"name":"Notebook","price":6,"qty":2},{"name":"Pen","price":2.5,"qty":4}]'));
   end json_equals;
 
   procedure json_empty is
     l_removed number;
   begin
-    l_removed := demo_calc.clear_items;
-    ut.expect(json_element_t.parse(demo_calc.items_json)).to_have_count(0);
+    l_removed := demo_calc_pkg.clear_items;
+    ut.expect(json_element_t.parse(demo_calc_pkg.items_json)).to_have_count(0);
   end json_empty;
 
   -- transactions and hooks
   procedure clear_count is
   begin
-    ut.expect(demo_calc.clear_items).to_equal(3);
+    ut.expect(demo_calc_pkg.clear_items).to_equal(3);
   end clear_count;
 
   procedure prepare_vip is
@@ -197,8 +197,8 @@ create or replace package body ut_demo_calc_items as
   begin
     -- with --%rollback(manual) utPLSQL does not roll back after this test, so the test
     -- removes its own data (a COMMIT or ROLLBACK here would make utPLSQL warn)
-    l_id := demo_calc.add_item('Temporary', 100, 1);
-    ut.expect(demo_calc.total_value).to_equal(152);
+    l_id := demo_calc_pkg.add_item('Temporary', 100, 1);
+    ut.expect(demo_calc_pkg.total_value).to_equal(152);
     delete from demo_items;
   end manual_rollback;
 
@@ -206,7 +206,7 @@ create or replace package body ut_demo_calc_items as
   begin
     ut.fail('This test is disabled and never runs');
   end skipped_test;
-end ut_demo_calc_items;
+end ut_demo_calc_items_pkg;
 /
 
 show errors

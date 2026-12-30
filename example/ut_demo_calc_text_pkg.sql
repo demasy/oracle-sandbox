@@ -1,14 +1,14 @@
 -- ============================================================================
--- ut_demo_calc_text: utPLSQL tests for the text functions of demo_calc.
+-- ut_demo_calc_text_pkg: utPLSQL tests for the text functions of demo_calc.
 -- Part of the ut_demo_calc_* family (see demo_calc_install.sql). All tests pass.
 --
 -- Shows: to_equal on text, to_be_like, to_match (regular expression),
 --        BOOLEAN checks (to_be_true / to_be_false / to_be_null) and a
 --        table-driven test with messages.
 --
--- Run:  exec ut.run('ut_demo_calc_text');
+-- Run:  exec ut.run('ut_demo_calc_text_pkg');
 -- ============================================================================
-create or replace package ut_demo_calc_text as
+create or replace package ut_demo_calc_text_pkg as
   --%suite(demo_calc: text and boolean)
   --%suitepath(examples.demo_calc)
 
@@ -40,18 +40,18 @@ create or replace package ut_demo_calc_text as
 
   --%test(No letters or digits gives NULL)
   procedure palindrome_null;
-end ut_demo_calc_text;
+end ut_demo_calc_text_pkg;
 /
 
-create or replace package body ut_demo_calc_text as
+create or replace package body ut_demo_calc_text_pkg as
   procedure title_case_words is
   begin
-    ut.expect(demo_calc.to_title_case('hello wORLD')).to_equal('Hello World');
+    ut.expect(demo_calc_pkg.to_title_case('hello wORLD')).to_equal('Hello World');
   end title_case_words;
 
   procedure title_case_trim is
   begin
-    ut.expect(demo_calc.to_title_case('  oracle  ')).to_equal('Oracle');
+    ut.expect(demo_calc_pkg.to_title_case('  oracle  ')).to_equal('Oracle');
   end title_case_trim;
 
   procedure title_case_table_driven is
@@ -69,41 +69,41 @@ create or replace package body ut_demo_calc_text as
     add_pair('UNIT TESTING', 'Unit Testing');
     add_pair('plsql rocks',  'Plsql Rocks');
     for i in 1 .. l_pairs.count loop
-      ut.expect(demo_calc.to_title_case(l_pairs(i).input), 'input "' || l_pairs(i).input || '"')
+      ut.expect(demo_calc_pkg.to_title_case(l_pairs(i).input), 'input "' || l_pairs(i).input || '"')
         .to_equal(l_pairs(i).expected);
     end loop;
   end title_case_table_driven;
 
   procedure greeting_like is
   begin
-    ut.expect(demo_calc.greeting('ahmed')).to_be_like('Hello, %!');
+    ut.expect(demo_calc_pkg.greeting('ahmed')).to_be_like('Hello, %!');
   end greeting_like;
 
   procedure greeting_regex is
   begin
-    ut.expect(demo_calc.greeting('ahmed')).to_match('^Hello, [A-Z][a-z]+!$');
+    ut.expect(demo_calc_pkg.greeting('ahmed')).to_match('^Hello, [A-Z][a-z]+!$');
   end greeting_regex;
 
   procedure greeting_default is
   begin
-    ut.expect(demo_calc.greeting(null)).to_equal('Hello, guest!');
+    ut.expect(demo_calc_pkg.greeting(null)).to_equal('Hello, guest!');
   end greeting_default;
 
   procedure palindrome_true is
   begin
-    ut.expect(demo_calc.is_palindrome('A man, a plan, a canal: Panama')).to_be_true();
+    ut.expect(demo_calc_pkg.is_palindrome('A man, a plan, a canal: Panama')).to_be_true();
   end palindrome_true;
 
   procedure palindrome_false is
   begin
-    ut.expect(demo_calc.is_palindrome('utPLSQL')).to_be_false();
+    ut.expect(demo_calc_pkg.is_palindrome('utPLSQL')).to_be_false();
   end palindrome_false;
 
   procedure palindrome_null is
   begin
-    ut.expect(demo_calc.is_palindrome('!!!')).to_be_null();
+    ut.expect(demo_calc_pkg.is_palindrome('!!!')).to_be_null();
   end palindrome_null;
-end ut_demo_calc_text;
+end ut_demo_calc_text_pkg;
 /
 
 show errors

@@ -40,7 +40,7 @@ comment on table demo_items is 'utPLSQL demo table (safe to drop)';
 create or replace type demo_str_list as table of varchar2(4000);
 /
 
-create or replace package demo_calc as
+create or replace package demo_calc_pkg as
   ----- numbers --------------------------------------------------------------
   -- a + b; NULL if either is NULL
   function add_numbers(p_a in number, p_b in number) return number;
@@ -89,10 +89,10 @@ create or replace package demo_calc as
 
   -- the items as a JSON array, most expensive first: [{"name":..,"price":..,"qty":..}]; [] when empty
   function items_json return clob;
-end demo_calc;
+end demo_calc_pkg;
 /
 
-create or replace package body demo_calc as
+create or replace package body demo_calc_pkg as
   function add_numbers(p_a in number, p_b in number) return number is
   begin
     return p_a + p_b;
@@ -211,7 +211,7 @@ create or replace package body demo_calc as
       from demo_items;
     return coalesce(l_json, to_clob('[]'));
   end items_json;
-end demo_calc;
+end demo_calc_pkg;
 /
 
 show errors
